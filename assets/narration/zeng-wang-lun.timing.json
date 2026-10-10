@@ -1,0 +1,64 @@
+{
+  "poemId": "zeng-wang-lun",
+  "title": "赠汪伦",
+  "sourceUrl": "https://zh.wikisource.org/zh-hans/贈汪倫",
+  "sourceText": "李白乘舟将欲行，忽闻岸上踏歌声。桃花潭水深千尺，不及汪伦送我情。",
+  "sourceLines": [
+    "李白乘舟将欲行，",
+    "忽闻岸上踏歌声。",
+    "桃花潭水深千尺，",
+    "不及汪伦送我情。"
+  ],
+  "sourceTextSha256": "07a4e03a1af27b5e01fcf005101837c85f28fe282ed67bc448e17b48af660c96",
+  "sourceSpokenCharacters": 28,
+  "alignedSpokenCharacters": 28,
+  "generation": "one continuous original poem, preserving original punctuation",
+  "engine": "Microsoft Edge online neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "upstream": "https://github.com/rany2/edge-tts",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "generatedAt": "2026-10-10T06:49:53.483856+00:00",
+  "validatedAt": "2026-10-10T06:49:55.728331+00:00",
+  "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+  "duration": 8.808,
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.104333,
+      "end": 1.761958
+    },
+    {
+      "line": 1,
+      "start": 2.006541,
+      "end": 3.609791
+    },
+    {
+      "line": 2,
+      "start": 4.225541,
+      "end": 5.937499
+    },
+    {
+      "line": 3,
+      "start": 6.236416,
+      "end": 7.853249
+    }
+  ],
+  "audioMeasurements": {
+    "duration": 8.808,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 211392,
+    "peak": 0.731689453125,
+    "rms": 0.058247631122116394,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.22425,
+    "trailingQuietSeconds": 0.9482083333333333
+  },
+  "wordBoundaryCount": 4,
+  "audioBytes": 52848,
+  "audioSha256": "5f91174653034c6821dc4256eb8235e247f398b27ac99035189a2279c9911525",
+  "wordBoundarySha256": "e15d7fb53167a78c6441890d934dae5d97a0590ede97409484aae7a5a4a2ddb5",
+  "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+}

@@ -1,0 +1,82 @@
+{
+  "poemId": "xuan-zhou",
+  "title": "宣州谢朓楼饯别校书叔云",
+  "sourceUrl": "https://zh.wikisource.org/zh-hans/宣州謝朓樓餞別校書叔雲",
+  "sourceText": "弃我去者，昨日之日不可留。乱我心者，今日之日多烦忧。长风万里送秋雁，对此可以酣高楼。蓬莱文章建安骨，中间小谢又清发。俱怀逸兴壮思飞，欲上青天揽明月。抽刀断水水更流，举杯消愁愁更愁。人生在世不称意，明朝散发弄扁舟。",
+  "sourceLines": [
+    "弃我去者，昨日之日不可留。",
+    "乱我心者，今日之日多烦忧。",
+    "长风万里送秋雁，对此可以酣高楼。",
+    "蓬莱文章建安骨，中间小谢又清发。",
+    "俱怀逸兴壮思飞，欲上青天揽明月。",
+    "抽刀断水水更流，举杯消愁愁更愁。",
+    "人生在世不称意，明朝散发弄扁舟。"
+  ],
+  "sourceTextSha256": "4015aeb88e902ad0b09aad3bccd66b34ebb29563466a54aa3d914e629a3a8deb",
+  "sourceSpokenCharacters": 92,
+  "alignedSpokenCharacters": 92,
+  "generation": "one continuous original poem, preserving original punctuation",
+  "engine": "Microsoft Edge online neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "upstream": "https://github.com/rany2/edge-tts",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "generatedAt": "2026-10-10T06:49:38.311843+00:00",
+  "validatedAt": "2026-10-10T06:49:42.158787+00:00",
+  "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+  "duration": 28.392,
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.104333,
+      "end": 2.848916
+    },
+    {
+      "line": 1,
+      "start": 3.464666,
+      "end": 6.331541
+    },
+    {
+      "line": 2,
+      "start": 6.956541,
+      "end": 10.557083
+    },
+    {
+      "line": 3,
+      "start": 11.168458,
+      "end": 14.741833
+    },
+    {
+      "line": 4,
+      "start": 15.366833,
+      "end": 18.478291
+    },
+    {
+      "line": 5,
+      "start": 19.10325,
+      "end": 22.948375
+    },
+    {
+      "line": 6,
+      "start": 23.559791,
+      "end": 27.432083
+    }
+  ],
+  "audioMeasurements": {
+    "duration": 28.392,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 681408,
+    "peak": 0.652923583984375,
+    "rms": 0.05713465652134645,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20870833333333333,
+    "trailingQuietSeconds": 0.9617916666666667
+  },
+  "wordBoundaryCount": 35,
+  "audioBytes": 170352,
+  "audioSha256": "19590999c500203f9da8b281d9bce083e025c62febd177ce0e16a9904aa80500",
+  "wordBoundarySha256": "23473787755da6d6882fb7908715406ce7bc0f9d0ad005244bbd51e115a9be63",
+  "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+}

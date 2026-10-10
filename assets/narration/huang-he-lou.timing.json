@@ -1,0 +1,64 @@
+{
+  "poemId": "huang-he-lou",
+  "title": "黄鹤楼送孟浩然之广陵",
+  "sourceUrl": "https://zh.wikisource.org/zh-hans/黃鶴樓送孟浩然之廣陵",
+  "sourceText": "故人西辞黄鹤楼，烟花三月下扬州。孤帆远影碧空尽，唯见长江天际流。",
+  "sourceLines": [
+    "故人西辞黄鹤楼，",
+    "烟花三月下扬州。",
+    "孤帆远影碧空尽，",
+    "唯见长江天际流。"
+  ],
+  "sourceTextSha256": "e6abb85871b02dfbb59cbccf02d82910fe468fc2b8cda3f59e4bf229b2dec70f",
+  "sourceSpokenCharacters": 28,
+  "alignedSpokenCharacters": 28,
+  "generation": "one continuous original poem, preserving original punctuation",
+  "engine": "Microsoft Edge online neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "upstream": "https://github.com/rany2/edge-tts",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "generatedAt": "2026-10-10T06:46:21.864517+00:00",
+  "validatedAt": "2026-10-10T06:49:19.622635+00:00",
+  "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+  "duration": 8.928,
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.104333,
+      "end": 1.680416
+    },
+    {
+      "line": 1,
+      "start": 2.033708,
+      "end": 3.569041
+    },
+    {
+      "line": 2,
+      "start": 4.198375,
+      "end": 5.720125
+    },
+    {
+      "line": 3,
+      "start": 6.195666,
+      "end": 7.975541
+    }
+  ],
+  "audioMeasurements": {
+    "duration": 8.928,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 214272,
+    "peak": 0.4888916015625,
+    "rms": 0.05630684296874845,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.2215,
+    "trailingQuietSeconds": 0.9574583333333333
+  },
+  "wordBoundaryCount": 4,
+  "audioBytes": 53568,
+  "audioSha256": "bc79db6962ffbfad069de1cc6336f596094b4e9aefb9eb34ad9c958e1b5743e9",
+  "wordBoundarySha256": "7c474a39a1a5f0d31e956d8c32bf4be42973202fe7c8d9231af5f76d62a67fda",
+  "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+}

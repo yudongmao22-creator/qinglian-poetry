@@ -1,0 +1,124 @@
+{
+  "poemId": "gu-feng-19",
+  "title": "古风·其十九",
+  "sourceUrl": "https://zh.wikisource.org/zh-hans/古風_(西嶽蓮花山)",
+  "sourceText": "西上莲花山，迢迢见明星。素手把芙蓉，虚步蹑太清。霓裳曳广带，飘拂升天行。邀我登云台，高揖卫叔卿。恍恍与之去，驾鸿凌紫冥。俯视洛阳川，茫茫走胡兵。流血涂野草，豺狼尽冠缨。",
+  "sourceLines": [
+    "西上莲花山，",
+    "迢迢见明星。",
+    "素手把芙蓉，",
+    "虚步蹑太清。",
+    "霓裳曳广带，",
+    "飘拂升天行。",
+    "邀我登云台，",
+    "高揖卫叔卿。",
+    "恍恍与之去，",
+    "驾鸿凌紫冥。",
+    "俯视洛阳川，",
+    "茫茫走胡兵。",
+    "流血涂野草，",
+    "豺狼尽冠缨。"
+  ],
+  "sourceTextSha256": "50a9c4dd2e88477216ad613cd553d13e68cb5b04c9ee942c469b6a3b42637d66",
+  "sourceSpokenCharacters": 70,
+  "alignedSpokenCharacters": 70,
+  "generation": "one continuous original poem, preserving original punctuation",
+  "engine": "Microsoft Edge online neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "upstream": "https://github.com/rany2/edge-tts",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "generatedAt": "2026-10-10T06:49:47.279980+00:00",
+  "validatedAt": "2026-10-10T06:49:50.294138+00:00",
+  "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+  "duration": 23.592,
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.104333,
+      "end": 1.286416
+    },
+    {
+      "line": 1,
+      "start": 1.503791,
+      "end": 2.821707
+    },
+    {
+      "line": 2,
+      "start": 3.451083,
+      "end": 4.633124
+    },
+    {
+      "line": 3,
+      "start": 4.877708,
+      "end": 6.073374
+    },
+    {
+      "line": 4,
+      "start": 6.684791,
+      "end": 7.880416
+    },
+    {
+      "line": 5,
+      "start": 8.179333,
+      "end": 9.551625
+    },
+    {
+      "line": 6,
+      "start": 10.163041,
+      "end": 11.249999
+    },
+    {
+      "line": 7,
+      "start": 11.535333,
+      "end": 12.649458
+    },
+    {
+      "line": 8,
+      "start": 13.260875,
+      "end": 14.402166
+    },
+    {
+      "line": 9,
+      "start": 14.823375,
+      "end": 15.964666
+    },
+    {
+      "line": 10,
+      "start": 16.589666,
+      "end": 17.907624
+    },
+    {
+      "line": 11,
+      "start": 18.233708,
+      "end": 19.293458
+    },
+    {
+      "line": 12,
+      "start": 19.891291,
+      "end": 21.154874
+    },
+    {
+      "line": 13,
+      "start": 21.413041,
+      "end": 22.635874
+    }
+  ],
+  "audioMeasurements": {
+    "duration": 23.592,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 566208,
+    "peak": 0.78900146484375,
+    "rms": 0.06370353671704727,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21079166666666665,
+    "trailingQuietSeconds": 0.9397916666666667
+  },
+  "wordBoundaryCount": 42,
+  "audioBytes": 141552,
+  "audioSha256": "c5a4e426deea639c0328668568506e0aed4dfb05d0eb3cb373b3acc5ac998fd5",
+  "wordBoundarySha256": "2c73d58e494d780370f876a63dddf48aee7bf077b272d8338d3d5f4e461f226e",
+  "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+}

@@ -1,0 +1,64 @@
+{
+  "poemId": "qiu-pu-14",
+  "title": "秋浦歌·其十四",
+  "sourceUrl": "https://zh.wikisource.org/zh-hans/秋浦歌#十四",
+  "sourceText": "炉火照天地，红星乱紫烟。赧郎明月夜，歌曲动寒川。",
+  "sourceLines": [
+    "炉火照天地，",
+    "红星乱紫烟。",
+    "赧郎明月夜，",
+    "歌曲动寒川。"
+  ],
+  "sourceTextSha256": "be5d965ae3eb8d55735da83fc26e2be7716372eb76dde5fcdbd6c20be63e21a5",
+  "sourceSpokenCharacters": 20,
+  "alignedSpokenCharacters": 20,
+  "generation": "one continuous original poem, preserving original punctuation",
+  "engine": "Microsoft Edge online neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "upstream": "https://github.com/rany2/edge-tts",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "generatedAt": "2026-10-10T06:49:42.165164+00:00",
+  "validatedAt": "2026-10-10T06:49:44.398504+00:00",
+  "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+  "duration": 7.128,
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.104333,
+      "end": 1.286416
+    },
+    {
+      "line": 1,
+      "start": 1.734791,
+      "end": 2.984791
+    },
+    {
+      "line": 2,
+      "start": 3.600541,
+      "end": 4.646749
+    },
+    {
+      "line": 3,
+      "start": 4.918458,
+      "end": 6.182082
+    }
+  ],
+  "audioMeasurements": {
+    "duration": 7.128,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 171072,
+    "peak": 0.618255615234375,
+    "rms": 0.06017271160643915,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.23058333333333333,
+    "trailingQuietSeconds": 0.9379166666666666
+  },
+  "wordBoundaryCount": 10,
+  "audioBytes": 42768,
+  "audioSha256": "5ffe2d5475dd0550a7494466f665b18bab89c90f4b54d5d73d766eff0f56943e",
+  "wordBoundarySha256": "40d01921d5ad9898441dae258a2a561431d85fa266ab31e3f10b40735894ca56",
+  "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1043330,
+    "duration": 5298750,
+    "text": "炉火"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 6342500,
+    "duration": 2037910,
+    "text": "照"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 8380410,
+    "duration": 4483750,
+    "text": "天地"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 17347910,
+    "duration": 7880410,
+    "text": "红星乱"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 25228330,
+    "duration": 4619580,
+    "text": "紫烟"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 36005410,
+    "duration": 3940410,
+    "text": "赧郎"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 39945830,
+    "duration": 1358750,
+    "text": "明"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41440410,
+    "duration": 5027080,
+    "text": "月夜"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 49184580,
+    "duration": 4891250,
+    "text": "歌曲"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 54347910,
+    "duration": 7472910,
+    "text": "动寒川"
+  }
+]

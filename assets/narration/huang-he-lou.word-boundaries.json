@@ -1,0 +1,26 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1043330,
+    "duration": 15760830,
+    "text": "故人西辞黄鹤楼"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20337080,
+    "duration": 15353330,
+    "text": "烟花三月下扬州"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41983750,
+    "duration": 15217500,
+    "text": "孤帆远影碧空尽"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 61956660,
+    "duration": 17798750,
+    "text": "唯见长江天际流"
+  }
+]

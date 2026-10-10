@@ -1,0 +1,212 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1043330,
+    "duration": 3125000,
+    "text": "弃"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 4168330,
+    "duration": 1222910,
+    "text": "我"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5527080,
+    "duration": 5570830,
+    "text": "去者"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 14902080,
+    "duration": 4347910,
+    "text": "昨日"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19385830,
+    "duration": 1358750,
+    "text": "之"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20744580,
+    "duration": 1494580,
+    "text": "日"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 22510830,
+    "duration": 1358750,
+    "text": "不"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 23869580,
+    "duration": 4619580,
+    "text": "可留"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 34646660,
+    "duration": 2717500,
+    "text": "乱"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 37364160,
+    "duration": 1222910,
+    "text": "我"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 38722910,
+    "duration": 2309580,
+    "text": "心"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 41032500,
+    "duration": 3260830,
+    "text": "者"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 48097910,
+    "duration": 4076250,
+    "text": "今日"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 52309580,
+    "duration": 1494580,
+    "text": "之"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 53804160,
+    "duration": 2989160,
+    "text": "日"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 56793330,
+    "duration": 1902080,
+    "text": "多"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 58831660,
+    "duration": 4483750,
+    "text": "烦忧"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 69565410,
+    "duration": 16440410,
+    "text": "长风万里送秋雁"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 88858750,
+    "duration": 16712080,
+    "text": "对此可以酣高楼"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 111684580,
+    "duration": 14266250,
+    "text": "蓬莱文章建安骨"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 128668330,
+    "duration": 18750000,
+    "text": "中间小谢又清发"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 153668330,
+    "duration": 14266250,
+    "text": "俱怀逸兴壮思飞"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 171739160,
+    "duration": 1494580,
+    "text": "欲"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 173233750,
+    "duration": 2037910,
+    "text": "上"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 175407500,
+    "duration": 3260830,
+    "text": "青天"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 178668330,
+    "duration": 2037910,
+    "text": "揽"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 180842500,
+    "duration": 3940410,
+    "text": "明月"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 191032500,
+    "duration": 16440410,
+    "text": "抽刀断水水更流"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 210733750,
+    "duration": 3396660,
+    "text": "举杯"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 214266250,
+    "duration": 6385830,
+    "text": "消愁"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 220923750,
+    "duration": 2989160,
+    "text": "愁"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 224048750,
+    "duration": 1902080,
+    "text": "更"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 225951250,
+    "duration": 3532500,
+    "text": "愁"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 235597910,
+    "duration": 16712080,
+    "text": "人生在世不称意"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 255570830,
+    "duration": 18750000,
+    "text": "明朝散发弄扁舟"
+  }
+]

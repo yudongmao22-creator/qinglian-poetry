@@ -1,0 +1,110 @@
+[
+  {
+    "scene": "huanghe",
+    "file": "huanghe.mp4",
+    "width": 1600,
+    "height": 800,
+    "fps": 24,
+    "frames": 576,
+    "duration": 24,
+    "bytes": 4617418,
+    "codec": "H.264",
+    "pixelFormat": "yuv420p",
+    "faststart": true,
+    "decode": {
+      "duration": "00:00:24.00",
+      "decodedFrames": 576,
+      "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1600x800, 1537 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    }
+  },
+  {
+    "scene": "shudao",
+    "file": "shudao.mp4",
+    "width": 1600,
+    "height": 800,
+    "fps": 24,
+    "frames": 576,
+    "duration": 24,
+    "bytes": 4662716,
+    "codec": "H.264",
+    "pixelFormat": "yuv420p",
+    "faststart": true,
+    "decode": {
+      "duration": "00:00:24.00",
+      "decodedFrames": 576,
+      "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1600x800, 1552 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    }
+  },
+  {
+    "scene": "tianmu",
+    "file": "tianmu.mp4",
+    "width": 1600,
+    "height": 800,
+    "fps": 24,
+    "frames": 576,
+    "duration": 24,
+    "bytes": 4644805,
+    "codec": "H.264",
+    "pixelFormat": "yuv420p",
+    "faststart": true,
+    "decode": {
+      "duration": "00:00:24.00",
+      "decodedFrames": 576,
+      "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1600x800, 1546 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    }
+  },
+  {
+    "scene": "xietiao",
+    "file": "xietiao.mp4",
+    "width": 1600,
+    "height": 800,
+    "fps": 24,
+    "frames": 576,
+    "duration": 24,
+    "bytes": 4681205,
+    "codec": "H.264",
+    "pixelFormat": "yuv420p",
+    "faststart": true,
+    "decode": {
+      "duration": "00:00:24.00",
+      "decodedFrames": 576,
+      "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1600x800, 1559 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    }
+  },
+  {
+    "scene": "qiupu",
+    "file": "qiupu.mp4",
+    "width": 1600,
+    "height": 800,
+    "fps": 24,
+    "frames": 576,
+    "duration": 24,
+    "bytes": 4743405,
+    "codec": "H.264",
+    "pixelFormat": "yuv420p",
+    "faststart": true,
+    "decode": {
+      "duration": "00:00:24.00",
+      "decodedFrames": 576,
+      "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1600x800, 1579 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    }
+  },
+  {
+    "scene": "moonboat",
+    "file": "moonboat.mp4",
+    "width": 1600,
+    "height": 800,
+    "fps": 24,
+    "frames": 576,
+    "duration": 24,
+    "bytes": 4697995,
+    "codec": "H.264",
+    "pixelFormat": "yuv420p",
+    "faststart": true,
+    "decode": {
+      "duration": "00:00:24.00",
+      "decodedFrames": 576,
+      "stream": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1600x800, 1564 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    }
+  }
+]

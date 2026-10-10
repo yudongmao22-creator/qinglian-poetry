@@ -1,0 +1,92 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1043330,
+    "duration": 4212080,
+    "text": "峨眉"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 5391250,
+    "duration": 4076250,
+    "text": "山月"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 9603330,
+    "duration": 6521660,
+    "text": "半轮秋"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 19521660,
+    "duration": 2309580,
+    "text": "影"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 21831660,
+    "duration": 5162910,
+    "text": "入平"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 27130410,
+    "duration": 5570830,
+    "text": "羌江"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 32837080,
+    "duration": 5162910,
+    "text": "水流"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 44157500,
+    "duration": 4212080,
+    "text": "夜发"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 48505410,
+    "duration": 4483750,
+    "text": "清溪"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 53260830,
+    "duration": 1630410,
+    "text": "向"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 55027080,
+    "duration": 6250000,
+    "text": "三峡"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 64537910,
+    "duration": 4891250,
+    "text": "思君"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 69565410,
+    "duration": 3532500,
+    "text": "不见"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 73097910,
+    "duration": 1494580,
+    "text": "下"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 74728330,
+    "duration": 4483750,
+    "text": "渝州"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "type": "WordBoundary",
+    "offset": 1043330,
+    "duration": 16576250,
+    "text": "李白乘舟将欲行"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 20065410,
+    "duration": 16032500,
+    "text": "忽闻岸上踏歌声"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 42255410,
+    "duration": 17119580,
+    "text": "桃花潭水深千尺"
+  },
+  {
+    "type": "WordBoundary",
+    "offset": 62364160,
+    "duration": 16168330,
+    "text": "不及汪伦送我情"
+  }
+]

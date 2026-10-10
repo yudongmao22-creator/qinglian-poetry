@@ -1,0 +1,100 @@
+{
+  "poemId": "gu-feng-24",
+  "title": "古风·其二十四",
+  "sourceUrl": "https://zh.wikisource.org/zh-hans/古風_(大車揚飛塵)",
+  "sourceText": "大车扬飞尘，亭午暗阡陌。中贵多黄金，连云开甲宅。路逢斗鸡者，冠盖何辉赫。鼻息干虹霓，行人皆怵惕。世无洗耳翁，谁知尧与跖。",
+  "sourceLines": [
+    "大车扬飞尘，",
+    "亭午暗阡陌。",
+    "中贵多黄金，",
+    "连云开甲宅。",
+    "路逢斗鸡者，",
+    "冠盖何辉赫。",
+    "鼻息干虹霓，",
+    "行人皆怵惕。",
+    "世无洗耳翁，",
+    "谁知尧与跖。"
+  ],
+  "sourceTextSha256": "a24a1c224b6ad185e545d4f239a6ec2075b57788bb5b7547c2bb31fd8fe3b11a",
+  "sourceSpokenCharacters": 50,
+  "alignedSpokenCharacters": 50,
+  "generation": "one continuous original poem, preserving original punctuation",
+  "engine": "Microsoft Edge online neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "upstream": "https://github.com/rany2/edge-tts",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "generatedAt": "2026-10-10T06:49:50.300570+00:00",
+  "validatedAt": "2026-10-10T06:49:53.477691+00:00",
+  "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+  "duration": 16.848,
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.104333,
+      "end": 1.422291
+    },
+    {
+      "line": 1,
+      "start": 1.65325,
+      "end": 2.794583
+    },
+    {
+      "line": 2,
+      "start": 3.423916,
+      "end": 4.687499
+    },
+    {
+      "line": 3,
+      "start": 4.986416,
+      "end": 6.182083
+    },
+    {
+      "line": 4,
+      "start": 6.807083,
+      "end": 7.961958
+    },
+    {
+      "line": 5,
+      "start": 8.179333,
+      "end": 9.388583
+    },
+    {
+      "line": 6,
+      "start": 10.013583,
+      "end": 11.182041
+    },
+    {
+      "line": 7,
+      "start": 11.385875,
+      "end": 12.622291
+    },
+    {
+      "line": 8,
+      "start": 13.233708,
+      "end": 14.442957
+    },
+    {
+      "line": 9,
+      "start": 14.701083,
+      "end": 15.923874
+    }
+  ],
+  "audioMeasurements": {
+    "duration": 16.848,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 404352,
+    "peak": 0.71624755859375,
+    "rms": 0.061067204172429786,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21879166666666666,
+    "trailingQuietSeconds": 0.94125
+  },
+  "wordBoundaryCount": 32,
+  "audioBytes": 101088,
+  "audioSha256": "230e77286835cbc4c2cd5190b581a829b6328d18e5ba70f58dc2e6e185cd05fb",
+  "wordBoundarySha256": "f43859be3a266a162f9e927909faf243aa01365dcb7cfec0eb27cba4a81e129f",
+  "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+}

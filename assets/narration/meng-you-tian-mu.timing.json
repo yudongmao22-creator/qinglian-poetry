@@ -1,0 +1,172 @@
+{
+  "poemId": "meng-you-tian-mu",
+  "title": "梦游天姥吟留别",
+  "sourceUrl": "https://zh.wikisource.org/zh-hans/夢遊天姥吟留別",
+  "sourceText": "海客谈瀛洲，烟涛微茫信难求。越人语天姥，云霞明灭或可睹。天姥连天向天横，势拔五岳掩赤城。天台四万八千丈，对此欲倒东南倾。我欲因之梦吴越，一夜飞度镜湖月。湖月照我影，送我至剡溪。谢公宿处今尚在，渌水荡漾清猿啼。脚著谢公屐，身登青云梯。半壁见海日，空中闻天鸡。千岩万转路不定，迷花倚石忽已暝。熊咆龙吟殷岩泉，栗深林兮惊层巅。云青青兮欲雨，水澹澹兮生烟。列缺霹雳，丘峦崩摧。洞天石扉，訇然中开。青冥浩荡不见底，日月照耀金银台。霓为衣兮风为马，云之君兮纷纷而来下。虎鼓瑟兮鸾回车，仙之人兮列如麻。忽魂悸以魄动，恍惊起而长嗟。惟觉时之枕席，失向来之烟霞。世间行乐亦如此，古来万事东流水。别君去兮何时还？且放白鹿青崖间，须行即骑访名山。安能摧眉折腰事权贵，使我不得开心颜。",
+  "sourceLines": [
+    "海客谈瀛洲，烟涛微茫信难求。",
+    "越人语天姥，云霞明灭或可睹。",
+    "天姥连天向天横，势拔五岳掩赤城。",
+    "天台四万八千丈，对此欲倒东南倾。",
+    "我欲因之梦吴越，一夜飞度镜湖月。",
+    "湖月照我影，送我至剡溪。",
+    "谢公宿处今尚在，渌水荡漾清猿啼。",
+    "脚著谢公屐，身登青云梯。",
+    "半壁见海日，空中闻天鸡。",
+    "千岩万转路不定，迷花倚石忽已暝。",
+    "熊咆龙吟殷岩泉，栗深林兮惊层巅。",
+    "云青青兮欲雨，水澹澹兮生烟。",
+    "列缺霹雳，丘峦崩摧。",
+    "洞天石扉，訇然中开。",
+    "青冥浩荡不见底，日月照耀金银台。",
+    "霓为衣兮风为马，云之君兮纷纷而来下。",
+    "虎鼓瑟兮鸾回车，仙之人兮列如麻。",
+    "忽魂悸以魄动，恍惊起而长嗟。",
+    "惟觉时之枕席，失向来之烟霞。",
+    "世间行乐亦如此，古来万事东流水。",
+    "别君去兮何时还？且放白鹿青崖间，须行即骑访名山。",
+    "安能摧眉折腰事权贵，使我不得开心颜。"
+  ],
+  "sourceTextSha256": "d72e42f36db581b2b3ba96c09e8bfce711c819a0de221d0b1d1807188073cd13",
+  "sourceSpokenCharacters": 285,
+  "alignedSpokenCharacters": 285,
+  "generation": "one continuous original poem, preserving original punctuation",
+  "engine": "Microsoft Edge online neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "upstream": "https://github.com/rany2/edge-tts",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "generatedAt": "2026-10-10T06:49:31.246930+00:00",
+  "validatedAt": "2026-10-10T06:49:38.304026+00:00",
+  "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+  "duration": 87.744,
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.104333,
+      "end": 3.338041
+    },
+    {
+      "line": 1,
+      "start": 3.953791,
+      "end": 7.173874
+    },
+    {
+      "line": 2,
+      "start": 7.77175,
+      "end": 11.277166
+    },
+    {
+      "line": 3,
+      "start": 11.902166,
+      "end": 15.516291
+    },
+    {
+      "line": 4,
+      "start": 16.141291,
+      "end": 19.347833
+    },
+    {
+      "line": 5,
+      "start": 19.972833,
+      "end": 22.432083
+    },
+    {
+      "line": 6,
+      "start": 23.057083,
+      "end": 26.562499
+    },
+    {
+      "line": 7,
+      "start": 27.173916,
+      "end": 29.796166
+    },
+    {
+      "line": 8,
+      "start": 30.421208,
+      "end": 33.179333
+    },
+    {
+      "line": 9,
+      "start": 33.804333,
+      "end": 36.997291
+    },
+    {
+      "line": 10,
+      "start": 37.622291,
+      "end": 41.358666
+    },
+    {
+      "line": 11,
+      "start": 41.983708,
+      "end": 45.095124
+    },
+    {
+      "line": 12,
+      "start": 45.720125,
+      "end": 48.192916
+    },
+    {
+      "line": 13,
+      "start": 48.817916,
+      "end": 51.358666
+    },
+    {
+      "line": 14,
+      "start": 51.983708,
+      "end": 55.339666
+    },
+    {
+      "line": 15,
+      "start": 55.964666,
+      "end": 59.673916
+    },
+    {
+      "line": 16,
+      "start": 60.298916,
+      "end": 63.831541
+    },
+    {
+      "line": 17,
+      "start": 64.4565,
+      "end": 67.581499
+    },
+    {
+      "line": 18,
+      "start": 68.2065,
+      "end": 71.644
+    },
+    {
+      "line": 19,
+      "start": 72.269,
+      "end": 75.733708
+    },
+    {
+      "line": 20,
+      "start": 76.358708,
+      "end": 82.1875
+    },
+    {
+      "line": 21,
+      "start": 82.8125,
+      "end": 86.779874
+    }
+  ],
+  "audioMeasurements": {
+    "duration": 87.744,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 2105856,
+    "peak": 0.717376708984375,
+    "rms": 0.059351975470535556,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.22583333333333333,
+    "trailingQuietSeconds": 1.0093333333333334
+  },
+  "wordBoundaryCount": 56,
+  "audioBytes": 526464,
+  "audioSha256": "c177302c3348cc442c60dc65b2c1042eea6246502bc81be0877f380a7ea338a5",
+  "wordBoundarySha256": "6eede45d279473271b9c543f2469d84436b9c68c4076f901b871d298c9a9a24f",
+  "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+}

@@ -1,0 +1,76 @@
+{
+  "poemId": "ding-du-hu",
+  "title": "丁都护歌",
+  "sourceUrl": "https://zh.wikisource.org/zh-hans/御定全唐詩_(四庫全書本)/卷165",
+  "sourceText": "云阳上征去，两岸饶商贾。吴牛喘月时，拖船一何苦。水浊不可饮，壶浆半成土。一唱都护歌，心摧泪如雨。万人凿磐石，无由达江浒。君看石芒砀，掩泪悲千古。",
+  "sourceLines": [
+    "云阳上征去，两岸饶商贾。",
+    "吴牛喘月时，拖船一何苦。",
+    "水浊不可饮，壶浆半成土。",
+    "一唱都护歌，心摧泪如雨。",
+    "万人凿磐石，无由达江浒。",
+    "君看石芒砀，掩泪悲千古。"
+  ],
+  "sourceTextSha256": "41e8ecfea9fe2e2985927f43d2f9b1d7c66a54339a81c6cc83d852fb63e3fc6e",
+  "sourceSpokenCharacters": 60,
+  "alignedSpokenCharacters": 60,
+  "generation": "one continuous original poem, preserving original punctuation",
+  "engine": "Microsoft Edge online neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "upstream": "https://github.com/rany2/edge-tts",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "generatedAt": "2026-10-10T06:49:44.406627+00:00",
+  "validatedAt": "2026-10-10T06:49:47.272831+00:00",
+  "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+  "duration": 20.664,
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.104333,
+      "end": 2.767374
+    },
+    {
+      "line": 1,
+      "start": 3.39675,
+      "end": 6.046208
+    },
+    {
+      "line": 2,
+      "start": 6.657625,
+      "end": 9.592416
+    },
+    {
+      "line": 3,
+      "start": 10.217375,
+      "end": 12.758166
+    },
+    {
+      "line": 4,
+      "start": 13.369583,
+      "end": 16.222833
+    },
+    {
+      "line": 5,
+      "start": 16.820666,
+      "end": 19.714666
+    }
+  ],
+  "audioMeasurements": {
+    "duration": 20.664,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 495936,
+    "peak": 0.670379638671875,
+    "rms": 0.06545791281913776,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.24479166666666666,
+    "trailingQuietSeconds": 0.9917916666666666
+  },
+  "wordBoundaryCount": 39,
+  "audioBytes": 123984,
+  "audioSha256": "c45cffd695ba8af1cc60609a98559a32fae2dc9a20e0b92f8b827d2774962f0c",
+  "wordBoundarySha256": "1f366f96bb3e450f6252d8e523362d911427c9209e55a550c71629776f700b59",
+  "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+}

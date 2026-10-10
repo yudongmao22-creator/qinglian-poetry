@@ -1,0 +1,64 @@
+{
+  "poemId": "emei-shan-yue-ge",
+  "title": "峨眉山月歌",
+  "sourceUrl": "https://zh.wikisource.org/zh-hans/峨眉山月歌",
+  "sourceText": "峨眉山月半轮秋，影入平羌江水流。夜发清溪向三峡，思君不见下渝州。",
+  "sourceLines": [
+    "峨眉山月半轮秋，",
+    "影入平羌江水流。",
+    "夜发清溪向三峡，",
+    "思君不见下渝州。"
+  ],
+  "sourceTextSha256": "7a874e5f71f71aef011c405583f0defd8912e1ed78bf3eb4ef69aa00b32e7c57",
+  "sourceSpokenCharacters": 28,
+  "alignedSpokenCharacters": 28,
+  "generation": "one continuous original poem, preserving original punctuation",
+  "engine": "Microsoft Edge online neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "upstream": "https://github.com/rany2/edge-tts",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-8%",
+  "pitch": "+0Hz",
+  "generatedAt": "2026-10-10T06:49:16.369479+00:00",
+  "validatedAt": "2026-10-10T06:49:19.519944+00:00",
+  "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+  "duration": 8.88,
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.104333,
+      "end": 1.612499
+    },
+    {
+      "line": 1,
+      "start": 1.952166,
+      "end": 3.799999
+    },
+    {
+      "line": 2,
+      "start": 4.41575,
+      "end": 6.127708
+    },
+    {
+      "line": 3,
+      "start": 6.453791,
+      "end": 7.921208
+    }
+  ],
+  "audioMeasurements": {
+    "duration": 8.88,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 213120,
+    "peak": 0.524932861328125,
+    "rms": 0.05766589184488484,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.230375,
+    "trailingQuietSeconds": 0.9597916666666667
+  },
+  "wordBoundaryCount": 15,
+  "audioBytes": 53280,
+  "audioSha256": "30d3c02acd1f15eb9a260adc2b48eb20d1d4d001e75b45834640c64dbaced82e",
+  "wordBoundarySha256": "3e85ef945540b17da4c60c437ca20f3143d4838854ce704a8a9ac17f5cbf091d",
+  "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+}

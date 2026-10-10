@@ -1,0 +1,1063 @@
+{
+  "generatedAt": "2026-10-10T06:49:55.735954+00:00",
+  "recordings": [
+    {
+      "poemId": "emei-shan-yue-ge",
+      "title": "峨眉山月歌",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/峨眉山月歌",
+      "sourceText": "峨眉山月半轮秋，影入平羌江水流。夜发清溪向三峡，思君不见下渝州。",
+      "sourceLines": [
+        "峨眉山月半轮秋，",
+        "影入平羌江水流。",
+        "夜发清溪向三峡，",
+        "思君不见下渝州。"
+      ],
+      "sourceTextSha256": "7a874e5f71f71aef011c405583f0defd8912e1ed78bf3eb4ef69aa00b32e7c57",
+      "sourceSpokenCharacters": 28,
+      "alignedSpokenCharacters": 28,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:16.369479+00:00",
+      "validatedAt": "2026-10-10T06:49:19.519944+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 8.88,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 1.612499
+        },
+        {
+          "line": 1,
+          "start": 1.952166,
+          "end": 3.799999
+        },
+        {
+          "line": 2,
+          "start": 4.41575,
+          "end": 6.127708
+        },
+        {
+          "line": 3,
+          "start": 6.453791,
+          "end": 7.921208
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 8.88,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 213120,
+        "peak": 0.524932861328125,
+        "rms": 0.05766589184488484,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.230375,
+        "trailingQuietSeconds": 0.9597916666666667
+      },
+      "wordBoundaryCount": 15,
+      "audioBytes": 53280,
+      "audioSha256": "30d3c02acd1f15eb9a260adc2b48eb20d1d4d001e75b45834640c64dbaced82e",
+      "wordBoundarySha256": "3e85ef945540b17da4c60c437ca20f3143d4838854ce704a8a9ac17f5cbf091d",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "huang-he-lou",
+      "title": "黄鹤楼送孟浩然之广陵",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/黃鶴樓送孟浩然之廣陵",
+      "sourceText": "故人西辞黄鹤楼，烟花三月下扬州。孤帆远影碧空尽，唯见长江天际流。",
+      "sourceLines": [
+        "故人西辞黄鹤楼，",
+        "烟花三月下扬州。",
+        "孤帆远影碧空尽，",
+        "唯见长江天际流。"
+      ],
+      "sourceTextSha256": "e6abb85871b02dfbb59cbccf02d82910fe468fc2b8cda3f59e4bf229b2dec70f",
+      "sourceSpokenCharacters": 28,
+      "alignedSpokenCharacters": 28,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:46:21.864517+00:00",
+      "validatedAt": "2026-10-10T06:49:19.622635+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 8.928,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 1.680416
+        },
+        {
+          "line": 1,
+          "start": 2.033708,
+          "end": 3.569041
+        },
+        {
+          "line": 2,
+          "start": 4.198375,
+          "end": 5.720125
+        },
+        {
+          "line": 3,
+          "start": 6.195666,
+          "end": 7.975541
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 8.928,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 214272,
+        "peak": 0.4888916015625,
+        "rms": 0.05630684296874845,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.2215,
+        "trailingQuietSeconds": 0.9574583333333333
+      },
+      "wordBoundaryCount": 4,
+      "audioBytes": 53568,
+      "audioSha256": "bc79db6962ffbfad069de1cc6336f596094b4e9aefb9eb34ad9c958e1b5743e9",
+      "wordBoundarySha256": "7c474a39a1a5f0d31e956d8c32bf4be42973202fe7c8d9231af5f76d62a67fda",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "shu-dao-nan",
+      "title": "蜀道难",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/蜀道難_(李白)",
+      "sourceText": "噫吁嚱，危乎高哉！蜀道之难，难于上青天！蚕丛及鱼凫，开国何茫然！尔来四万八千岁，不与秦塞通人烟。西当太白有鸟道，可以横绝峨眉巅。地崩山摧壮士死，然后天梯石栈相钩连。上有六龙回日之高标，下有冲波逆折之回川。黄鹤之飞尚不得过，猿猱欲度愁攀援。青泥何盘盘，百步九折萦岩峦。扪参历井仰胁息，以手抚膺坐长叹。问君西游何时还？畏途巉岩不可攀。但见悲鸟号古木，雄飞雌从绕林间。又闻子规啼夜月，愁空山。蜀道之难，难于上青天，使人听此凋朱颜！连峰去天不盈尺，枯松倒挂倚绝壁。飞湍瀑流争喧豗，砯崖转石万壑雷。其险也如此，嗟尔远道之人胡为乎来哉！剑阁峥嵘而崔嵬，一夫当关，万夫莫开。所守或匪亲，化为狼与豺。朝避猛虎，夕避长蛇；磨牙吮血，杀人如麻。锦城虽云乐，不如早还家。蜀道之难，难于上青天，侧身西望长咨嗟！",
+      "sourceLines": [
+        "噫吁嚱，危乎高哉！",
+        "蜀道之难，难于上青天！",
+        "蚕丛及鱼凫，开国何茫然！",
+        "尔来四万八千岁，不与秦塞通人烟。",
+        "西当太白有鸟道，可以横绝峨眉巅。",
+        "地崩山摧壮士死，然后天梯石栈相钩连。",
+        "上有六龙回日之高标，下有冲波逆折之回川。",
+        "黄鹤之飞尚不得过，猿猱欲度愁攀援。",
+        "青泥何盘盘，百步九折萦岩峦。",
+        "扪参历井仰胁息，以手抚膺坐长叹。",
+        "问君西游何时还？畏途巉岩不可攀。",
+        "但见悲鸟号古木，雄飞雌从绕林间。",
+        "又闻子规啼夜月，愁空山。",
+        "蜀道之难，难于上青天，使人听此凋朱颜！",
+        "连峰去天不盈尺，枯松倒挂倚绝壁。",
+        "飞湍瀑流争喧豗，砯崖转石万壑雷。",
+        "其险也如此，嗟尔远道之人胡为乎来哉！",
+        "剑阁峥嵘而崔嵬，一夫当关，万夫莫开。",
+        "所守或匪亲，化为狼与豺。",
+        "朝避猛虎，夕避长蛇；磨牙吮血，杀人如麻。",
+        "锦城虽云乐，不如早还家。",
+        "蜀道之难，难于上青天，侧身西望长咨嗟！"
+      ],
+      "sourceTextSha256": "9729f9a8dca806907d973cac82cebcf9d5bcd85172e93c25f9cbb6f933fd13b2",
+      "sourceSpokenCharacters": 294,
+      "alignedSpokenCharacters": 294,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:19.630284+00:00",
+      "validatedAt": "2026-10-10T06:49:25.965370+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 96.648,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 2.291833
+        },
+        {
+          "line": 1,
+          "start": 2.921208,
+          "end": 6.684791
+        },
+        {
+          "line": 2,
+          "start": 7.309791,
+          "end": 10.570624
+        },
+        {
+          "line": 3,
+          "start": 11.195666,
+          "end": 14.320666
+        },
+        {
+          "line": 4,
+          "start": 14.945666,
+          "end": 18.070625
+        },
+        {
+          "line": 5,
+          "start": 18.695666,
+          "end": 22.77175
+        },
+        {
+          "line": 6,
+          "start": 23.383166,
+          "end": 27.758166
+        },
+        {
+          "line": 7,
+          "start": 28.383166,
+          "end": 32.296166
+        },
+        {
+          "line": 8,
+          "start": 32.921208,
+          "end": 36.168457
+        },
+        {
+          "line": 9,
+          "start": 36.793458,
+          "end": 40.434749
+        },
+        {
+          "line": 10,
+          "start": 41.059791,
+          "end": 45.135874
+        },
+        {
+          "line": 11,
+          "start": 45.760875,
+          "end": 49.701082
+        },
+        {
+          "line": 12,
+          "start": 50.326083,
+          "end": 53.057041
+        },
+        {
+          "line": 13,
+          "start": 53.668458,
+          "end": 59.184791
+        },
+        {
+          "line": 14,
+          "start": 59.809791,
+          "end": 63.383166
+        },
+        {
+          "line": 15,
+          "start": 64.008166,
+          "end": 67.812499
+        },
+        {
+          "line": 16,
+          "start": 68.4375,
+          "end": 71.983708
+        },
+        {
+          "line": 17,
+          "start": 72.608708,
+          "end": 76.997291
+        },
+        {
+          "line": 18,
+          "start": 77.622291,
+          "end": 80.366832
+        },
+        {
+          "line": 19,
+          "start": 80.991833,
+          "end": 86.317916
+        },
+        {
+          "line": 20,
+          "start": 86.942916,
+          "end": 89.442958
+        },
+        {
+          "line": 21,
+          "start": 90.067916,
+          "end": 95.692958
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 96.648,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 2319552,
+        "peak": 0.789947509765625,
+        "rms": 0.056869311452739796,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.25916666666666666,
+        "trailingQuietSeconds": 0.9405833333333333
+      },
+      "wordBoundaryCount": 64,
+      "audioBytes": 579888,
+      "audioSha256": "ec28e756a89c629051b7380d51da112491c205d602b9f759b465a2754b67d909",
+      "wordBoundarySha256": "a7f46711780229eb6df0037241cdefcc578ce46c8aded21023a451555203acaa",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "xing-lu-nan",
+      "title": "行路难·其一",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/行路難_(金樽清酒斗十千)",
+      "sourceText": "金樽清酒斗十千，玉盘珍羞直万钱。停杯投箸不能食，拔剑四顾心茫然。欲渡黄河冰塞川，将登太行雪满山。闲来垂钓碧溪上，忽复乘舟梦日边。行路难！行路难！多歧路，今安在？长风破浪会有时，直挂云帆济沧海。",
+      "sourceLines": [
+        "金樽清酒斗十千，玉盘珍羞直万钱。",
+        "停杯投箸不能食，拔剑四顾心茫然。",
+        "欲渡黄河冰塞川，将登太行雪满山。",
+        "闲来垂钓碧溪上，忽复乘舟梦日边。",
+        "行路难！行路难！多歧路，今安在？",
+        "长风破浪会有时，直挂云帆济沧海。"
+      ],
+      "sourceTextSha256": "a33239a4a56ceda223f1058638b97046d60de9260aaa754fc9e642d95f6f17a6",
+      "sourceSpokenCharacters": 82,
+      "alignedSpokenCharacters": 82,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:25.972938+00:00",
+      "validatedAt": "2026-10-10T06:49:31.239615+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 26.784,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 3.8
+        },
+        {
+          "line": 1,
+          "start": 4.429333,
+          "end": 7.893999
+        },
+        {
+          "line": 2,
+          "start": 8.519041,
+          "end": 12.187499
+        },
+        {
+          "line": 3,
+          "start": 12.8125,
+          "end": 16.222832
+        },
+        {
+          "line": 4,
+          "start": 16.847833,
+          "end": 21.644041
+        },
+        {
+          "line": 5,
+          "start": 22.255416,
+          "end": 25.815207
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 26.784,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 642816,
+        "peak": 0.70416259765625,
+        "rms": 0.05663757794710454,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.206375,
+        "trailingQuietSeconds": 0.98675
+      },
+      "wordBoundaryCount": 22,
+      "audioBytes": 160704,
+      "audioSha256": "ce2c6bd66738e0aa2412a17189ad0bf67e11144df813ac57b52ce41afab7c3ea",
+      "wordBoundarySha256": "a05b16a18579565777ad02324d8b1715a05a10723012cb39427012ffc32ad5bc",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "meng-you-tian-mu",
+      "title": "梦游天姥吟留别",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/夢遊天姥吟留別",
+      "sourceText": "海客谈瀛洲，烟涛微茫信难求。越人语天姥，云霞明灭或可睹。天姥连天向天横，势拔五岳掩赤城。天台四万八千丈，对此欲倒东南倾。我欲因之梦吴越，一夜飞度镜湖月。湖月照我影，送我至剡溪。谢公宿处今尚在，渌水荡漾清猿啼。脚著谢公屐，身登青云梯。半壁见海日，空中闻天鸡。千岩万转路不定，迷花倚石忽已暝。熊咆龙吟殷岩泉，栗深林兮惊层巅。云青青兮欲雨，水澹澹兮生烟。列缺霹雳，丘峦崩摧。洞天石扉，訇然中开。青冥浩荡不见底，日月照耀金银台。霓为衣兮风为马，云之君兮纷纷而来下。虎鼓瑟兮鸾回车，仙之人兮列如麻。忽魂悸以魄动，恍惊起而长嗟。惟觉时之枕席，失向来之烟霞。世间行乐亦如此，古来万事东流水。别君去兮何时还？且放白鹿青崖间，须行即骑访名山。安能摧眉折腰事权贵，使我不得开心颜。",
+      "sourceLines": [
+        "海客谈瀛洲，烟涛微茫信难求。",
+        "越人语天姥，云霞明灭或可睹。",
+        "天姥连天向天横，势拔五岳掩赤城。",
+        "天台四万八千丈，对此欲倒东南倾。",
+        "我欲因之梦吴越，一夜飞度镜湖月。",
+        "湖月照我影，送我至剡溪。",
+        "谢公宿处今尚在，渌水荡漾清猿啼。",
+        "脚著谢公屐，身登青云梯。",
+        "半壁见海日，空中闻天鸡。",
+        "千岩万转路不定，迷花倚石忽已暝。",
+        "熊咆龙吟殷岩泉，栗深林兮惊层巅。",
+        "云青青兮欲雨，水澹澹兮生烟。",
+        "列缺霹雳，丘峦崩摧。",
+        "洞天石扉，訇然中开。",
+        "青冥浩荡不见底，日月照耀金银台。",
+        "霓为衣兮风为马，云之君兮纷纷而来下。",
+        "虎鼓瑟兮鸾回车，仙之人兮列如麻。",
+        "忽魂悸以魄动，恍惊起而长嗟。",
+        "惟觉时之枕席，失向来之烟霞。",
+        "世间行乐亦如此，古来万事东流水。",
+        "别君去兮何时还？且放白鹿青崖间，须行即骑访名山。",
+        "安能摧眉折腰事权贵，使我不得开心颜。"
+      ],
+      "sourceTextSha256": "d72e42f36db581b2b3ba96c09e8bfce711c819a0de221d0b1d1807188073cd13",
+      "sourceSpokenCharacters": 285,
+      "alignedSpokenCharacters": 285,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:31.246930+00:00",
+      "validatedAt": "2026-10-10T06:49:38.304026+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 87.744,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 3.338041
+        },
+        {
+          "line": 1,
+          "start": 3.953791,
+          "end": 7.173874
+        },
+        {
+          "line": 2,
+          "start": 7.77175,
+          "end": 11.277166
+        },
+        {
+          "line": 3,
+          "start": 11.902166,
+          "end": 15.516291
+        },
+        {
+          "line": 4,
+          "start": 16.141291,
+          "end": 19.347833
+        },
+        {
+          "line": 5,
+          "start": 19.972833,
+          "end": 22.432083
+        },
+        {
+          "line": 6,
+          "start": 23.057083,
+          "end": 26.562499
+        },
+        {
+          "line": 7,
+          "start": 27.173916,
+          "end": 29.796166
+        },
+        {
+          "line": 8,
+          "start": 30.421208,
+          "end": 33.179333
+        },
+        {
+          "line": 9,
+          "start": 33.804333,
+          "end": 36.997291
+        },
+        {
+          "line": 10,
+          "start": 37.622291,
+          "end": 41.358666
+        },
+        {
+          "line": 11,
+          "start": 41.983708,
+          "end": 45.095124
+        },
+        {
+          "line": 12,
+          "start": 45.720125,
+          "end": 48.192916
+        },
+        {
+          "line": 13,
+          "start": 48.817916,
+          "end": 51.358666
+        },
+        {
+          "line": 14,
+          "start": 51.983708,
+          "end": 55.339666
+        },
+        {
+          "line": 15,
+          "start": 55.964666,
+          "end": 59.673916
+        },
+        {
+          "line": 16,
+          "start": 60.298916,
+          "end": 63.831541
+        },
+        {
+          "line": 17,
+          "start": 64.4565,
+          "end": 67.581499
+        },
+        {
+          "line": 18,
+          "start": 68.2065,
+          "end": 71.644
+        },
+        {
+          "line": 19,
+          "start": 72.269,
+          "end": 75.733708
+        },
+        {
+          "line": 20,
+          "start": 76.358708,
+          "end": 82.1875
+        },
+        {
+          "line": 21,
+          "start": 82.8125,
+          "end": 86.779874
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 87.744,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 2105856,
+        "peak": 0.717376708984375,
+        "rms": 0.059351975470535556,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.22583333333333333,
+        "trailingQuietSeconds": 1.0093333333333334
+      },
+      "wordBoundaryCount": 56,
+      "audioBytes": 526464,
+      "audioSha256": "c177302c3348cc442c60dc65b2c1042eea6246502bc81be0877f380a7ea338a5",
+      "wordBoundarySha256": "6eede45d279473271b9c543f2469d84436b9c68c4076f901b871d298c9a9a24f",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "xuan-zhou",
+      "title": "宣州谢朓楼饯别校书叔云",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/宣州謝朓樓餞別校書叔雲",
+      "sourceText": "弃我去者，昨日之日不可留。乱我心者，今日之日多烦忧。长风万里送秋雁，对此可以酣高楼。蓬莱文章建安骨，中间小谢又清发。俱怀逸兴壮思飞，欲上青天揽明月。抽刀断水水更流，举杯消愁愁更愁。人生在世不称意，明朝散发弄扁舟。",
+      "sourceLines": [
+        "弃我去者，昨日之日不可留。",
+        "乱我心者，今日之日多烦忧。",
+        "长风万里送秋雁，对此可以酣高楼。",
+        "蓬莱文章建安骨，中间小谢又清发。",
+        "俱怀逸兴壮思飞，欲上青天揽明月。",
+        "抽刀断水水更流，举杯消愁愁更愁。",
+        "人生在世不称意，明朝散发弄扁舟。"
+      ],
+      "sourceTextSha256": "4015aeb88e902ad0b09aad3bccd66b34ebb29563466a54aa3d914e629a3a8deb",
+      "sourceSpokenCharacters": 92,
+      "alignedSpokenCharacters": 92,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:38.311843+00:00",
+      "validatedAt": "2026-10-10T06:49:42.158787+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 28.392,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 2.848916
+        },
+        {
+          "line": 1,
+          "start": 3.464666,
+          "end": 6.331541
+        },
+        {
+          "line": 2,
+          "start": 6.956541,
+          "end": 10.557083
+        },
+        {
+          "line": 3,
+          "start": 11.168458,
+          "end": 14.741833
+        },
+        {
+          "line": 4,
+          "start": 15.366833,
+          "end": 18.478291
+        },
+        {
+          "line": 5,
+          "start": 19.10325,
+          "end": 22.948375
+        },
+        {
+          "line": 6,
+          "start": 23.559791,
+          "end": 27.432083
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 28.392,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 681408,
+        "peak": 0.652923583984375,
+        "rms": 0.05713465652134645,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.20870833333333333,
+        "trailingQuietSeconds": 0.9617916666666667
+      },
+      "wordBoundaryCount": 35,
+      "audioBytes": 170352,
+      "audioSha256": "19590999c500203f9da8b281d9bce083e025c62febd177ce0e16a9904aa80500",
+      "wordBoundarySha256": "23473787755da6d6882fb7908715406ce7bc0f9d0ad005244bbd51e115a9be63",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "qiu-pu-14",
+      "title": "秋浦歌·其十四",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/秋浦歌#十四",
+      "sourceText": "炉火照天地，红星乱紫烟。赧郎明月夜，歌曲动寒川。",
+      "sourceLines": [
+        "炉火照天地，",
+        "红星乱紫烟。",
+        "赧郎明月夜，",
+        "歌曲动寒川。"
+      ],
+      "sourceTextSha256": "be5d965ae3eb8d55735da83fc26e2be7716372eb76dde5fcdbd6c20be63e21a5",
+      "sourceSpokenCharacters": 20,
+      "alignedSpokenCharacters": 20,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:42.165164+00:00",
+      "validatedAt": "2026-10-10T06:49:44.398504+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 7.128,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 1.286416
+        },
+        {
+          "line": 1,
+          "start": 1.734791,
+          "end": 2.984791
+        },
+        {
+          "line": 2,
+          "start": 3.600541,
+          "end": 4.646749
+        },
+        {
+          "line": 3,
+          "start": 4.918458,
+          "end": 6.182082
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 7.128,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 171072,
+        "peak": 0.618255615234375,
+        "rms": 0.06017271160643915,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.23058333333333333,
+        "trailingQuietSeconds": 0.9379166666666666
+      },
+      "wordBoundaryCount": 10,
+      "audioBytes": 42768,
+      "audioSha256": "5ffe2d5475dd0550a7494466f665b18bab89c90f4b54d5d73d766eff0f56943e",
+      "wordBoundarySha256": "40d01921d5ad9898441dae258a2a561431d85fa266ab31e3f10b40735894ca56",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "ding-du-hu",
+      "title": "丁都护歌",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/御定全唐詩_(四庫全書本)/卷165",
+      "sourceText": "云阳上征去，两岸饶商贾。吴牛喘月时，拖船一何苦。水浊不可饮，壶浆半成土。一唱都护歌，心摧泪如雨。万人凿磐石，无由达江浒。君看石芒砀，掩泪悲千古。",
+      "sourceLines": [
+        "云阳上征去，两岸饶商贾。",
+        "吴牛喘月时，拖船一何苦。",
+        "水浊不可饮，壶浆半成土。",
+        "一唱都护歌，心摧泪如雨。",
+        "万人凿磐石，无由达江浒。",
+        "君看石芒砀，掩泪悲千古。"
+      ],
+      "sourceTextSha256": "41e8ecfea9fe2e2985927f43d2f9b1d7c66a54339a81c6cc83d852fb63e3fc6e",
+      "sourceSpokenCharacters": 60,
+      "alignedSpokenCharacters": 60,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:44.406627+00:00",
+      "validatedAt": "2026-10-10T06:49:47.272831+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 20.664,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 2.767374
+        },
+        {
+          "line": 1,
+          "start": 3.39675,
+          "end": 6.046208
+        },
+        {
+          "line": 2,
+          "start": 6.657625,
+          "end": 9.592416
+        },
+        {
+          "line": 3,
+          "start": 10.217375,
+          "end": 12.758166
+        },
+        {
+          "line": 4,
+          "start": 13.369583,
+          "end": 16.222833
+        },
+        {
+          "line": 5,
+          "start": 16.820666,
+          "end": 19.714666
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 20.664,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 495936,
+        "peak": 0.670379638671875,
+        "rms": 0.06545791281913776,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.24479166666666666,
+        "trailingQuietSeconds": 0.9917916666666666
+      },
+      "wordBoundaryCount": 39,
+      "audioBytes": 123984,
+      "audioSha256": "c45cffd695ba8af1cc60609a98559a32fae2dc9a20e0b92f8b827d2774962f0c",
+      "wordBoundarySha256": "1f366f96bb3e450f6252d8e523362d911427c9209e55a550c71629776f700b59",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "gu-feng-19",
+      "title": "古风·其十九",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/古風_(西嶽蓮花山)",
+      "sourceText": "西上莲花山，迢迢见明星。素手把芙蓉，虚步蹑太清。霓裳曳广带，飘拂升天行。邀我登云台，高揖卫叔卿。恍恍与之去，驾鸿凌紫冥。俯视洛阳川，茫茫走胡兵。流血涂野草，豺狼尽冠缨。",
+      "sourceLines": [
+        "西上莲花山，",
+        "迢迢见明星。",
+        "素手把芙蓉，",
+        "虚步蹑太清。",
+        "霓裳曳广带，",
+        "飘拂升天行。",
+        "邀我登云台，",
+        "高揖卫叔卿。",
+        "恍恍与之去，",
+        "驾鸿凌紫冥。",
+        "俯视洛阳川，",
+        "茫茫走胡兵。",
+        "流血涂野草，",
+        "豺狼尽冠缨。"
+      ],
+      "sourceTextSha256": "50a9c4dd2e88477216ad613cd553d13e68cb5b04c9ee942c469b6a3b42637d66",
+      "sourceSpokenCharacters": 70,
+      "alignedSpokenCharacters": 70,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:47.279980+00:00",
+      "validatedAt": "2026-10-10T06:49:50.294138+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 23.592,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 1.286416
+        },
+        {
+          "line": 1,
+          "start": 1.503791,
+          "end": 2.821707
+        },
+        {
+          "line": 2,
+          "start": 3.451083,
+          "end": 4.633124
+        },
+        {
+          "line": 3,
+          "start": 4.877708,
+          "end": 6.073374
+        },
+        {
+          "line": 4,
+          "start": 6.684791,
+          "end": 7.880416
+        },
+        {
+          "line": 5,
+          "start": 8.179333,
+          "end": 9.551625
+        },
+        {
+          "line": 6,
+          "start": 10.163041,
+          "end": 11.249999
+        },
+        {
+          "line": 7,
+          "start": 11.535333,
+          "end": 12.649458
+        },
+        {
+          "line": 8,
+          "start": 13.260875,
+          "end": 14.402166
+        },
+        {
+          "line": 9,
+          "start": 14.823375,
+          "end": 15.964666
+        },
+        {
+          "line": 10,
+          "start": 16.589666,
+          "end": 17.907624
+        },
+        {
+          "line": 11,
+          "start": 18.233708,
+          "end": 19.293458
+        },
+        {
+          "line": 12,
+          "start": 19.891291,
+          "end": 21.154874
+        },
+        {
+          "line": 13,
+          "start": 21.413041,
+          "end": 22.635874
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 23.592,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 566208,
+        "peak": 0.78900146484375,
+        "rms": 0.06370353671704727,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.21079166666666665,
+        "trailingQuietSeconds": 0.9397916666666667
+      },
+      "wordBoundaryCount": 42,
+      "audioBytes": 141552,
+      "audioSha256": "c5a4e426deea639c0328668568506e0aed4dfb05d0eb3cb373b3acc5ac998fd5",
+      "wordBoundarySha256": "2c73d58e494d780370f876a63dddf48aee7bf077b272d8338d3d5f4e461f226e",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "gu-feng-24",
+      "title": "古风·其二十四",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/古風_(大車揚飛塵)",
+      "sourceText": "大车扬飞尘，亭午暗阡陌。中贵多黄金，连云开甲宅。路逢斗鸡者，冠盖何辉赫。鼻息干虹霓，行人皆怵惕。世无洗耳翁，谁知尧与跖。",
+      "sourceLines": [
+        "大车扬飞尘，",
+        "亭午暗阡陌。",
+        "中贵多黄金，",
+        "连云开甲宅。",
+        "路逢斗鸡者，",
+        "冠盖何辉赫。",
+        "鼻息干虹霓，",
+        "行人皆怵惕。",
+        "世无洗耳翁，",
+        "谁知尧与跖。"
+      ],
+      "sourceTextSha256": "a24a1c224b6ad185e545d4f239a6ec2075b57788bb5b7547c2bb31fd8fe3b11a",
+      "sourceSpokenCharacters": 50,
+      "alignedSpokenCharacters": 50,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:50.300570+00:00",
+      "validatedAt": "2026-10-10T06:49:53.477691+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 16.848,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 1.422291
+        },
+        {
+          "line": 1,
+          "start": 1.65325,
+          "end": 2.794583
+        },
+        {
+          "line": 2,
+          "start": 3.423916,
+          "end": 4.687499
+        },
+        {
+          "line": 3,
+          "start": 4.986416,
+          "end": 6.182083
+        },
+        {
+          "line": 4,
+          "start": 6.807083,
+          "end": 7.961958
+        },
+        {
+          "line": 5,
+          "start": 8.179333,
+          "end": 9.388583
+        },
+        {
+          "line": 6,
+          "start": 10.013583,
+          "end": 11.182041
+        },
+        {
+          "line": 7,
+          "start": 11.385875,
+          "end": 12.622291
+        },
+        {
+          "line": 8,
+          "start": 13.233708,
+          "end": 14.442957
+        },
+        {
+          "line": 9,
+          "start": 14.701083,
+          "end": 15.923874
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 16.848,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 404352,
+        "peak": 0.71624755859375,
+        "rms": 0.061067204172429786,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.21879166666666666,
+        "trailingQuietSeconds": 0.94125
+      },
+      "wordBoundaryCount": 32,
+      "audioBytes": 101088,
+      "audioSha256": "230e77286835cbc4c2cd5190b581a829b6328d18e5ba70f58dc2e6e185cd05fb",
+      "wordBoundarySha256": "f43859be3a266a162f9e927909faf243aa01365dcb7cfec0eb27cba4a81e129f",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    },
+    {
+      "poemId": "zeng-wang-lun",
+      "title": "赠汪伦",
+      "sourceUrl": "https://zh.wikisource.org/zh-hans/贈汪倫",
+      "sourceText": "李白乘舟将欲行，忽闻岸上踏歌声。桃花潭水深千尺，不及汪伦送我情。",
+      "sourceLines": [
+        "李白乘舟将欲行，",
+        "忽闻岸上踏歌声。",
+        "桃花潭水深千尺，",
+        "不及汪伦送我情。"
+      ],
+      "sourceTextSha256": "07a4e03a1af27b5e01fcf005101837c85f28fe282ed67bc448e17b48af660c96",
+      "sourceSpokenCharacters": 28,
+      "alignedSpokenCharacters": 28,
+      "generation": "one continuous original poem, preserving original punctuation",
+      "engine": "Microsoft Edge online neural TTS via edge-tts",
+      "libraryVersion": "7.2.8",
+      "upstream": "https://github.com/rany2/edge-tts",
+      "voice": "zh-CN-YunxiNeural",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "generatedAt": "2026-10-10T06:49:53.483856+00:00",
+      "validatedAt": "2026-10-10T06:49:55.728331+00:00",
+      "timingSource": "service WordBoundary offset and duration (100 ns ticks)",
+      "duration": 8.808,
+      "cues": [
+        {
+          "line": 0,
+          "start": 0.104333,
+          "end": 1.761958
+        },
+        {
+          "line": 1,
+          "start": 2.006541,
+          "end": 3.609791
+        },
+        {
+          "line": 2,
+          "start": 4.225541,
+          "end": 5.937499
+        },
+        {
+          "line": 3,
+          "start": 6.236416,
+          "end": 7.853249
+        }
+      ],
+      "audioMeasurements": {
+        "duration": 8.808,
+        "sampleRate": 24000,
+        "channels": 1,
+        "decodedSamples": 211392,
+        "peak": 0.731689453125,
+        "rms": 0.058247631122116394,
+        "clippedSamples": 0,
+        "leadingQuietSeconds": 0.22425,
+        "trailingQuietSeconds": 0.9482083333333333
+      },
+      "wordBoundaryCount": 4,
+      "audioBytes": 52848,
+      "audioSha256": "5f91174653034c6821dc4256eb8235e247f398b27ac99035189a2279c9911525",
+      "wordBoundarySha256": "e15d7fb53167a78c6441890d934dae5d97a0590ede97409484aae7a5a4a2ddb5",
+      "speechContent": "public-domain Li Bai original poetry only; no user/private data"
+    }
+  ]
+}
