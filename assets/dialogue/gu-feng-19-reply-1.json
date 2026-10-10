@@ -1,0 +1,216 @@
+{
+  "id": "gu-feng-19-reply-1",
+  "sourceText": "你看到了转折。再问一问它为何落在“流血”与“豺狼”上，便不只是换了风景，而是换出一声针对人世的痛问。",
+  "sourceTextSha256": "77d553c596ebd21b37185908e761ca7cc0009b72c7aa983e184c5be306b8819d",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:54.706767+00:00",
+  "spokenCharacters": 42,
+  "duration": 10.248,
+  "audioBytes": 61488,
+  "audioSha256": "e1b41738ba4b8cc5b725ac3caa49b21312acf527a8e9656abefbf69c5563a989",
+  "audioMeasurements": {
+    "duration": 10.248,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 245952,
+    "peak": 0.563262939453125,
+    "rms": 0.05415756810644653,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.35570833333333335,
+    "trailingQuietSeconds": 0.9342083333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.342791
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2706250,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3850410,
+      "duration": 2577500,
+      "text": "看到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6427910,
+      "duration": 644160,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7200830,
+      "duration": 5025830,
+      "text": "转折"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18170000,
+      "duration": 1804160,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19974160,
+      "duration": 1417500,
+      "text": "问"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21520410,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22551660,
+      "duration": 1675000,
+      "text": "问"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24226660,
+      "duration": 3995000,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29252500,
+      "duration": 3995000,
+      "text": "为何"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33376250,
+      "duration": 1288750,
+      "text": "落"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34665000,
+      "duration": 1160000,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36082500,
+      "duration": 3092910,
+      "text": "流血"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39432910,
+      "duration": 773330,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40335000,
+      "duration": 4639160,
+      "text": "豺狼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44974160,
+      "duration": 2706250,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50000000,
+      "duration": 1675410,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51804160,
+      "duration": 2835000,
+      "text": "不只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54639160,
+      "duration": 1030830,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55927910,
+      "duration": 1675000,
+      "text": "换"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57602910,
+      "duration": 644160,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58376250,
+      "duration": 3995000,
+      "text": "风景"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65979580,
+      "duration": 5154580,
+      "text": "而是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71262910,
+      "duration": 3350410,
+      "text": "换出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74742080,
+      "duration": 1160000,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75902080,
+      "duration": 3608330,
+      "text": "声"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80670000,
+      "duration": 4252500,
+      "text": "针对"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85051660,
+      "duration": 3479160,
+      "text": "人世"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88530830,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89304160,
+      "duration": 4123750,
+      "text": "痛问"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

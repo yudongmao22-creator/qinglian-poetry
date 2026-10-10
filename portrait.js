@@ -1,10 +1,12 @@
 // Original imagegen RGBA artwork remains intact. Only display-time SVG masks
-// isolate painted hair/sleeves; the face, anatomy and props are never redrawn.
+// isolate painted head/hair/sleeves; the face and props are never redrawn.
 const SVG = 'http://www.w3.org/2000/svg';
 const ASSET_ROOT = new URL('./assets/libai/', import.meta.url);
 let instanceId = 0;
 const hairRight = 'M638 217 C710 227 814 255 870 319 Q949 390 942 547 L763 537 Q699 452 691 353 Z';
 const sleeveRight = 'M773 629 Q841 690 875 789 L887 876 Q862 957 790 971 L748 919 Q793 835 755 746 Z';
+const headFront = ['M383 63 Q415 20 490 32 Q557 35 581 111 L567 216 Q545 282 508 318 L455 322 Q405 296 383 247 Q353 163 383 63 Z', 493, 301];
+const headSide = ['M491 46 Q530 11 584 28 Q626 27 643 89 L638 160 Q635 214 588 264 L551 284 L505 262 Q480 225 478 154 Z', 558, 266];
 const POSES = {
   neutral: { label: '自然站立', offset: [0, 0], hair: [hairRight, 641, 229], sleeve: [sleeveRight, 757, 637] },
   sleeve: { label: '迎风拂袖', offset: [0, 0], hair: [hairRight, 642, 227], sleeve: ['M347 276 L285 255 L257 116 L164 106 L145 298 L23 421 L49 551 L77 735 L149 858 L305 904 L353 734 L296 533 L355 382 Z', 353, 320], gesture: true },
@@ -18,17 +20,25 @@ const STYLE = `
 .libai-portrait{position:absolute;inset:0;pointer-events:none;isolation:isolate;contain:layout style;}
 .libai-portrait .portrait-layer{position:absolute;inset:0;opacity:0;transition:opacity .28s ease;will-change:opacity;}
 .libai-portrait .portrait-svg{display:block;width:100%;height:100%;overflow:visible;}
-.libai-portrait .portrait-breath{transform-box:view-box;transform-origin:512px 1240px;animation:libai-breathe 5.8s ease-in-out infinite;}
+.libai-portrait .portrait-breath{transform-box:view-box;transform-origin:512px 1240px;animation:libai-breathe 5.4s ease-in-out infinite;}
+.libai-portrait .portrait-head{transform-box:view-box;animation:libai-head-idle 7.6s ease-in-out infinite;}
 .libai-portrait .portrait-hair{transform-box:view-box;animation:libai-hair-wind 6.7s ease-in-out infinite;}
-.libai-portrait .portrait-sleeve{transform-box:view-box;animation:libai-sleeve-wind 7.3s ease-in-out infinite;}
-.libai-portrait .portrait-gesture{animation:libai-cup-gesture 8.1s ease-in-out infinite;}
+.libai-portrait .portrait-sleeve{transform-box:view-box;animation:libai-sleeve-wind 6.1s ease-in-out infinite;}
+.libai-portrait .portrait-gesture{animation:libai-cup-gesture 5.3s ease-in-out infinite;}
+.libai-portrait.is-speaking .portrait-head{animation:libai-head-speech 2.15s ease-in-out infinite;}
+.libai-portrait.is-speaking .portrait-gesture{animation:libai-speaking-gesture 3.6s ease-in-out infinite;}
+.libai-portrait.is-reacting .portrait-head{animation:libai-response-nod 1s ease-in-out both;}
 .libai-portrait.is-reduced .portrait-layer{transition:none!important;}
-.libai-portrait.is-reduced .portrait-breath,.libai-portrait.is-reduced .portrait-hair,.libai-portrait.is-reduced .portrait-sleeve{animation:none!important;transform:none!important;}
-.libai-portrait.is-suspended .portrait-breath,.libai-portrait.is-suspended .portrait-hair,.libai-portrait.is-suspended .portrait-sleeve{animation-play-state:paused!important;}
-@keyframes libai-breathe{0%,100%{transform:translateY(0) scale(1)}48%{transform:translateY(-1.5px) scale(1.001,1.0015)}}
-@keyframes libai-hair-wind{0%,100%{transform:rotate(-.35deg) translateX(0)}45%{transform:rotate(.58deg) translateX(1px)}72%{transform:rotate(.05deg) translateX(.3px)}}
-@keyframes libai-sleeve-wind{0%,100%{transform:rotate(-.2deg)}50%{transform:rotate(.55deg)}73%{transform:rotate(.1deg)}}
-@keyframes libai-cup-gesture{0%,100%{transform:rotate(-.2deg)}35%{transform:rotate(1.05deg)}57%{transform:rotate(.6deg)}78%{transform:rotate(.15deg)}}
+.libai-portrait.is-reduced .portrait-breath,.libai-portrait.is-reduced .portrait-head,.libai-portrait.is-reduced .portrait-hair,.libai-portrait.is-reduced .portrait-sleeve{animation:none!important;transform:none!important;}
+.libai-portrait.is-suspended .portrait-breath,.libai-portrait.is-suspended .portrait-head,.libai-portrait.is-suspended .portrait-hair,.libai-portrait.is-suspended .portrait-sleeve{animation-play-state:paused!important;}
+@keyframes libai-breathe{0%,100%{transform:translateY(0) scale(1)}48%{transform:translateY(-7px) scale(1.004,1.006)}}
+@keyframes libai-head-idle{0%,100%{transform:rotate(-.45deg)}42%{transform:rotate(1.15deg)}76%{transform:rotate(.2deg)}}
+@keyframes libai-head-speech{0%,100%{transform:rotate(-.6deg) translateY(0)}28%{transform:rotate(1.7deg) translateY(2px)}58%{transform:rotate(-1.2deg) translateY(-1px)}80%{transform:rotate(.5deg)}}
+@keyframes libai-response-nod{0%,100%{transform:rotate(0)}44%{transform:rotate(3deg) translateY(3px)}72%{transform:rotate(-.8deg)}}
+@keyframes libai-hair-wind{0%,100%{transform:rotate(-.8deg) translateX(0)}45%{transform:rotate(1.65deg) translateX(3px)}72%{transform:rotate(.2deg) translateX(1px)}}
+@keyframes libai-sleeve-wind{0%,100%{transform:rotate(-.65deg)}50%{transform:rotate(2.2deg)}73%{transform:rotate(.4deg)}}
+@keyframes libai-cup-gesture{0%,100%{transform:rotate(-.4deg)}35%{transform:rotate(3.8deg)}57%{transform:rotate(1.2deg)}78%{transform:rotate(.3deg)}}
+@keyframes libai-speaking-gesture{0%,100%{transform:rotate(-.5deg)}32%{transform:rotate(5deg)}60%{transform:rotate(1.8deg)}82%{transform:rotate(3deg)}}
 `;
 
 /** Six actual illustrated poses with restrained local motion and crossfades.
@@ -43,7 +53,7 @@ export function createPortrait(container, { reducedMotion = false } = {}) {
   const slot = doc.createElement('div'); slot.className = 'portrait-slot libai-portrait'; slot.setAttribute('aria-hidden', 'true');
   const style = doc.createElement('style'); style.textContent = STYLE; slot.append(style); container.append(slot);
   const loaded = new Map(), pendingImages = new Map(), timers = new Set(), frames = new Set();
-  let reduced = Boolean(reducedMotion), destroyed = false, request = 0, layerId = 0, activeLayer = null, activePose = null;
+  let reduced = Boolean(reducedMotion), destroyed = false, request = 0, layerId = 0, activeLayer = null, activePose = null, visible = true, reactionTimer = null;
   function element(name, attributes = {}) { const node = doc.createElementNS(SVG, name); for (const [key, value] of Object.entries(attributes)) node.setAttribute(key, String(value)); return node; }
   function image(href, attributes = {}) { return element('image', { href, width: 1024, height: 1536, class: 'portrait-image', ...attributes }); }
   function frame(callback) {
@@ -75,7 +85,7 @@ export function createPortrait(container, { reducedMotion = false } = {}) {
     const aligned = element('g', { transform: `translate(${config.offset[0]} ${config.offset[1]})` });
     const breathing = element('g', { class: 'portrait-breath' }); aligned.append(breathing); svg.append(aligned);
     breathing.append(image(href, { mask: `url(#${prefix}-base)` }));
-    for (const [name, part] of [['hair', config.hair], ['sleeve', config.sleeve]]) {
+    for (const [name, part] of [['hair', config.hair], ['sleeve', config.sleeve], ['head', pose === 'gaze' ? headSide : headFront]]) {
       const [shape, x, y] = part;
       // The mobile artwork keeps its original canvas. Twelve display pixels of
       // overlap cover the tiny rotation seam without altering original assets.
@@ -114,13 +124,22 @@ export function createPortrait(container, { reducedMotion = false } = {}) {
   function setReducedMotion(value) {
     reduced = Boolean(value); slot.classList.toggle('is-reduced', reduced);
     if (reduced && activeLayer) {
+      slot.classList.remove('is-reacting');reactionTimer = null;
       for (const id of frames) view.cancelAnimationFrame(id); frames.clear();
       for (const id of timers) view.clearTimeout(id); timers.clear();
       slot.querySelectorAll('.portrait-layer').forEach(layer => { if (layer !== activeLayer) layer.remove(); });
       activeLayer.style.opacity = '1';
     }
   }
-  function visibility() { slot.classList.toggle('is-suspended', doc.hidden); }
+  function setSpeaking(value) { slot.classList.toggle('is-speaking', Boolean(value));slot.dataset.activity = value ? 'speaking' : 'idle'; }
+  function react() {
+    if (destroyed || reduced) return;
+    if (reactionTimer) {view.clearTimeout(reactionTimer);timers.delete(reactionTimer);}
+    slot.classList.add('is-reacting');
+    reactionTimer = delay(() => {slot.classList.remove('is-reacting');reactionTimer = null;}, 1050);
+  }
+  function visibility() { slot.classList.toggle('is-suspended', doc.hidden || !visible); }
+  function setVisible(value) { visible = Boolean(value);visibility(); }
   function destroy() {
     if (destroyed) return; destroyed = true; request++;
     for (const id of frames) view.cancelAnimationFrame(id); for (const id of timers) view.clearTimeout(id);
@@ -128,5 +147,5 @@ export function createPortrait(container, { reducedMotion = false } = {}) {
     pendingImages.clear(); loaded.clear(); doc.removeEventListener('visibilitychange', visibility); slot.remove();
   }
   doc.addEventListener('visibilitychange', visibility); setReducedMotion(reduced); visibility(); void setPose('neutral');
-  return { setPose, setReducedMotion, destroy };
+  return { setPose, setReducedMotion, setSpeaking, react, setVisible, destroy };
 }

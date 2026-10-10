@@ -1,0 +1,198 @@
+{
+  "id": "gu-feng-24-line-4",
+  "sourceText": "写得辉煌，也能是在揭露。若只把黄金与冠盖收进眼里，行人的惧意便被那些光彩遮住了。",
+  "sourceTextSha256": "3bcb8c45383f25eb971cf8c396f432daefc30ae4e0d0a1f438a59cd6cbaedaf3",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:57.699085+00:00",
+  "spokenCharacters": 36,
+  "duration": 9.216,
+  "audioBytes": 55296,
+  "audioSha256": "b94b2a36df990a8a4b89764ea2beea1eaac71cd03018656e05b23f4834d1518c",
+  "audioMeasurements": {
+    "duration": 9.216,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 221184,
+    "peak": 0.65576171875,
+    "rms": 0.05684840149669306,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21016666666666667,
+    "trailingQuietSeconds": 0.94875
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.324749
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2448330,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3463750,
+      "duration": 902080,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4495000,
+      "duration": 7087500,
+      "text": "辉煌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15319580,
+      "duration": 1804160,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17123750,
+      "duration": 1030830,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18283330,
+      "duration": 1417500,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19700830,
+      "duration": 1160000,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20989580,
+      "duration": 4123750,
+      "text": "揭露"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31056660,
+      "duration": 1804160,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32989580,
+      "duration": 1288750,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34278330,
+      "duration": 1160000,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35695830,
+      "duration": 4767910,
+      "text": "黄金"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40721660,
+      "duration": 902080,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41752500,
+      "duration": 3608330,
+      "text": "冠盖"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45618750,
+      "duration": 2061660,
+      "text": "收"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47680410,
+      "duration": 1288750,
+      "text": "进"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49097910,
+      "duration": 1675410,
+      "text": "眼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50773330,
+      "duration": 2448330,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57602910,
+      "duration": 3737080,
+      "text": "行人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61340000,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62242080,
+      "duration": 5283330,
+      "text": "惧意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68685410,
+      "duration": 1675410,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70360830,
+      "duration": 902080,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71391660,
+      "duration": 1932910,
+      "text": "那些"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73453750,
+      "duration": 3737080,
+      "text": "光彩"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77448330,
+      "duration": 3995000,
+      "text": "遮住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81443330,
+      "duration": 1804160,
+      "text": "了"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

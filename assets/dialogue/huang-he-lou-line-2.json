@@ -1,0 +1,192 @@
+{
+  "id": "huang-he-lou-line-2",
+  "sourceText": "故人有他的去处，扬州也正是好时节。送行时可以替他欢喜；欢喜与不舍，本来就能在一处。",
+  "sourceTextSha256": "48e58e48292a0751ce5d0c5b2037713a63937c69c19d99f1276f92a44459f08c",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:12.872656+00:00",
+  "spokenCharacters": 36,
+  "duration": 9.288,
+  "audioBytes": 55728,
+  "audioSha256": "d00168ad035f9754e0a2053552579a53723bf4bab1cdba638f766ad9f199c068",
+  "audioMeasurements": {
+    "duration": 9.288,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 222912,
+    "peak": 0.665924072265625,
+    "rms": 0.060716018300471256,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20720833333333333,
+    "trailingQuietSeconds": 0.9320833333333334
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.389166
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3608330,
+      "text": "故人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4881250,
+      "duration": 1417500,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6299160,
+      "duration": 1417500,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7716660,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8747500,
+      "duration": 6314580,
+      "text": "去处"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18025830,
+      "duration": 4767910,
+      "text": "扬州"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23051660,
+      "duration": 902080,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24082500,
+      "duration": 3092910,
+      "text": "正是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27175410,
+      "duration": 1546250,
+      "text": "好"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28850410,
+      "duration": 5025830,
+      "text": "时节"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39819580,
+      "duration": 4510410,
+      "text": "送行"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44330000,
+      "duration": 2963750,
+      "text": "时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47551660,
+      "duration": 1804160,
+      "text": "可以"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49484580,
+      "duration": 1159580,
+      "text": "替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50644160,
+      "duration": 902080,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51675410,
+      "duration": 5154580,
+      "text": "欢喜"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61082500,
+      "duration": 4639160,
+      "text": "欢喜"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65979580,
+      "duration": 515409,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66623750,
+      "duration": 1675410,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68299160,
+      "duration": 3221660,
+      "text": "舍"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74355830,
+      "duration": 2706250,
+      "text": "本来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77190830,
+      "duration": 1159580,
+      "text": "就"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78350410,
+      "duration": 1030830,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79381250,
+      "duration": 1030830,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80541250,
+      "duration": 902080,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81443330,
+      "duration": 2448330,
+      "text": "处"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

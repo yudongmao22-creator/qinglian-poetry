@@ -1,0 +1,174 @@
+{
+  "id": "emei-shan-yue-ge-line-8",
+  "sourceText": "这一路有山川，也有人情。先把这一首读完，看看四句如何容下远行与思念，然后再与我同行。",
+  "sourceTextSha256": "fd9ca93b05bd0f4f1e3a35f1e0abe5ec2c954a123d0ed41bd30f75bd2c852320",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:07.919570+00:00",
+  "spokenCharacters": 37,
+  "duration": 9.432,
+  "audioBytes": 56592,
+  "audioSha256": "db47f41564bd186c8545c85973d4b9e15dda187e1d9c6035c1c7fc14321baad3",
+  "audioMeasurements": {
+    "duration": 9.432,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 226368,
+    "peak": 0.602294921875,
+    "rms": 0.0544184694470369,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20691666666666667,
+    "trailingQuietSeconds": 0.88325
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.543833
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1546250,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2690830,
+      "duration": 3092500,
+      "text": "一路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5783330,
+      "duration": 1030830,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6943330,
+      "duration": 5927910,
+      "text": "山川"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16865830,
+      "duration": 2577500,
+      "text": "也有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19572080,
+      "duration": 5541250,
+      "text": "人情"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31056660,
+      "duration": 2319580,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33376250,
+      "duration": 902080,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34536250,
+      "duration": 772910,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35309160,
+      "duration": 2835000,
+      "text": "一首"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38273330,
+      "duration": 1288330,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39561660,
+      "duration": 3865830,
+      "text": "完"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46262910,
+      "duration": 3221660,
+      "text": "看看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49613330,
+      "duration": 2190830,
+      "text": "四"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51804160,
+      "duration": 1932910,
+      "text": "句"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53995000,
+      "duration": 3092910,
+      "text": "如何"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57216660,
+      "duration": 3221660,
+      "text": "容下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60695830,
+      "duration": 3608330,
+      "text": "远行"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64561660,
+      "duration": 644160,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65335000,
+      "duration": 4510410,
+      "text": "思念"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73711250,
+      "duration": 2448330,
+      "text": "然后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76417500,
+      "duration": 1160000,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77577500,
+      "duration": 7860830,
+      "text": "与我同行"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

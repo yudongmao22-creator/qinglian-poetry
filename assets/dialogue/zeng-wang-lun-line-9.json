@@ -1,0 +1,228 @@
+{
+  "id": "zeng-wang-lun-line-9",
+  "sourceText": "先读这一首，再为这一路收卷。你带回去的不是我替你说好的结论，而是你读过、想过、愿意再问的诗。",
+  "sourceTextSha256": "734b2e00e81f551c01ae8fb35d07849bf9ff10d8e0ea21769c0383fef32a9cb6",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:05.296936+00:00",
+  "spokenCharacters": 40,
+  "duration": 10.776,
+  "audioBytes": 64656,
+  "audioSha256": "fe7eb91e16b917effdbf1468d8fd61544618476583f7a826d8eaba47c8037753",
+  "audioMeasurements": {
+    "duration": 10.776,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 258624,
+    "peak": 0.740081787109375,
+    "rms": 0.05722379317638513,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.206125,
+    "trailingQuietSeconds": 0.8931666666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.871166
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3350410,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4365830,
+      "duration": 1288750,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5783330,
+      "duration": 1288750,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7072080,
+      "duration": 1288750,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8360830,
+      "duration": 4639160,
+      "text": "首"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16092910,
+      "duration": 1932910,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18025830,
+      "duration": 1030830,
+      "text": "为"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19185410,
+      "duration": 902080,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20216660,
+      "duration": 3350410,
+      "text": "一路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23567080,
+      "duration": 4897080,
+      "text": "收卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34278330,
+      "duration": 2061660,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36340000,
+      "duration": 1417500,
+      "text": "带"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37886660,
+      "duration": 3221660,
+      "text": "回去"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41108330,
+      "duration": 3479580,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45747500,
+      "duration": 3092500,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48840000,
+      "duration": 902080,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49871250,
+      "duration": 1546250,
+      "text": "替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51417500,
+      "duration": 902080,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52448330,
+      "duration": 2706250,
+      "text": "说好"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55154580,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55927910,
+      "duration": 3221660,
+      "text": "结论"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62242080,
+      "duration": 7989580,
+      "text": "而是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70360830,
+      "duration": 1546250,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71907080,
+      "duration": 1804160,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73711250,
+      "duration": 3608330,
+      "text": "过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80412500,
+      "duration": 3092500,
+      "text": "想"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83505000,
+      "duration": 3479580,
+      "text": "过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90463750,
+      "duration": 2577500,
+      "text": "愿意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93170000,
+      "duration": 1030830,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94200830,
+      "duration": 1160000,
+      "text": "问"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 95360830,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 96134160,
+      "duration": 2577500,
+      "text": "诗"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

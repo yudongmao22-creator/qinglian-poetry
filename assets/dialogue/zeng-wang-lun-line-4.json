@@ -1,0 +1,216 @@
+{
+  "id": "zeng-wang-lun-line-4",
+  "sourceText": "水深千尺还不足比朋友来送的情。这不是拿尺量潭，也不是给情意算数，是把心里难说的深，交给眼前的水。",
+  "sourceTextSha256": "8c0996f8d1a65e9ae4779f141c7c5c9a4ba8e13ab24fbf92cc9f383ba09c2361",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:02.723257+00:00",
+  "spokenCharacters": 43,
+  "duration": 10.632,
+  "audioBytes": 63792,
+  "audioSha256": "0688fc258531ec7ff4f745753ff7d2da5227cb11c69b5eed0704fc07061f7ceb",
+  "audioMeasurements": {
+    "duration": 10.632,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 255168,
+    "peak": 0.713470458984375,
+    "rms": 0.05544914723731661,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21683333333333332,
+    "trailingQuietSeconds": 1.0314166666666666
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.742249
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3092910,
+      "text": "水"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4108330,
+      "duration": 2061660,
+      "text": "深"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6170000,
+      "duration": 6700830,
+      "text": "千尺"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14160000,
+      "duration": 2577080,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16737080,
+      "duration": 3350410,
+      "text": "不足"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20216660,
+      "duration": 1030830,
+      "text": "比"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21376250,
+      "duration": 2835000,
+      "text": "朋友"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24340000,
+      "duration": 1160000,
+      "text": "来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25500000,
+      "duration": 1546250,
+      "text": "送"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27046250,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27948330,
+      "duration": 4123750,
+      "text": "情"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37886660,
+      "duration": 2190830,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40077500,
+      "duration": 2577500,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42783330,
+      "duration": 1675410,
+      "text": "拿"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44458750,
+      "duration": 7860830,
+      "text": "尺量潭"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54381250,
+      "duration": 1546250,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55927910,
+      "duration": 2319580,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58376250,
+      "duration": 1030830,
+      "text": "给"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59665000,
+      "duration": 7860830,
+      "text": "情意算数"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71520410,
+      "duration": 1675410,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73195830,
+      "duration": 1160000,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74484580,
+      "duration": 3092910,
+      "text": "心里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77835000,
+      "duration": 1804160,
+      "text": "难"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79639160,
+      "duration": 1288750,
+      "text": "说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80927910,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81830000,
+      "duration": 3350410,
+      "text": "深"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86984580,
+      "duration": 3092910,
+      "text": "交给"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90335000,
+      "duration": 2835000,
+      "text": "眼前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93170000,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94072080,
+      "duration": 3350410,
+      "text": "水"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

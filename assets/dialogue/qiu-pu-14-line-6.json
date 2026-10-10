@@ -1,0 +1,210 @@
+{
+  "id": "qiu-pu-14-line-6",
+  "sourceText": "你肯把赞叹落到人身上，也肯留住诗没有说完的部分。看见劳动的力量，并不必替所有处境下一个轻快结论。",
+  "sourceTextSha256": "fe845c869aee559a3edffc6d26caeac3ed3d49f826970583b908de980a3601d5",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:41.944280+00:00",
+  "spokenCharacters": 44,
+  "duration": 10.344,
+  "audioBytes": 62064,
+  "audioSha256": "c168df6f572e6385c976452f6d63c441c39e5cee0e39843a36801610ec43f622",
+  "audioMeasurements": {
+    "duration": 10.344,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 248256,
+    "peak": 0.56494140625,
+    "rms": 0.05742718236427743,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.24620833333333333,
+    "trailingQuietSeconds": 0.89425
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.432999
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2061660,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3077500,
+      "duration": 1417500,
+      "text": "肯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4495000,
+      "duration": 1030830,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5654580,
+      "duration": 3737080,
+      "text": "赞叹"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9649580,
+      "duration": 1030830,
+      "text": "落"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10680410,
+      "duration": 1030830,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11711250,
+      "duration": 1675410,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13515410,
+      "duration": 5799160,
+      "text": "身上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23438330,
+      "duration": 1675000,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25113330,
+      "duration": 1030830,
+      "text": "肯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26273330,
+      "duration": 2963750,
+      "text": "留住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29237080,
+      "duration": 3737080,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34134160,
+      "duration": 2963750,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37226660,
+      "duration": 3221660,
+      "text": "说完"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40448330,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41221660,
+      "duration": 3479580,
+      "text": "部分"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50644160,
+      "duration": 3479580,
+      "text": "看见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54381250,
+      "duration": 2963750,
+      "text": "劳动"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57345410,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58118750,
+      "duration": 4639160,
+      "text": "力量"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65077500,
+      "duration": 2319580,
+      "text": "并"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67397080,
+      "duration": 1030830,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68556660,
+      "duration": 3350410,
+      "text": "必替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72165000,
+      "duration": 3479580,
+      "text": "所有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75773330,
+      "duration": 4897080,
+      "text": "处境"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81700830,
+      "duration": 3479580,
+      "text": "下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85180410,
+      "duration": 1546250,
+      "text": "一个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86984580,
+      "duration": 3479580,
+      "text": "轻快"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90592910,
+      "duration": 3737080,
+      "text": "结论"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

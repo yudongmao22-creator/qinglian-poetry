@@ -1,0 +1,222 @@
+{
+  "id": "gu-feng-24-line-8",
+  "sourceText": "读诗要辨语气，也要问句子把谁照亮、把谁压暗。把这卷读完，最后一程，我们去见一份不靠冠盖显赫的人情。",
+  "sourceTextSha256": "ecb99f9f9d678de5d5d5b002960bbb0d9c062302a1c0371af9ea1001c41210e1",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:00.317177+00:00",
+  "spokenCharacters": 43,
+  "duration": 11.088,
+  "audioBytes": 66528,
+  "audioSha256": "da0963fecd47db395bf3e580fdfd956a11c81f770e8ef1fe121d5c31fbe33a3f",
+  "audioMeasurements": {
+    "duration": 11.088,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 266112,
+    "peak": 0.42913818359375,
+    "rms": 0.04920323131500256,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20966666666666667,
+    "trailingQuietSeconds": 0.9743333333333334
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.167541
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3995000,
+      "text": "读诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5267910,
+      "duration": 1288750,
+      "text": "要"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6556660,
+      "duration": 1288750,
+      "text": "辨"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7974160,
+      "duration": 4767910,
+      "text": "语气"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17381250,
+      "duration": 1546250,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18927910,
+      "duration": 773330,
+      "text": "要"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19830000,
+      "duration": 1804160,
+      "text": "问"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21634160,
+      "duration": 5283330,
+      "text": "句子"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28077500,
+      "duration": 1546250,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29623750,
+      "duration": 2190830,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31943330,
+      "duration": 4381250,
+      "text": "照亮"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39675410,
+      "duration": 1417500,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41092910,
+      "duration": 2190830,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43412500,
+      "duration": 1932910,
+      "text": "压"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45345410,
+      "duration": 1804160,
+      "text": "暗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52963750,
+      "duration": 1288750,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54252500,
+      "duration": 1030830,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55283330,
+      "duration": 1546250,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56830000,
+      "duration": 4381250,
+      "text": "读完"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63273330,
+      "duration": 7474160,
+      "text": "最后一程"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73711250,
+      "duration": 6185410,
+      "text": "我们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80025830,
+      "duration": 1159580,
+      "text": "去"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81185410,
+      "duration": 1030830,
+      "text": "见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82345410,
+      "duration": 902080,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83247500,
+      "duration": 3092910,
+      "text": "份"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87500000,
+      "duration": 1546250,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89046250,
+      "duration": 1675410,
+      "text": "靠"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90850410,
+      "duration": 2963750,
+      "text": "冠盖"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93814580,
+      "duration": 3221660,
+      "text": "显赫"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97036250,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97938330,
+      "duration": 3737080,
+      "text": "人情"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -124,6 +124,12 @@ body.game-active .site-footer { display: none; }
 #dialogue-text { max-width: 1120px; min-height: 66px; color: #414a3b; font: 18px/1.9 var(--serif); letter-spacing: .7px; white-space: pre-wrap; overflow-wrap: anywhere; }
 #dialogue-text[data-typing="true"]:after { display: inline-block; margin-left: 4px; content: '·'; color: #987747; animation: text-caret .8s ease-in-out infinite; }
 #dialogue-hint { color: #68735e; font-size: 11px; letter-spacing: .7px; }
+.dialogue-audio { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; margin-top: 10px; min-height: 32px; }
+.dialogue-audio button { min-height: 36px; padding: 6px 10px; color: #6a7457; font-size: 12px; }
+.dialogue-audio button:hover { background: #ae96701a; color: #81613b; }
+#game-voice[aria-pressed="true"] { color: #7c603d; }
+#dialogue-voice-status { color: #7d795f; font-size: 11px; }
+.dialogue-box[data-voice="playing"] #speaker-name:after { content: ' ·'; color: #a0834e; }
 .dialogue-controls { display: flex; align-items: center; justify-content: flex-end; gap: 18px; margin-top: 9px; }
 .dialogue-controls button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 7px 14px; color: #687056; font-size: 12px; letter-spacing: 1px; }
 .dialogue-controls button:hover { color: #81613b; background: #ae96701a; }
@@ -329,11 +335,11 @@ body.game-active .site-footer { display: none; }
   #game-scene-title { font-size: 21px; letter-spacing: 2px; }
   .scene-label small { font-size: 11px; letter-spacing: 1px; }
   .portrait-stage { left: 2%; bottom: 24%; width: 78%; height: 67%; max-height: 620px; }
-  .dialogue-box { display: grid; grid-template-rows: auto minmax(89px, 1fr) auto auto; left: 12px; right: 12px; bottom: 13px; min-height: 246px; max-height: 42%; padding: 20px 20px 13px; }
+  .dialogue-box { display: grid; grid-template-rows: auto minmax(60px, 1fr) auto auto auto; left: 12px; right: 12px; bottom: 13px; min-height: 280px; max-height: 49%; padding: 17px 20px 11px; }
   .speaker-row { gap: 12px; margin-bottom: 8px; }
   #speaker-name { font-size: 21px; }
   #pose-label { font-size: 11px; letter-spacing: 1px; }
-  #dialogue-text { min-height: 89px; overflow-y: auto; font-size: 16px; line-height: 1.9; letter-spacing: .5px; }
+  #dialogue-text { min-height: 60px; overflow-y: auto; font-size: 16px; line-height: 1.9; letter-spacing: .5px; }
   #dialogue-hint { font-size: 11px; letter-spacing: 0; }
   .dialogue-controls { gap: 10px; margin-top: 8px; }
   .dialogue-controls button { min-height: 42px; padding: 8px 10px; font-size: 12px; }

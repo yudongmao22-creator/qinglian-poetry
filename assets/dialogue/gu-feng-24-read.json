@@ -1,0 +1,228 @@
+{
+  "id": "gu-feng-24-read",
+  "sourceText": "这一卷是《古风·其二十四·大车扬飞尘》。世无洗耳翁，谁知尧与跖。 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "922bcaf0b4fda16c01e7b8821566bfebac812a2d0973b9a8f62920b215eb21f1",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:02.895093+00:00",
+  "spokenCharacters": 44,
+  "duration": 13.512,
+  "audioBytes": 81072,
+  "audioSha256": "11fa9b112f9f00535cd3babfbe141572da8be30c6fc1ad9dfc4f8ec933892816",
+  "audioMeasurements": {
+    "duration": 13.512,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 324288,
+    "peak": 0.586395263671875,
+    "rms": 0.05788793500387561,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20283333333333334,
+    "trailingQuietSeconds": 0.9903333333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 12.590207
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2061660,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3077500,
+      "duration": 1803750,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4881250,
+      "duration": 1932910,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6814580,
+      "duration": 3608330,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12484580,
+      "duration": 5412500,
+      "text": "古风"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21247500,
+      "duration": 2319580,
+      "text": "其"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23695830,
+      "duration": 5799160,
+      "text": "二十四"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32587500,
+      "duration": 4639160,
+      "text": "大车"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37484580,
+      "duration": 2448330,
+      "text": "扬"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39932910,
+      "duration": 5412500,
+      "text": "飞尘"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51159580,
+      "duration": 2835000,
+      "text": "世"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53995000,
+      "duration": 1546250,
+      "text": "无"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55541250,
+      "duration": 7087500,
+      "text": "洗耳翁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65077500,
+      "duration": 6443330,
+      "text": "谁知尧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71649580,
+      "duration": 1417500,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73067080,
+      "duration": 3608330,
+      "text": "跖"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82345410,
+      "duration": 5412500,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87757910,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89690830,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91752500,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 98453750,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 100257910,
+      "duration": 1675000,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 101932910,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 103092910,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 106830000,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 111340000,
+      "duration": 2706250,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 114046250,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 116237080,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 118041250,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 120102910,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 121649580,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 122551660,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

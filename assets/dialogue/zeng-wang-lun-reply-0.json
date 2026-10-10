@@ -1,0 +1,246 @@
+{
+  "id": "zeng-wang-lun-reply-0",
+  "sourceText": "“不及”把水与情接在了一起，也让朋友的情意更深一层。你既看见夸张，又没有让修辞遮住来送的那个人，这便是相知的读法。",
+  "sourceTextSha256": "2e0088f7d3415e41bfcb95554f427c5ea75031a3f1eba294cfbe6210f5b3fd06",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:05.587808+00:00",
+  "spokenCharacters": 50,
+  "duration": 11.904,
+  "audioBytes": 71424,
+  "audioSha256": "ed73ddad6b85a9614fe762920abd8e718cf5f256b136b2b613f52887ea11357c",
+  "audioMeasurements": {
+    "duration": 11.904,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 285696,
+    "peak": 0.60150146484375,
+    "rms": 0.05419004828256937,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21108333333333335,
+    "trailingQuietSeconds": 0.9300416666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.992291
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 4897080,
+      "text": "不及"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7072080,
+      "duration": 2061660,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9134160,
+      "duration": 3865830,
+      "text": "水"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14030830,
+      "duration": 1546250,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15706250,
+      "duration": 3608330,
+      "text": "情接"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19314580,
+      "duration": 1675000,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20989580,
+      "duration": 773330,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21891660,
+      "duration": 4252500,
+      "text": "一起"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30010410,
+      "duration": 1288750,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31299160,
+      "duration": 1288750,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32716660,
+      "duration": 2577080,
+      "text": "朋友"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35293750,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36195830,
+      "duration": 3865830,
+      "text": "情意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40319580,
+      "duration": 3995000,
+      "text": "更深"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44443330,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45474160,
+      "duration": 2706250,
+      "text": "层"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53995000,
+      "duration": 1932910,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56056660,
+      "duration": 1546250,
+      "text": "既"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57602910,
+      "duration": 2448330,
+      "text": "看见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60180410,
+      "duration": 6056660,
+      "text": "夸张"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69330000,
+      "duration": 1417500,
+      "text": "又"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70876250,
+      "duration": 1804160,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72680410,
+      "duration": 1160000,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74097910,
+      "duration": 3479580,
+      "text": "修辞"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77706250,
+      "duration": 5283330,
+      "text": "遮住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84149580,
+      "duration": 1546250,
+      "text": "来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85824580,
+      "duration": 2061660,
+      "text": "送"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87886660,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88659580,
+      "duration": 2190830,
+      "text": "那个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90850410,
+      "duration": 2577500,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97165000,
+      "duration": 1675410,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 98969160,
+      "duration": 1932910,
+      "text": "便是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 101159580,
+      "duration": 3608330,
+      "text": "相知"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 104767910,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 105799160,
+      "duration": 4123750,
+      "text": "读法"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

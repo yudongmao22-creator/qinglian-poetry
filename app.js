@@ -1,7 +1,7 @@
 import { POEMS } from './content/poems.js';
 import { EnvironmentAudio, PoemNarrator } from './audio.js';
 import { CHAPTERS } from './content/chapters.js';
-import { createPoetryGame } from './game.js';
+import { createPoetryGame } from './game.js?v=libai-voice-v8';
 
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
@@ -329,7 +329,8 @@ game = createPoetryGame({
   reducedMotion:reduced, onNotify:notify, onStopNarration:()=>narrator.stop(),
   onRead:index=>openPoem(index,{origin:'game'}),
   onHome:()=>{history.pushState(null,'',location.pathname+location.search);showHome();},
-  onToggleMotion:()=>$('#motion-toggle').click(), onToggleSound:()=>$('#ambient-toggle').click()
+  onToggleMotion:()=>$('#motion-toggle').click(), onToggleSound:()=>$('#ambient-toggle').click(),
+  onDialogueSpeech:speaking=>ambience.duck(speaking)
 });
 renderGallery(); renderBookmarks(); syncMotion();
 readHash({focus:false});

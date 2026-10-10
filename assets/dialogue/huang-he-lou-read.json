@@ -1,0 +1,174 @@
+{
+  "id": "huang-he-lou-read",
+  "sourceText": "这一卷是《黄鹤楼送孟浩然之广陵》。孤帆远影碧空尽，唯见长江天际流。 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "e106eed1a2b3f074f5bb84767c557ace2eb6adc79938085cc78d83c5fef1ae4e",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:16.781317+00:00",
+  "spokenCharacters": 47,
+  "duration": 13.68,
+  "audioBytes": 82080,
+  "audioSha256": "fbdc8fba416c2082c8def33c4d5064f280aebce5ea986e25d0eaca9f42c36965",
+  "audioMeasurements": {
+    "duration": 13.68,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 328320,
+    "peak": 0.6688232421875,
+    "rms": 0.058690964854590966,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.219625,
+    "trailingQuietSeconds": 0.99525
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 12.757707
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1932910,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2948330,
+      "duration": 902080,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3850410,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5654580,
+      "duration": 3865830,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11582500,
+      "duration": 24742080,
+      "text": "黄鹤楼送孟浩然之广陵"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42267910,
+      "duration": 14432910,
+      "text": "孤帆远影碧空尽"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61211250,
+      "duration": 16881250,
+      "text": "唯见长江天际流"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84020410,
+      "duration": 5412500,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89432910,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91365830,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93427910,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 100128750,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 101932910,
+      "duration": 1675410,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 103608330,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 104767910,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 108505000,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 113015410,
+      "duration": 2706250,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 115721660,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 117912500,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 119716660,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 121778330,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 123324580,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 124226660,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,222 @@
+{
+  "id": "gu-feng-24-line-2",
+  "sourceText": "声势愈盛，路上的人却愈小。看见冠盖辉赫，还要看它旁边那句“行人皆怵惕”；谁在风光，谁在害怕，都在纸上。",
+  "sourceTextSha256": "b0811ea5be4e235f58a40ef73a295c894d6443f6b9163171a1135f1f3f533615",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:57.253741+00:00",
+  "spokenCharacters": 42,
+  "duration": 11.424,
+  "audioBytes": 68544,
+  "audioSha256": "4a304f4d87a49fc8b3754e2c183e9a65761c1cbfb4d694c3336a7179e7c8c4f4",
+  "audioMeasurements": {
+    "duration": 11.424,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 274176,
+    "peak": 0.667816162109375,
+    "rms": 0.0606265029053413,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.22329166666666667,
+    "trailingQuietSeconds": 0.9279583333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.515458
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 5412500,
+      "text": "声势"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6556660,
+      "duration": 1675410,
+      "text": "愈"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8232080,
+      "duration": 3608330,
+      "text": "盛"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15190830,
+      "duration": 3350410,
+      "text": "路上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18541250,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19443330,
+      "duration": 1160000,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20860830,
+      "duration": 1417500,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22278330,
+      "duration": 1030830,
+      "text": "愈"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23309160,
+      "duration": 3608330,
+      "text": "小"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32602910,
+      "duration": 3221660,
+      "text": "看见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36082500,
+      "duration": 8247500,
+      "text": "冠盖辉赫"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47938330,
+      "duration": 2190830,
+      "text": "还要"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50257910,
+      "duration": 1546250,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51804160,
+      "duration": 902080,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52963750,
+      "duration": 2963750,
+      "text": "旁边"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56056660,
+      "duration": 1030830,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57087500,
+      "duration": 1160000,
+      "text": "句"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58505000,
+      "duration": 3737080,
+      "text": "行人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62500000,
+      "duration": 1932910,
+      "text": "皆"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64432910,
+      "duration": 1932910,
+      "text": "怵"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66365830,
+      "duration": 2706250,
+      "text": "惕"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73195830,
+      "duration": 2963750,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76159580,
+      "duration": 1160000,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77448330,
+      "duration": 5412500,
+      "text": "风光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85309160,
+      "duration": 3350410,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88659580,
+      "duration": 1160000,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89948330,
+      "duration": 5154580,
+      "text": "害怕"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97551660,
+      "duration": 1804160,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 99355830,
+      "duration": 1160000,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 100644160,
+      "duration": 2061660,
+      "text": "纸"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 102706250,
+      "duration": 2448330,
+      "text": "上"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

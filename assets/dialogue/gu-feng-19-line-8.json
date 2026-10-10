@@ -1,0 +1,198 @@
+{
+  "id": "gu-feng-19-line-8",
+  "sourceText": "把最后四句读清，再回望前面的霓裳与紫冥。你会发现，诗走得很远，却没有把人间丢在身后。",
+  "sourceTextSha256": "734fe35598aca0ed8b0642c25ba0098af6432d76fa7a3df72f5e954830c23f03",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:54.137475+00:00",
+  "spokenCharacters": 37,
+  "duration": 9.192,
+  "audioBytes": 55152,
+  "audioSha256": "9fd9b5d9477d819a35425ee4ee2735bc8c5f1d615dc25f53b380137b644ea507",
+  "audioMeasurements": {
+    "duration": 9.192,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 220608,
+    "peak": 0.555511474609375,
+    "rms": 0.04846459534107257,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.207125,
+    "trailingQuietSeconds": 0.9444583333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.273207
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1675410,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2819580,
+      "duration": 3221660,
+      "text": "最后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6170000,
+      "duration": 3350410,
+      "text": "四句"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9520410,
+      "duration": 5412500,
+      "text": "读清"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16865830,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18541250,
+      "duration": 2963750,
+      "text": "回望"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21762910,
+      "duration": 2577080,
+      "text": "前面"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24340000,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25242080,
+      "duration": 1804160,
+      "text": "霓"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27046250,
+      "duration": 1804160,
+      "text": "裳"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29108330,
+      "duration": 773330,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30010410,
+      "duration": 5283330,
+      "text": "紫冥"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41237080,
+      "duration": 1675410,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42912500,
+      "duration": 1160000,
+      "text": "会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44200830,
+      "duration": 5283330,
+      "text": "发现"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53479580,
+      "duration": 3221250,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56700830,
+      "duration": 1160000,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57860830,
+      "duration": 773330,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58762910,
+      "duration": 2061660,
+      "text": "很"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60824580,
+      "duration": 2835000,
+      "text": "远"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67783330,
+      "duration": 2319580,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70102910,
+      "duration": 1804160,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72036250,
+      "duration": 1288330,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73324580,
+      "duration": 2577500,
+      "text": "人间"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76159580,
+      "duration": 1030830,
+      "text": "丢"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77190830,
+      "duration": 902080,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78221660,
+      "duration": 4510410,
+      "text": "身后"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

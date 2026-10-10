@@ -1,0 +1,222 @@
+{
+  "id": "zeng-wang-lun-reply-1",
+  "sourceText": "感谢与珍重，你说得不错。若再看“千尺”与“不及”怎样相接，就能知道这份情如何从平常一声歌里写得如此深。",
+  "sourceTextSha256": "fd5990897b1fdacdbe6170d249014df93ada06549b5a51fa053e97c8e5bf54d8",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:05.509764+00:00",
+  "spokenCharacters": 43,
+  "duration": 10.92,
+  "audioBytes": 65520,
+  "audioSha256": "e00f2f1181bee1ef738992521612e7cc485c62a15eedef9a6bc5a1dbef018a9c",
+  "audioMeasurements": {
+    "duration": 10.92,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 262080,
+    "peak": 0.661102294921875,
+    "rms": 0.05576662919584334,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21333333333333335,
+    "trailingQuietSeconds": 0.9365833333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.025791
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3737080,
+      "text": "感谢"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 773330,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5912500,
+      "duration": 4767910,
+      "text": "珍重"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14160000,
+      "duration": 2577080,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16737080,
+      "duration": 1417500,
+      "text": "说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18154580,
+      "duration": 644160,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18927910,
+      "duration": 3865830,
+      "text": "不错"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28737080,
+      "duration": 1675410,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30541250,
+      "duration": 1288750,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31830000,
+      "duration": 1804160,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33891660,
+      "duration": 6443330,
+      "text": "千尺"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40592910,
+      "duration": 1030830,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41752500,
+      "duration": 2706250,
+      "text": "不及"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44716660,
+      "duration": 2963750,
+      "text": "怎样"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47809160,
+      "duration": 5025830,
+      "text": "相接"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56830000,
+      "duration": 1675000,
+      "text": "就"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58505000,
+      "duration": 1288750,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59922500,
+      "duration": 5799160,
+      "text": "知道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66881250,
+      "duration": 2835000,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69716660,
+      "duration": 1288750,
+      "text": "份"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71134160,
+      "duration": 2190410,
+      "text": "情"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73324580,
+      "duration": 2963750,
+      "text": "如何"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76417500,
+      "duration": 1675410,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78350410,
+      "duration": 3350410,
+      "text": "平常"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81830000,
+      "duration": 902080,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82732080,
+      "duration": 3607910,
+      "text": "声歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86340000,
+      "duration": 2319580,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89819580,
+      "duration": 2706250,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92525830,
+      "duration": 1030830,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93685410,
+      "duration": 3865830,
+      "text": "如此"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97551660,
+      "duration": 2706250,
+      "text": "深"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,210 @@
+{
+  "id": "ding-du-hu-reply-2",
+  "sourceText": "“一何苦”和“泪如雨”都在同一首诗里。歌也能诉苦，不能因为有人开口唱，就把他肩上的重担说成轻松。",
+  "sourceTextSha256": "4c1e187f0cb0853cfa9f73df793ac5e1107f338398847e6ee0597cf8233a1490",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:49.992309+00:00",
+  "spokenCharacters": 40,
+  "duration": 10.032,
+  "audioBytes": 60192,
+  "audioSha256": "e650a6b731a85df9a489a543d3556d95398bf50113484854ff9bd25fc0040a8b",
+  "audioMeasurements": {
+    "duration": 10.032,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 240768,
+    "peak": 0.570404052734375,
+    "rms": 0.06304738208670703,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.2135,
+    "trailingQuietSeconds": 0.9169166666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.110832
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3865830,
+      "text": "一何"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4881250,
+      "duration": 3737080,
+      "text": "苦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9907080,
+      "duration": 2061660,
+      "text": "和"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12097910,
+      "duration": 6572080,
+      "text": "泪如雨"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19830000,
+      "duration": 1804160,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21634160,
+      "duration": 1288750,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23180410,
+      "duration": 2448330,
+      "text": "同"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25628750,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26659580,
+      "duration": 1675410,
+      "text": "首"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28463750,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30654580,
+      "duration": 1932910,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38402080,
+      "duration": 1804160,
+      "text": "歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40335000,
+      "duration": 1160000,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41495000,
+      "duration": 1160000,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42783330,
+      "duration": 5670000,
+      "text": "诉苦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52448330,
+      "duration": 2706250,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55283330,
+      "duration": 2061660,
+      "text": "因为"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57474160,
+      "duration": 1932910,
+      "text": "有人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59536250,
+      "duration": 2963750,
+      "text": "开口"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62500000,
+      "duration": 2963750,
+      "text": "唱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69458750,
+      "duration": 1546250,
+      "text": "就"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71005000,
+      "duration": 902080,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71907080,
+      "duration": 902080,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72938330,
+      "duration": 3092500,
+      "text": "肩上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76030830,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76932910,
+      "duration": 4767910,
+      "text": "重担"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82860830,
+      "duration": 2190830,
+      "text": "说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85051660,
+      "duration": 1417500,
+      "text": "成"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86597910,
+      "duration": 4510410,
+      "text": "轻松"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,180 @@
+{
+  "id": "qiu-pu-14-line-2",
+  "sourceText": "炉火把天地照亮，火星不是整齐列开的，它们在烟里飞散。眼睛跟着光走，耳朵又被歌声牵去。",
+  "sourceTextSha256": "e10bc4144e1358ea71d27991074776e01a8c5c8e85c9c64c090952d6b4634645",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:40.944276+00:00",
+  "spokenCharacters": 37,
+  "duration": 9.432,
+  "audioBytes": 56592,
+  "audioSha256": "46a25160e0cfba413d4ff98e823001cf3d532392010ab89546a5589f41a72c82",
+  "audioMeasurements": {
+    "duration": 9.432,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 226368,
+    "peak": 0.51849365234375,
+    "rms": 0.057790768311005165,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20954166666666665,
+    "trailingQuietSeconds": 0.906625
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.543833
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3737080,
+      "text": "炉火"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 1030830,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6170000,
+      "duration": 3737080,
+      "text": "天地"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10036250,
+      "duration": 5025830,
+      "text": "照亮"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17897080,
+      "duration": 4381250,
+      "text": "火星"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22536250,
+      "duration": 2706250,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25371250,
+      "duration": 3608330,
+      "text": "整齐"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28979580,
+      "duration": 3737080,
+      "text": "列开"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32716660,
+      "duration": 1675410,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38644160,
+      "duration": 2706250,
+      "text": "它们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41479580,
+      "duration": 1030830,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42510410,
+      "duration": 1675000,
+      "text": "烟"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44185410,
+      "duration": 902080,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45216660,
+      "duration": 4252500,
+      "text": "飞散"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55412500,
+      "duration": 3608330,
+      "text": "眼睛"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59278330,
+      "duration": 2061660,
+      "text": "跟着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61469160,
+      "duration": 2577080,
+      "text": "光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64046250,
+      "duration": 2706250,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71005000,
+      "duration": 3479580,
+      "text": "耳朵"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74742080,
+      "duration": 1546250,
+      "text": "又"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76288750,
+      "duration": 1160000,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77577500,
+      "duration": 2963750,
+      "text": "歌声"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80670000,
+      "duration": 2448330,
+      "text": "牵"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83118750,
+      "duration": 2319580,
+      "text": "去"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

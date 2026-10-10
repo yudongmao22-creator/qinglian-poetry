@@ -1,0 +1,204 @@
+{
+  "id": "gu-feng-24-reply-0",
+  "sourceText": "你让光彩与惧意一起作证，便不会把讽刺误读成颂扬。尊显不是善的凭据，末尾那一问，正需要读者自己站稳。",
+  "sourceTextSha256": "ba521a8c5193bfdd1937890de13a87b93c9b22456d35f750998d0774e841d998",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:00.118294+00:00",
+  "spokenCharacters": 44,
+  "duration": 11.016,
+  "audioBytes": 66096,
+  "audioSha256": "85e519dc9b99aee721de607ec4e241ebfec6ab093724cd491b07612950b777cd",
+  "audioMeasurements": {
+    "duration": 11.016,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 264384,
+    "peak": 0.677978515625,
+    "rms": 0.06843172626846826,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21829166666666666,
+    "trailingQuietSeconds": 0.9985833333333334
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.103083
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1417500,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2432910,
+      "duration": 1546250,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4237080,
+      "duration": 4767910,
+      "text": "光彩"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9262910,
+      "duration": 1288750,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10680410,
+      "duration": 3350410,
+      "text": "惧意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14288750,
+      "duration": 2706250,
+      "text": "一起"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17123750,
+      "duration": 4381250,
+      "text": "作证"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25242080,
+      "duration": 1804160,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27175410,
+      "duration": 2577080,
+      "text": "不会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29752500,
+      "duration": 1417500,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31299160,
+      "duration": 5541250,
+      "text": "讽刺"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37097910,
+      "duration": 2963750,
+      "text": "误读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40061660,
+      "duration": 1932910,
+      "text": "成"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42123750,
+      "duration": 5154580,
+      "text": "颂扬"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53221660,
+      "duration": 5025830,
+      "text": "尊显"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58505000,
+      "duration": 2319580,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60953750,
+      "duration": 1675000,
+      "text": "善"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62628750,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63402080,
+      "duration": 5025830,
+      "text": "凭据"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72165000,
+      "duration": 3350410,
+      "text": "末尾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75644160,
+      "duration": 1160000,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76804160,
+      "duration": 1159580,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77963750,
+      "duration": 3608330,
+      "text": "问"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84407080,
+      "duration": 2706250,
+      "text": "正"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87113330,
+      "duration": 2706250,
+      "text": "需要"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89948330,
+      "duration": 3865830,
+      "text": "读者"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94072080,
+      "duration": 2706250,
+      "text": "自己"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 96907080,
+      "duration": 4123750,
+      "text": "站稳"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

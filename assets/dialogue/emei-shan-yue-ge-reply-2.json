@@ -1,0 +1,192 @@
+{
+  "id": "emei-shan-yue-ge-reply-2",
+  "sourceText": "若把“思君”略去，这江上便少了一个人的心。山水写得明净，也可以容下惦念；好景并不会把思念冲淡。",
+  "sourceTextSha256": "f7fb4ff2b6e36746dcb795567ee10c37da2d9de3f1dcf819d323a39579ba97c4",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:10.372943+00:00",
+  "spokenCharacters": 40,
+  "duration": 9.792,
+  "audioBytes": 58752,
+  "audioSha256": "97d514f03792a8ff9b921d216d7413b59f9f133df00c21c47e3fb9707d35a1ec",
+  "audioMeasurements": {
+    "duration": 9.792,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 235008,
+    "peak": 0.731170654296875,
+    "rms": 0.061020206045977986,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21866666666666668,
+    "trailingQuietSeconds": 0.9141666666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.865958
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1675410,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2690830,
+      "duration": 1030830,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3979580,
+      "duration": 2061660,
+      "text": "思"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6041250,
+      "duration": 1546250,
+      "text": "君"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7716660,
+      "duration": 6314580,
+      "text": "略去"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17123750,
+      "duration": 1417500,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18541250,
+      "duration": 2319580,
+      "text": "江"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20860830,
+      "duration": 1804160,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22922500,
+      "duration": 1030830,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24082500,
+      "duration": 5798750,
+      "text": "少了一个人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29881250,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30783330,
+      "duration": 2963750,
+      "text": "心"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39561660,
+      "duration": 5154580,
+      "text": "山水"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44974160,
+      "duration": 1160000,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46134160,
+      "duration": 644160,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46907080,
+      "duration": 5799160,
+      "text": "明净"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54639160,
+      "duration": 1546250,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56185410,
+      "duration": 1932910,
+      "text": "可以"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58376250,
+      "duration": 2835000,
+      "text": "容下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61340000,
+      "duration": 4510410,
+      "text": "惦念"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69458750,
+      "duration": 5799160,
+      "text": "好景"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75515410,
+      "duration": 2190830,
+      "text": "并"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77706250,
+      "duration": 2061660,
+      "text": "不会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79897080,
+      "duration": 1159580,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81056660,
+      "duration": 3092910,
+      "text": "思念"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84278330,
+      "duration": 4381250,
+      "text": "冲淡"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,186 @@
+{
+  "id": "xing-lu-nan-line-8",
+  "sourceText": "读典故时先辨清来处，读心境时再看句子怎样转折。等你读过全篇，我们便借这线月光入梦。",
+  "sourceTextSha256": "e865b1dabd98d4cd24948712119fec8b43f6697ec057e9906d819b86489f9f82",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:26.510646+00:00",
+  "spokenCharacters": 37,
+  "duration": 10.056,
+  "audioBytes": 60336,
+  "audioSha256": "e771b399f8f90f6adce4c8ef7631e95da5be80f75bb8e7ded9dd294017684061",
+  "audioMeasurements": {
+    "duration": 10.056,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 241344,
+    "peak": 0.428619384765625,
+    "rms": 0.051238232152199165,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21154166666666666,
+    "trailingQuietSeconds": 0.9281666666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.136624
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3608330,
+      "text": "读典"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4752500,
+      "duration": 6185410,
+      "text": "故时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12097910,
+      "duration": 2577500,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14675410,
+      "duration": 3608330,
+      "text": "辨清"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18412500,
+      "duration": 4510410,
+      "text": "来处"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26530830,
+      "duration": 1932910,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28592910,
+      "duration": 3865830,
+      "text": "心境"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32458750,
+      "duration": 3608330,
+      "text": "时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37226660,
+      "duration": 1932910,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39159580,
+      "duration": 1417500,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40706250,
+      "duration": 2963750,
+      "text": "句子"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43927910,
+      "duration": 3479580,
+      "text": "怎样"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47536250,
+      "duration": 4767910,
+      "text": "转折"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58247500,
+      "duration": 1675000,
+      "text": "等"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59922500,
+      "duration": 1160000,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61211250,
+      "duration": 1546250,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62757910,
+      "duration": 1030830,
+      "text": "过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63917500,
+      "duration": 6443330,
+      "text": "全篇"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75000000,
+      "duration": 2835000,
+      "text": "我们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77963750,
+      "duration": 1804160,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79767910,
+      "duration": 1160000,
+      "text": "借"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81185410,
+      "duration": 1160000,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82345410,
+      "duration": 1675410,
+      "text": "线"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84149580,
+      "duration": 3608330,
+      "text": "月光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87886660,
+      "duration": 3479580,
+      "text": "入梦"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

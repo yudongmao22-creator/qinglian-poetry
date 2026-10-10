@@ -1,0 +1,186 @@
+{
+  "id": "meng-you-tian-mu-line-2",
+  "sourceText": "入梦之后，月能送人，山能接天。谢公的屐踏上青云梯，寻常行路的尺度便容不下这一场飞行。",
+  "sourceTextSha256": "467b5505461c95e63755dad1d2e8cff61db29b74870a147ba061cc34330c3a58",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:31.263699+00:00",
+  "spokenCharacters": 37,
+  "duration": 10.416,
+  "audioBytes": 62496,
+  "audioSha256": "8855a8d0d848e59bd8be67ccb0a9d7188a7dcfa7649d4ba81288513c0f6023d5",
+  "audioMeasurements": {
+    "duration": 10.416,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 249984,
+    "peak": 0.591796875,
+    "rms": 0.05205225043470169,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21270833333333333,
+    "trailingQuietSeconds": 0.917625
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.497416
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3350410,
+      "text": "入梦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4495000,
+      "duration": 5412500,
+      "text": "之后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13386660,
+      "duration": 1546250,
+      "text": "月"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14932910,
+      "duration": 1288750,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16350410,
+      "duration": 2448330,
+      "text": "送"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18799160,
+      "duration": 3092910,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25628750,
+      "duration": 4510410,
+      "text": "山能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30267910,
+      "duration": 4381250,
+      "text": "接天"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40592910,
+      "duration": 3994580,
+      "text": "谢公"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44587500,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45618750,
+      "duration": 2963750,
+      "text": "屐"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49742080,
+      "duration": 2190830,
+      "text": "踏"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51932910,
+      "duration": 1546250,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53737080,
+      "duration": 6700830,
+      "text": "青云梯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64690830,
+      "duration": 4510410,
+      "text": "寻常"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69330000,
+      "duration": 3221660,
+      "text": "行路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72551660,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73453750,
+      "duration": 5799160,
+      "text": "尺度"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80412500,
+      "duration": 3092500,
+      "text": "便容"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83505000,
+      "duration": 1417500,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84922500,
+      "duration": 1546250,
+      "text": "下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86726660,
+      "duration": 902080,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87628750,
+      "duration": 902080,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88530830,
+      "duration": 1546250,
+      "text": "场"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90206250,
+      "duration": 4767910,
+      "text": "飞行"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

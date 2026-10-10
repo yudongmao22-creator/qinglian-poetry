@@ -1,0 +1,216 @@
+{
+  "id": "meng-you-tian-mu-reply-2",
+  "sourceText": "“安能”二字已把这条路问住了。梦虽令人留恋，诗却没有以屈身换梦；那份拒绝，正写在最后两句。",
+  "sourceTextSha256": "361112278bb36df669fedf139554dee9abd60166acd9767ac2d0e9333f2721c7",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:34.193557+00:00",
+  "spokenCharacters": 38,
+  "duration": 9.888,
+  "audioBytes": 59328,
+  "audioSha256": "33a3c8745cee6beacf8850096bd9f46f58b3f9296516835f11b88ad31bc8ac99",
+  "audioMeasurements": {
+    "duration": 9.888,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 237312,
+    "peak": 0.5880126953125,
+    "rms": 0.05704162172874087,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21770833333333334,
+    "trailingQuietSeconds": 0.905375
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.994874
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3608330,
+      "text": "安能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4752500,
+      "duration": 2319580,
+      "text": "二"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7072080,
+      "duration": 4381250,
+      "text": "字"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12613330,
+      "duration": 1417500,
+      "text": "已"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14030830,
+      "duration": 1030830,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15190830,
+      "duration": 1288750,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16479580,
+      "duration": 1675000,
+      "text": "条"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18154580,
+      "duration": 1030830,
+      "text": "路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19443330,
+      "duration": 3350410,
+      "text": "问住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22793750,
+      "duration": 1932910,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30541250,
+      "duration": 2835000,
+      "text": "梦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33376250,
+      "duration": 1932910,
+      "text": "虽"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35438330,
+      "duration": 1417500,
+      "text": "令"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36855830,
+      "duration": 1030830,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38015410,
+      "duration": 4897080,
+      "text": "留恋"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44716660,
+      "duration": 3221660,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48067080,
+      "duration": 1675000,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49742080,
+      "duration": 2448330,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52319580,
+      "duration": 1288750,
+      "text": "以"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53865830,
+      "duration": 4123750,
+      "text": "屈身"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57989580,
+      "duration": 4123750,
+      "text": "换梦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65979580,
+      "duration": 1803750,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67783330,
+      "duration": 1288750,
+      "text": "份"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69200830,
+      "duration": 5927910,
+      "text": "拒绝"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77319580,
+      "duration": 2190830,
+      "text": "正"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79639160,
+      "duration": 1417500,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81056660,
+      "duration": 1030830,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82345410,
+      "duration": 3350410,
+      "text": "最后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85824580,
+      "duration": 1932910,
+      "text": "两"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87757910,
+      "duration": 2190830,
+      "text": "句"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

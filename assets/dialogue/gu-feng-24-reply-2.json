@@ -1,0 +1,204 @@
+{
+  "id": "gu-feng-24-reply-2",
+  "sourceText": "诗中黄金多，行人的恐惧也多。财势与品德不是同一件事；末尾还在问尧与跖，你不能用宅第替他们作答。",
+  "sourceTextSha256": "2e3ecc9d283a29e83629f0bfa97666214b6a110dcbbe09c53ea41ed654fbf7d0",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:00.541281+00:00",
+  "spokenCharacters": 42,
+  "duration": 10.872,
+  "audioBytes": 65232,
+  "audioSha256": "3f9ab08124e222063fcfd3caec700b6c489d1eb4c5d343b3580100eb139543a3",
+  "audioMeasurements": {
+    "duration": 10.872,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 260928,
+    "peak": 0.628692626953125,
+    "rms": 0.06427693244662809,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.214875,
+    "trailingQuietSeconds": 0.9557916666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.948457
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2963750,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3979580,
+      "duration": 1675410,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5912500,
+      "duration": 3737080,
+      "text": "黄金"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9649580,
+      "duration": 2835000,
+      "text": "多"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15319580,
+      "duration": 3608330,
+      "text": "行人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18927910,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19830000,
+      "duration": 4510410,
+      "text": "恐惧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24469160,
+      "duration": 1159580,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25628750,
+      "duration": 2835000,
+      "text": "多"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34149580,
+      "duration": 3479580,
+      "text": "财势"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37886660,
+      "duration": 1030830,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39046250,
+      "duration": 6056660,
+      "text": "品德"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46262910,
+      "duration": 2706250,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49097910,
+      "duration": 7087500,
+      "text": "同一件事"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59793750,
+      "duration": 5670000,
+      "text": "末尾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65592910,
+      "duration": 1546250,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67139160,
+      "duration": 902080,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68170000,
+      "duration": 1804160,
+      "text": "问"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69974160,
+      "duration": 1546250,
+      "text": "尧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71649580,
+      "duration": 1417500,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73067080,
+      "duration": 3479580,
+      "text": "跖"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79123750,
+      "duration": 3221660,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82345410,
+      "duration": 2190830,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84665000,
+      "duration": 1417500,
+      "text": "用"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86082500,
+      "duration": 4639160,
+      "text": "宅第"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90979160,
+      "duration": 1546250,
+      "text": "替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92525830,
+      "duration": 2061660,
+      "text": "他们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94716660,
+      "duration": 4767910,
+      "text": "作答"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

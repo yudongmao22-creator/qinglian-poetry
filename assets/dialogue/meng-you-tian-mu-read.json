@@ -1,0 +1,174 @@
+{
+  "id": "meng-you-tian-mu-read",
+  "sourceText": "这一卷是《梦游天姥吟留别》。安能摧眉折腰事权贵，使我不得开心颜。 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "8e2e11fcfef1c770977ad1313c06101f46813c1537926e5e7b902dfa57354452",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:35.494088+00:00",
+  "spokenCharacters": 46,
+  "duration": 13.224,
+  "audioBytes": 79344,
+  "audioSha256": "42a67de3d1326e5eebf044f5d8c9afcd106f382c0fc31574a2a09aade741c61e",
+  "audioMeasurements": {
+    "duration": 13.224,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 317376,
+    "peak": 0.72747802734375,
+    "rms": 0.058936829382036,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20333333333333334,
+    "trailingQuietSeconds": 0.990875
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 12.306707
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1804160,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2819580,
+      "duration": 1675410,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4495000,
+      "duration": 1932910,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6427910,
+      "duration": 4252500,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13000000,
+      "duration": 17010410,
+      "text": "梦游天姥吟留别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35953750,
+      "duration": 18943330,
+      "text": "安能摧眉折腰事权贵"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58634160,
+      "duration": 14948330,
+      "text": "使我不得开心颜"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79510410,
+      "duration": 5412080,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84922500,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86855830,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88917500,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 95618750,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97422500,
+      "duration": 1675410,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 99097910,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 100257910,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 103995000,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 108505000,
+      "duration": 2706250,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 111211250,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 113402080,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 115206250,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 117267910,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 118814580,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 119716660,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

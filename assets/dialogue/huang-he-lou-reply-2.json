@@ -1,0 +1,180 @@
+{
+  "id": "huang-he-lou-reply-2",
+  "sourceText": "若已忘了，又何必把帆望到碧空尽头？风景在这里承着情，不是替人把情意抹去。",
+  "sourceTextSha256": "8e760272874d47ad1ab72634899e1426dc8c3e3f14ba3c0aa3cd5595f84949ed",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:15.798140+00:00",
+  "spokenCharacters": 32,
+  "duration": 8.544,
+  "audioBytes": 51264,
+  "audioSha256": "c55bb46ebdb8682ab0437582dc33a3818cf0190725827ea725379b5afa1eb7a4",
+  "audioMeasurements": {
+    "duration": 8.544,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 205056,
+    "peak": 0.637786865234375,
+    "rms": 0.0629062280223932,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21695833333333334,
+    "trailingQuietSeconds": 0.896625
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 7.64175
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1932910,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2948330,
+      "duration": 1030830,
+      "text": "已"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4108330,
+      "duration": 2963750,
+      "text": "忘"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7072080,
+      "duration": 3092910,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14288750,
+      "duration": 1546250,
+      "text": "又"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15963750,
+      "duration": 5412500,
+      "text": "何必"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22536250,
+      "duration": 2061660,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24597910,
+      "duration": 1804160,
+      "text": "帆"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26659580,
+      "duration": 1160000,
+      "text": "望"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27819580,
+      "duration": 1160000,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29237080,
+      "duration": 3221660,
+      "text": "碧空"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32587500,
+      "duration": 4897080,
+      "text": "尽头"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43427910,
+      "duration": 4639160,
+      "text": "风景"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48324580,
+      "duration": 1288750,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49613330,
+      "duration": 1932910,
+      "text": "这里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51804160,
+      "duration": 1417500,
+      "text": "承"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53221660,
+      "duration": 1159580,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54381250,
+      "duration": 4252500,
+      "text": "情"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61597910,
+      "duration": 3092910,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64819580,
+      "duration": 1546250,
+      "text": "替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66365830,
+      "duration": 1160000,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67783330,
+      "duration": 1160000,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68943330,
+      "duration": 2963750,
+      "text": "情意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72036250,
+      "duration": 4381250,
+      "text": "抹去"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

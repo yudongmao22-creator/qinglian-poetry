@@ -1,0 +1,210 @@
+{
+  "id": "ding-du-hu-reply-1",
+  "sourceText": "悲情你听见了。再往前看那壶难饮的水，往后看难凿的石，便能知道这泪为何落下、为谁而落。",
+  "sourceTextSha256": "9f1b226151cb6abc1061cac2c07efc0f9d1b787c99dee873df2b6d2f01afba41",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:50.230755+00:00",
+  "spokenCharacters": 37,
+  "duration": 10.032,
+  "audioBytes": 60192,
+  "audioSha256": "afc9636a6502d53ce02eb9ef8f97997608a55fa75b35a2eb48e8492f692f9fbb",
+  "audioMeasurements": {
+    "duration": 10.032,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 240768,
+    "peak": 0.65966796875,
+    "rms": 0.05592683868088,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.27191666666666664,
+    "trailingQuietSeconds": 0.98125
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.123708
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3737080,
+      "text": "悲情"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4752500,
+      "duration": 902080,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5783330,
+      "duration": 3350410,
+      "text": "听见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9134160,
+      "duration": 2706250,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17654580,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19330000,
+      "duration": 3479580,
+      "text": "往前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22938330,
+      "duration": 1288750,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24355830,
+      "duration": 902080,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25257910,
+      "duration": 1932910,
+      "text": "壶"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27448330,
+      "duration": 1675410,
+      "text": "难"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29123750,
+      "duration": 902080,
+      "text": "饮"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30025830,
+      "duration": 1159580,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31185410,
+      "duration": 3608330,
+      "text": "水"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39561660,
+      "duration": 3608330,
+      "text": "往后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43299160,
+      "duration": 3479160,
+      "text": "看难"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46778330,
+      "duration": 1804160,
+      "text": "凿"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48582500,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49613330,
+      "duration": 4123750,
+      "text": "石"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55927910,
+      "duration": 1417500,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57345410,
+      "duration": 1417500,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58891660,
+      "duration": 5927910,
+      "text": "知道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65979580,
+      "duration": 2705830,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68685410,
+      "duration": 1160000,
+      "text": "泪"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70102910,
+      "duration": 3865830,
+      "text": "为何"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74097910,
+      "duration": 4897080,
+      "text": "落下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82087500,
+      "duration": 2706250,
+      "text": "为"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84793750,
+      "duration": 2448330,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87371250,
+      "duration": 1546250,
+      "text": "而"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88917500,
+      "duration": 2319580,
+      "text": "落"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

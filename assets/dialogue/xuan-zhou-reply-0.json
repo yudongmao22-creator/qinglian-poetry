@@ -1,0 +1,204 @@
+{
+  "id": "xuan-zhou-reply-0",
+  "sourceText": "你听见了杯落下时仍未散的声音。壮思不是假，愁也不是假；它们相撞，才有这首诗忽上忽下的气势。",
+  "sourceTextSha256": "5b334232aba596e63359c8e279e65165c28f308ffb92504cb03331aa545b0dfc",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:38.563368+00:00",
+  "spokenCharacters": 40,
+  "duration": 10.584,
+  "audioBytes": 63504,
+  "audioSha256": "cf6f11d112384022012c7634f198a9f2ea000d7e6c926c24fa1fd66b456a4b37",
+  "audioMeasurements": {
+    "duration": 10.584,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 254016,
+    "peak": 0.62713623046875,
+    "rms": 0.05586110784383688,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.2649166666666667,
+    "trailingQuietSeconds": 0.9230416666666666
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.664957
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2190830,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3335000,
+      "duration": 2963750,
+      "text": "听见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6299160,
+      "duration": 1030830,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7330000,
+      "duration": 1288750,
+      "text": "杯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8747500,
+      "duration": 3350410,
+      "text": "落下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12097910,
+      "duration": 4767910,
+      "text": "时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18025830,
+      "duration": 2448330,
+      "text": "仍"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20474160,
+      "duration": 1546250,
+      "text": "未"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22020410,
+      "duration": 1675410,
+      "text": "散"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23695830,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24469160,
+      "duration": 3608330,
+      "text": "声音"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34020410,
+      "duration": 5154580,
+      "text": "壮思"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39432910,
+      "duration": 3221660,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42783330,
+      "duration": 3865830,
+      "text": "假"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48711250,
+      "duration": 2706250,
+      "text": "愁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51546250,
+      "duration": 1030830,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52577500,
+      "duration": 2061660,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54767910,
+      "duration": 3350410,
+      "text": "假"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62242080,
+      "duration": 2577500,
+      "text": "它们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64948330,
+      "duration": 5541250,
+      "text": "相撞"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73195830,
+      "duration": 2706250,
+      "text": "才有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76030830,
+      "duration": 1160000,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77190830,
+      "duration": 2319580,
+      "text": "首"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79510410,
+      "duration": 3092910,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83762910,
+      "duration": 4381250,
+      "text": "忽上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88144160,
+      "duration": 2963750,
+      "text": "忽下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91108330,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92010410,
+      "duration": 4639160,
+      "text": "气势"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

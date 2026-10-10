@@ -1,0 +1,216 @@
+{
+  "id": "meng-you-tian-mu-reply-1",
+  "sourceText": "名山确实是一个去处，白鹿也还等在青崖间。再向末句看一眼，便知道这份向往还含着一个清楚的拒绝。",
+  "sourceTextSha256": "422a7b523a131e24c6e7ac9c50fc97f292ffcfff3c350b796a291f97319adb23",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:34.323951+00:00",
+  "spokenCharacters": 42,
+  "duration": 10.464,
+  "audioBytes": 62784,
+  "audioSha256": "c5682273a06ba7734e916e7a3f946c81e3e83c2b991f304c5fd040356b0fa771",
+  "audioMeasurements": {
+    "duration": 10.464,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 251136,
+    "peak": 0.60968017578125,
+    "rms": 0.05249802313104194,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.207625,
+    "trailingQuietSeconds": 1.055
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.548958
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 4381250,
+      "text": "名山"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5654580,
+      "duration": 3737080,
+      "text": "确实"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9520410,
+      "duration": 1288750,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10809160,
+      "duration": 1675410,
+      "text": "一个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12613330,
+      "duration": 5541250,
+      "text": "去处"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21634160,
+      "duration": 5283330,
+      "text": "白鹿"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27175410,
+      "duration": 1288330,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28463750,
+      "duration": 1288750,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29881250,
+      "duration": 1288750,
+      "text": "等"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31170000,
+      "duration": 902080,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32330000,
+      "duration": 3350410,
+      "text": "青崖"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35680410,
+      "duration": 2835000,
+      "text": "间"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44330000,
+      "duration": 1675000,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46005000,
+      "duration": 1417500,
+      "text": "向"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47551660,
+      "duration": 2706250,
+      "text": "末句"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50515410,
+      "duration": 1932910,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52448330,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53479580,
+      "duration": 2706250,
+      "text": "眼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59536250,
+      "duration": 1803750,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61340000,
+      "duration": 5670000,
+      "text": "知道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68170000,
+      "duration": 2835000,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71005000,
+      "duration": 1288750,
+      "text": "份"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72422500,
+      "duration": 5799160,
+      "text": "向往"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79252500,
+      "duration": 1804160,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81056660,
+      "duration": 1804160,
+      "text": "含"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82860830,
+      "duration": 773330,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83762910,
+      "duration": 1546250,
+      "text": "一个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85567080,
+      "duration": 3865830,
+      "text": "清楚"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89432910,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90335000,
+      "duration": 5154580,
+      "text": "拒绝"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

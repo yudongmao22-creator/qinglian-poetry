@@ -1,0 +1,222 @@
+{
+  "id": "shu-dao-nan-reply-2",
+  "sourceText": "诗能引人看山，却不是量山的尺。“四万八千岁”与“上青天”让感受放大，若逐字当作测量，反倒走不进它的声音。",
+  "sourceTextSha256": "1697156c4a4ae771bdf2e6aa9c7683326a5a4bd851d7090f481f3c0c51354595",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:23.774829+00:00",
+  "spokenCharacters": 43,
+  "duration": 10.68,
+  "audioBytes": 64080,
+  "audioSha256": "511679fc2d79504d892d8555ed031c7d8ba6f80e1464d7794696a139ff1fb17d",
+  "audioMeasurements": {
+    "duration": 10.68,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 256320,
+    "peak": 0.671966552734375,
+    "rms": 0.057900339810483745,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20766666666666667,
+    "trailingQuietSeconds": 0.9015
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.768041
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3479580,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4495000,
+      "duration": 1675410,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6427910,
+      "duration": 1675000,
+      "text": "引"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8102910,
+      "duration": 1417500,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9649580,
+      "duration": 2577080,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12226660,
+      "duration": 3479580,
+      "text": "山"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18154580,
+      "duration": 2061660,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20216660,
+      "duration": 2319580,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22793750,
+      "duration": 2061660,
+      "text": "量"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24855830,
+      "duration": 1546250,
+      "text": "山"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26402080,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27304160,
+      "duration": 3865830,
+      "text": "尺"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36984580,
+      "duration": 7989580,
+      "text": "四万八千"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44974160,
+      "duration": 1288750,
+      "text": "岁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46520410,
+      "duration": 644160,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47293750,
+      "duration": 2190830,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49484580,
+      "duration": 5283330,
+      "text": "青天"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55927910,
+      "duration": 1675410,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57732080,
+      "duration": 3092910,
+      "text": "感受"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60953750,
+      "duration": 3865830,
+      "text": "放大"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68814580,
+      "duration": 2061660,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71005000,
+      "duration": 3350410,
+      "text": "逐字"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74613330,
+      "duration": 2448330,
+      "text": "当作"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77190830,
+      "duration": 5412500,
+      "text": "测量"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85180410,
+      "duration": 3350410,
+      "text": "反倒"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88659580,
+      "duration": 1804160,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90463750,
+      "duration": 902080,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91365830,
+      "duration": 1030830,
+      "text": "进"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92654580,
+      "duration": 902080,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93556660,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94330000,
+      "duration": 3350410,
+      "text": "声音"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

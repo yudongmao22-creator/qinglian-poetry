@@ -1,0 +1,162 @@
+{
+  "id": "shu-dao-nan-line-6",
+  "sourceText": "你没有止步于山色。险道关乎人的安危；写到这里，眼前的雄奇便多了一层忧虑。",
+  "sourceTextSha256": "74cb77fa3190582caf67957f855facf5c04de6c4959e4a7c2dc3183e3a471be1",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:19.001478+00:00",
+  "spokenCharacters": 32,
+  "duration": 8.112,
+  "audioBytes": 48672,
+  "audioSha256": "e01d4206405e163e6348060ffab4729d61a721c67baf2b71d8061a30febc3141",
+  "audioMeasurements": {
+    "duration": 8.112,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 194688,
+    "peak": 0.504150390625,
+    "rms": 0.05492872168186713,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.25504166666666667,
+    "trailingQuietSeconds": 0.9112916666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 7.190749
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1804160,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2948330,
+      "duration": 2448330,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5525830,
+      "duration": 2448330,
+      "text": "止步"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7974160,
+      "duration": 902080,
+      "text": "于"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9005000,
+      "duration": 5541250,
+      "text": "山色"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20489580,
+      "duration": 3608330,
+      "text": "险道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24355830,
+      "duration": 3092500,
+      "text": "关乎"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27448330,
+      "duration": 1160000,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28608330,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29510410,
+      "duration": 4123750,
+      "text": "安危"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37628750,
+      "duration": 3608330,
+      "text": "写到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41365830,
+      "duration": 4767910,
+      "text": "这里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49355830,
+      "duration": 3737080,
+      "text": "眼前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53092910,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53995000,
+      "duration": 6314580,
+      "text": "雄奇"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61469160,
+      "duration": 1546250,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63144160,
+      "duration": 1804160,
+      "text": "多"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64948330,
+      "duration": 773330,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65850410,
+      "duration": 773330,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66623750,
+      "duration": 1675410,
+      "text": "层"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68427910,
+      "duration": 3479580,
+      "text": "忧虑"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

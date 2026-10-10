@@ -1,0 +1,222 @@
+{
+  "id": "xing-lu-nan-reply-0",
+  "sourceText": "你没有为了最后的昂扬，把前面的停杯与四顾擦掉。那面帆正因经历阻路，才值得挂起来；信念是从困境里长出的。",
+  "sourceTextSha256": "71706d55ef4776850ddb5582ae7b68e45ced987b280d7562fd3cc92e1f14cb6e",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:28.602612+00:00",
+  "spokenCharacters": 46,
+  "duration": 10.872,
+  "audioBytes": 65232,
+  "audioSha256": "011c2ca03a93db3d8361bc29d4a7a60ca592c4974a443d66c9dec619924183d2",
+  "audioMeasurements": {
+    "duration": 10.872,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 260928,
+    "peak": 0.497039794921875,
+    "rms": 0.05671786489683303,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.22070833333333334,
+    "trailingQuietSeconds": 0.9132083333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.961333
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1675410,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2690830,
+      "duration": 1932910,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4752500,
+      "duration": 2061660,
+      "text": "为了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7072080,
+      "duration": 2963750,
+      "text": "最后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10036250,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10938330,
+      "duration": 5283330,
+      "text": "昂扬"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18927910,
+      "duration": 1288750,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20345410,
+      "duration": 2835000,
+      "text": "前面"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23180410,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24082500,
+      "duration": 6056660,
+      "text": "停杯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30397080,
+      "duration": 1160000,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31685410,
+      "duration": 3608330,
+      "text": "四顾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35422500,
+      "duration": 5025830,
+      "text": "擦掉"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46391660,
+      "duration": 1417500,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47938330,
+      "duration": 3865830,
+      "text": "面帆"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52061660,
+      "duration": 1675410,
+      "text": "正"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53737080,
+      "duration": 1546250,
+      "text": "因"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55541250,
+      "duration": 3092910,
+      "text": "经历"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58762910,
+      "duration": 4381250,
+      "text": "阻路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66365830,
+      "duration": 1932910,
+      "text": "才"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68427910,
+      "duration": 1932910,
+      "text": "值得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70489580,
+      "duration": 2061660,
+      "text": "挂"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72551660,
+      "duration": 3737080,
+      "text": "起来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80154580,
+      "duration": 6314580,
+      "text": "信念"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86726660,
+      "duration": 1417500,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88144160,
+      "duration": 1417500,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89819580,
+      "duration": 3350410,
+      "text": "困境"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93170000,
+      "duration": 902080,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94200830,
+      "duration": 1675410,
+      "text": "长"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 95876250,
+      "duration": 2190830,
+      "text": "出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 98067080,
+      "duration": 1546250,
+      "text": "的"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

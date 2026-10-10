@@ -1,0 +1,216 @@
+{
+  "id": "shu-dao-nan-reply-1",
+  "sourceText": "反复的声音确实把山势托得更高。不过到了剑阁，再问一问：关门握在谁手中？那便不只是一段山路了。",
+  "sourceTextSha256": "1e024dba8f7b4949d4b26e9822afc6c5dff32f502487b4fca4736bcb63d75d5b",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:22.693700+00:00",
+  "spokenCharacters": 41,
+  "duration": 10.32,
+  "audioBytes": 61920,
+  "audioSha256": "6b90e075fc43c985cfb4aadce1ceabb9cd310321d3626414fdffd82f6a862df1",
+  "audioMeasurements": {
+    "duration": 10.32,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 247680,
+    "peak": 0.660369873046875,
+    "rms": 0.056417722034089825,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.224875,
+    "trailingQuietSeconds": 1.0764166666666666
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.420082
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3737080,
+      "text": "反复"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4752500,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5525830,
+      "duration": 4897080,
+      "text": "声音"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11453750,
+      "duration": 4510000,
+      "text": "确实"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15963750,
+      "duration": 1160000,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17252500,
+      "duration": 3865830,
+      "text": "山势"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21376250,
+      "duration": 1288750,
+      "text": "托"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22665000,
+      "duration": 644160,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23438330,
+      "duration": 1675000,
+      "text": "更"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25113330,
+      "duration": 2835000,
+      "text": "高"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33762910,
+      "duration": 2319580,
+      "text": "不过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36340000,
+      "duration": 902080,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37242080,
+      "duration": 773330,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38144160,
+      "duration": 5799160,
+      "text": "剑阁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47809160,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49484580,
+      "duration": 1160000,
+      "text": "问"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50773330,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51804160,
+      "duration": 3479580,
+      "text": "问"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58891660,
+      "duration": 3865830,
+      "text": "关门"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62886660,
+      "duration": 1159580,
+      "text": "握"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64046250,
+      "duration": 1030830,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65206250,
+      "duration": 2577080,
+      "text": "谁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67783330,
+      "duration": 3995000,
+      "text": "手中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77448330,
+      "duration": 1546250,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78995000,
+      "duration": 1160000,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80283330,
+      "duration": 2963750,
+      "text": "不只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83247500,
+      "duration": 1288750,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84665000,
+      "duration": 2706250,
+      "text": "一段"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87500000,
+      "duration": 4639160,
+      "text": "山路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92139160,
+      "duration": 2061660,
+      "text": "了"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

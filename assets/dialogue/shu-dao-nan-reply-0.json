@@ -1,0 +1,198 @@
+{
+  "id": "shu-dao-nan-reply-0",
+  "sourceText": "从岩壁读到关门，你把这条路读完整了。惊叹山川，不妨碍警惕人事；只顾赞山，便听不见后半首的长叹。",
+  "sourceTextSha256": "f31712dc23a51bfa5bacd3f958acd3ce0d3c7d763838e1aeeaa8bb67439209d2",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:21.687507+00:00",
+  "spokenCharacters": 41,
+  "duration": 11.088,
+  "audioBytes": 66528,
+  "audioSha256": "000c314eb532aa922a82bf99361908d85eb5ce7a3ae9c87285f0704820503679",
+  "audioMeasurements": {
+    "duration": 11.088,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 266112,
+    "peak": 0.514129638671875,
+    "rms": 0.051017716183839074,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21533333333333332,
+    "trailingQuietSeconds": 0.910875
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.167499
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2061660,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3206250,
+      "duration": 3865830,
+      "text": "岩壁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7072080,
+      "duration": 2577500,
+      "text": "读到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9778330,
+      "duration": 4639160,
+      "text": "关门"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17897080,
+      "duration": 5798750,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23695830,
+      "duration": 773330,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24597910,
+      "duration": 1160000,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25757910,
+      "duration": 1417500,
+      "text": "条"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27175410,
+      "duration": 2190830,
+      "text": "路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29623750,
+      "duration": 1160000,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30912500,
+      "duration": 3607910,
+      "text": "完整"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34520410,
+      "duration": 2577500,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42912500,
+      "duration": 5025830,
+      "text": "惊叹"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48067080,
+      "duration": 5927910,
+      "text": "山川"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56700830,
+      "duration": 1546250,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58247500,
+      "duration": 2577500,
+      "text": "妨碍"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61082500,
+      "duration": 3350410,
+      "text": "警惕"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64561660,
+      "duration": 4252500,
+      "text": "人事"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73067080,
+      "duration": 3865830,
+      "text": "只顾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77061660,
+      "duration": 2190830,
+      "text": "赞"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79252500,
+      "duration": 3737080,
+      "text": "山"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85051660,
+      "duration": 1932910,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86984580,
+      "duration": 1546250,
+      "text": "听"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88659580,
+      "duration": 2319580,
+      "text": "不见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91237080,
+      "duration": 4381250,
+      "text": "后半首"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 95618750,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 96391660,
+      "duration": 5283330,
+      "text": "长叹"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

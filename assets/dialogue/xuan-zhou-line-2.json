@@ -1,0 +1,156 @@
+{
+  "id": "xuan-zhou-line-2",
+  "sourceText": "昨日抓不住，今日也不肯安静。可抬头见长风秋雁，又忍不住把胸中逸兴托到高处。",
+  "sourceTextSha256": "105ac0c85db2b351555f55a66144822743fd73c0718ed12f09cb0c2bc54a7e44",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:35.838565+00:00",
+  "spokenCharacters": 33,
+  "duration": 8.088,
+  "audioBytes": 48528,
+  "audioSha256": "92757aea1c8742ae6fd4c5f4742898b70c316d57a8eb623ce647d7c37128d2f3",
+  "audioMeasurements": {
+    "duration": 8.088,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 194112,
+    "peak": 0.66583251953125,
+    "rms": 0.06666837534644277,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.19454166666666667,
+    "trailingQuietSeconds": 0.9159166666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 7.164958
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3221660,
+      "text": "昨日"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4365830,
+      "duration": 1675410,
+      "text": "抓"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6041250,
+      "duration": 902080,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6943330,
+      "duration": 3221660,
+      "text": "住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14288750,
+      "duration": 4252500,
+      "text": "今日"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18799160,
+      "duration": 1030830,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19830000,
+      "duration": 2190830,
+      "text": "不肯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22149580,
+      "duration": 3479580,
+      "text": "安静"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31572080,
+      "duration": 1804160,
+      "text": "可"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33376250,
+      "duration": 3479580,
+      "text": "抬头"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36984580,
+      "duration": 3737080,
+      "text": "见长"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40721660,
+      "duration": 6572080,
+      "text": "风秋雁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49871250,
+      "duration": 1546250,
+      "text": "又"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51546250,
+      "duration": 3995000,
+      "text": "忍不住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55799160,
+      "duration": 1030830,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56958750,
+      "duration": 2448330,
+      "text": "胸"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59407080,
+      "duration": 3221660,
+      "text": "中逸"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62757910,
+      "duration": 3350410,
+      "text": "兴托"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66108330,
+      "duration": 1160000,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67397080,
+      "duration": 4252500,
+      "text": "高处"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

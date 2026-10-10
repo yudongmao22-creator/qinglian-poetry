@@ -1,0 +1,198 @@
+{
+  "id": "xuan-zhou-read",
+  "sourceText": "这一卷是《宣州谢朓楼饯别校书叔云》。抽刀断水水更流，举杯消愁愁更愁。 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "42f41d9b80781a6a6ce2dbb91541611710ccae570114949a55fa53e1071e717a",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:41.840369+00:00",
+  "spokenCharacters": 48,
+  "duration": 13.776,
+  "audioBytes": 82656,
+  "audioSha256": "ee026cf51821534da4e87ec7181ed99866c8e4591a56dbfb2917c285f40752f3",
+  "audioMeasurements": {
+    "duration": 13.776,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 330624,
+    "peak": 0.57342529296875,
+    "rms": 0.06297945717584959,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21791666666666668,
+    "trailingQuietSeconds": 0.9818333333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 12.873707
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2061660,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3077500,
+      "duration": 902080,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3979580,
+      "duration": 1675000,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5654580,
+      "duration": 4510410,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10938330,
+      "duration": 26030830,
+      "text": "宣州谢朓楼饯别校书叔云"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42912500,
+      "duration": 15592910,
+      "text": "抽刀断水水更流"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61597910,
+      "duration": 3221660,
+      "text": "举杯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64948330,
+      "duration": 6056660,
+      "text": "消愁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71262910,
+      "duration": 2835000,
+      "text": "愁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74226660,
+      "duration": 1804160,
+      "text": "更"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76030830,
+      "duration": 3350410,
+      "text": "愁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85180410,
+      "duration": 5412500,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90592910,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92525830,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94587500,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 101288750,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 103092910,
+      "duration": 1675000,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 104767910,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 105927910,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 109665000,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 114175410,
+      "duration": 2705830,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 116881250,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 119072080,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 120876250,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 122938330,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 124484580,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 125386660,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

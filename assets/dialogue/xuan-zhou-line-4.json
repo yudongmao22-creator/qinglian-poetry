@@ -1,0 +1,198 @@
+{
+  "id": "xuan-zhou-line-4",
+  "sourceText": "水有水的去路，刀截不住；心里烦忧也不会只因举杯便消失。壮思与愁都是真的，不能只留下其中一半。",
+  "sourceTextSha256": "f5c2eaa13f959f615fb323ad92acf2cc536c4a90f680d4fa6ea195f95b8d1e40",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:36.775951+00:00",
+  "spokenCharacters": 41,
+  "duration": 10.368,
+  "audioBytes": 62208,
+  "audioSha256": "2cb7ae03e8e22429c34af32e7657b10b426b810bd8a6ec992b6c58bca9ec18c3",
+  "audioMeasurements": {
+    "duration": 10.368,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 248832,
+    "peak": 0.667633056640625,
+    "rms": 0.05775923152102769,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.208375,
+    "trailingQuietSeconds": 0.9155
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.445874
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2577500,
+      "text": "水"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3592910,
+      "duration": 1417500,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 1675000,
+      "text": "水"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6685410,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7587500,
+      "duration": 5283330,
+      "text": "去路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15190830,
+      "duration": 2190410,
+      "text": "刀"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17381250,
+      "duration": 1288750,
+      "text": "截"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18799160,
+      "duration": 1288330,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20087500,
+      "duration": 1932910,
+      "text": "住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25886660,
+      "duration": 3350410,
+      "text": "心里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29365830,
+      "duration": 5412500,
+      "text": "烦忧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35938330,
+      "duration": 1932910,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37871250,
+      "duration": 3865830,
+      "text": "不会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42767910,
+      "duration": 2835000,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45602910,
+      "duration": 1546250,
+      "text": "因"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47278330,
+      "duration": 3737080,
+      "text": "举杯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51273330,
+      "duration": 1030830,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52432910,
+      "duration": 4897080,
+      "text": "消失"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63273330,
+      "duration": 4123750,
+      "text": "壮思"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67525830,
+      "duration": 1417500,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68943330,
+      "duration": 2061660,
+      "text": "愁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71262910,
+      "duration": 6700830,
+      "text": "都是真的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81443330,
+      "duration": 2835000,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84407080,
+      "duration": 1288750,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85695830,
+      "duration": 2448330,
+      "text": "留下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88402080,
+      "duration": 2835000,
+      "text": "其中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91365830,
+      "duration": 3092910,
+      "text": "一半"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

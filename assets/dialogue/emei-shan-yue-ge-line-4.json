@@ -1,0 +1,204 @@
+{
+  "id": "emei-shan-yue-ge-line-4",
+  "sourceText": "舟在走，月也仿佛陪着人走。一轮月不必写满，江水、倒影与赶路的人，自会把余下的意思接住。",
+  "sourceTextSha256": "5a26bfa1e5c4578aa81f69a767ed01673889ab6332a4ca14ef7058d2fb6bc9b5",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:07.922200+00:00",
+  "spokenCharacters": 37,
+  "duration": 9.792,
+  "audioBytes": 58752,
+  "audioSha256": "25b7aa885ee9f94c274a74083b838b5eb0000daa2f973038e5d3564bcd60d3b2",
+  "audioMeasurements": {
+    "duration": 9.792,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 235008,
+    "peak": 0.70611572265625,
+    "rms": 0.06371806415333628,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.19670833333333335,
+    "trailingQuietSeconds": 0.9237916666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.878833
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2319580,
+      "text": "舟"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3463750,
+      "duration": 2190830,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5654580,
+      "duration": 3350410,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12226660,
+      "duration": 1546250,
+      "text": "月"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13902080,
+      "duration": 1160000,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15190830,
+      "duration": 3221660,
+      "text": "仿佛"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18670000,
+      "duration": 1675410,
+      "text": "陪"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20345410,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21376250,
+      "duration": 1804160,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23180410,
+      "duration": 2448330,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31443330,
+      "duration": 1932910,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33376250,
+      "duration": 1417500,
+      "text": "轮"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34793750,
+      "duration": 2061660,
+      "text": "月"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37113330,
+      "duration": 3350410,
+      "text": "不必"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40592910,
+      "duration": 2190410,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42783330,
+      "duration": 2706250,
+      "text": "满"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49226660,
+      "duration": 6056660,
+      "text": "江水"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59149580,
+      "duration": 3995000,
+      "text": "倒影"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63402080,
+      "duration": 902080,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64432910,
+      "duration": 3350410,
+      "text": "赶路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67783330,
+      "duration": 1288750,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69072080,
+      "duration": 3092910,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74097910,
+      "duration": 3221660,
+      "text": "自会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77448330,
+      "duration": 1288750,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78995000,
+      "duration": 2963750,
+      "text": "余下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81958750,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82732080,
+      "duration": 2061660,
+      "text": "意思"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84922500,
+      "duration": 3865830,
+      "text": "接住"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,216 @@
+{
+  "id": "huang-he-lou-reply-1",
+  "sourceText": "春色的明亮你看到了，也能替远行的人欢喜。再看末句那个“唯”字：所见渐少，情意却没有随帆影消失。",
+  "sourceTextSha256": "eb39b8aaeaeb5a50ffa07a03f862896d7fdc4195b7288cfb6bf44dd6d839770f",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:16.262668+00:00",
+  "spokenCharacters": 40,
+  "duration": 9.72,
+  "audioBytes": 58320,
+  "audioSha256": "76768268e9f575eb992336e63ac6de4c443bc2555f3fa0c0495b13b810baa753",
+  "audioMeasurements": {
+    "duration": 9.72,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 233280,
+    "peak": 0.551025390625,
+    "rms": 0.05263069683635284,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20275,
+    "trailingQuietSeconds": 0.88275
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.814458
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3737080,
+      "text": "春色"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4752500,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5654580,
+      "duration": 2706250,
+      "text": "明亮"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8618750,
+      "duration": 515409,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9262910,
+      "duration": 3865830,
+      "text": "看到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13128750,
+      "duration": 2448330,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18412500,
+      "duration": 1417500,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19830000,
+      "duration": 1417500,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21247500,
+      "duration": 1546250,
+      "text": "替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23051660,
+      "duration": 3092500,
+      "text": "远行"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26144160,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27046250,
+      "duration": 902080,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28077500,
+      "duration": 4639160,
+      "text": "欢喜"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38659580,
+      "duration": 1932910,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40592910,
+      "duration": 1417500,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42267910,
+      "duration": 1932910,
+      "text": "末"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44200830,
+      "duration": 1288750,
+      "text": "句"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45618750,
+      "duration": 1804160,
+      "text": "那个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47680410,
+      "duration": 1675410,
+      "text": "唯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49355830,
+      "duration": 3479580,
+      "text": "字"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55799160,
+      "duration": 3479160,
+      "text": "所"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59278330,
+      "duration": 1804160,
+      "text": "见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61211250,
+      "duration": 1932910,
+      "text": "渐"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63144160,
+      "duration": 3737080,
+      "text": "少"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69072080,
+      "duration": 4639160,
+      "text": "情意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73969160,
+      "duration": 1288750,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75386660,
+      "duration": 2061660,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77577500,
+      "duration": 4252500,
+      "text": "随帆"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81830000,
+      "duration": 1160000,
+      "text": "影"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83118750,
+      "duration": 5025830,
+      "text": "消失"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,168 @@
+{
+  "id": "xing-lu-nan-line-6",
+  "sourceText": "有过茫然，才知道“会有时”不是随口的热闹话。路一时看不见，人仍可以留住向前的志意。",
+  "sourceTextSha256": "00c8b118fa0ee4758be0125694650fede9eab2a56e66ce7ce3de044f27abeee8",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:27.463566+00:00",
+  "spokenCharacters": 35,
+  "duration": 8.928,
+  "audioBytes": 53568,
+  "audioSha256": "35241c0f1d23af71f1cbf762f8b8b1575e12a73043973fd624dfc472e2661f50",
+  "audioMeasurements": {
+    "duration": 8.928,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 214272,
+    "peak": 0.5535888671875,
+    "rms": 0.0541586890034685,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.213125,
+    "trailingQuietSeconds": 0.9365416666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.028333
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1675410,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2690830,
+      "duration": 1030830,
+      "text": "过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3850410,
+      "duration": 6056660,
+      "text": "茫然"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13386660,
+      "duration": 2061660,
+      "text": "才"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15448330,
+      "duration": 5412500,
+      "text": "知道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22020410,
+      "duration": 2061660,
+      "text": "会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24211250,
+      "duration": 3995000,
+      "text": "有时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28463750,
+      "duration": 2319580,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30912500,
+      "duration": 3479160,
+      "text": "随口"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34391660,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35293750,
+      "duration": 5154580,
+      "text": "热闹话"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46391660,
+      "duration": 1932910,
+      "text": "路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48324580,
+      "duration": 3092910,
+      "text": "一时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51546250,
+      "duration": 2190830,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53737080,
+      "duration": 4381250,
+      "text": "不见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61984580,
+      "duration": 2448330,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64561660,
+      "duration": 2319580,
+      "text": "仍"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66881250,
+      "duration": 2319580,
+      "text": "可以"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69330000,
+      "duration": 2706250,
+      "text": "留住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72293750,
+      "duration": 3221660,
+      "text": "向前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75515410,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76417500,
+      "duration": 3865830,
+      "text": "志意"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

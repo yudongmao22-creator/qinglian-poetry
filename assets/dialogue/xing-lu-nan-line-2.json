@@ -1,0 +1,180 @@
+{
+  "id": "xing-lu-nan-line-2",
+  "sourceText": "眼前的宴席再好，也不能替人找到去处。杯放下，筷投开，四顾时心里还没有一条能走通的路。",
+  "sourceTextSha256": "3d5d80280147ea1fbbb339189853ebb4466245b25414674884ff00b2bd8a58f2",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:25.323202+00:00",
+  "spokenCharacters": 37,
+  "duration": 9.624,
+  "audioBytes": 57744,
+  "audioSha256": "b7a28d725d10328ce5a2b22c0185658303c37918599feb86582d8c064aad953b",
+  "audioMeasurements": {
+    "duration": 9.624,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 230976,
+    "peak": 0.54510498046875,
+    "rms": 0.05357271360279842,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20825,
+    "trailingQuietSeconds": 0.9134166666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.724249
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3737080,
+      "text": "眼前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4752500,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5654580,
+      "duration": 3479580,
+      "text": "宴席"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9262910,
+      "duration": 2190830,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11453750,
+      "duration": 3350410,
+      "text": "好"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17897080,
+      "duration": 1546250,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19443330,
+      "duration": 2319580,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21891660,
+      "duration": 2963750,
+      "text": "替人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25113330,
+      "duration": 2577500,
+      "text": "找到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27819580,
+      "duration": 5025830,
+      "text": "去处"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38788750,
+      "duration": 2061660,
+      "text": "杯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40979580,
+      "duration": 5154580,
+      "text": "放下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48453750,
+      "duration": 1932910,
+      "text": "筷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50386660,
+      "duration": 4767910,
+      "text": "投开"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59407080,
+      "duration": 4381250,
+      "text": "四顾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63788750,
+      "duration": 5025830,
+      "text": "时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69974160,
+      "duration": 3608330,
+      "text": "心里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73840000,
+      "duration": 1417500,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75257910,
+      "duration": 1675410,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77061660,
+      "duration": 2319580,
+      "text": "一条"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79639160,
+      "duration": 1417500,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81056660,
+      "duration": 3479580,
+      "text": "走通"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84536250,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85438330,
+      "duration": 1804160,
+      "text": "路"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

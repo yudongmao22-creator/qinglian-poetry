@@ -1,0 +1,198 @@
+{
+  "id": "xing-lu-nan-reply-1",
+  "sourceText": "鼓励自有它的力量。若再往前读，知道这声音如何从“心茫然”里升起，你借来的勇气也会多一层根。",
+  "sourceTextSha256": "eb5d5f5ea1c119bd5dacba23e74029e621a7da1ffac0379bdd7b2414771a418b",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:28.287587+00:00",
+  "spokenCharacters": 39,
+  "duration": 9.648,
+  "audioBytes": 57888,
+  "audioSha256": "72e7bd6bc9dabef1f2a1c2f09d109732058c2055508103301ea54fadf9d7026a",
+  "audioMeasurements": {
+    "duration": 9.648,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 231552,
+    "peak": 0.715118408203125,
+    "rms": 0.06110991524873168,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20954166666666665,
+    "trailingQuietSeconds": 0.8987083333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.749999
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3608330,
+      "text": "鼓励"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4881250,
+      "duration": 2577500,
+      "text": "自有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7587500,
+      "duration": 1417500,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9005000,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9907080,
+      "duration": 4381250,
+      "text": "力量"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20232080,
+      "duration": 1804160,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22036250,
+      "duration": 1030830,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23195830,
+      "duration": 4510410,
+      "text": "往前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27706250,
+      "duration": 3092910,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33634160,
+      "duration": 2835000,
+      "text": "知道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36597910,
+      "duration": 902080,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37500000,
+      "duration": 5541250,
+      "text": "声音"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44200830,
+      "duration": 3608330,
+      "text": "如何"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47809160,
+      "duration": 1546250,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49613330,
+      "duration": 4897080,
+      "text": "心茫然"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54510410,
+      "duration": 773330,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55412500,
+      "duration": 5025830,
+      "text": "升起"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65206250,
+      "duration": 2190830,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67397080,
+      "duration": 2319580,
+      "text": "借来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69716660,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70618750,
+      "duration": 6185410,
+      "text": "勇气"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77963750,
+      "duration": 1288750,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79252500,
+      "duration": 1288750,
+      "text": "会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80799160,
+      "duration": 1675000,
+      "text": "多"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82474160,
+      "duration": 902080,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83376250,
+      "duration": 1932910,
+      "text": "层"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85309160,
+      "duration": 2190830,
+      "text": "根"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

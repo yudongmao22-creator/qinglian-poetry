@@ -1,0 +1,180 @@
+{
+  "id": "shu-dao-nan-read",
+  "sourceText": "这一卷是《蜀道难》。蜀道之难，难于上青天！ 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "86ab0c83b1c1f5785fbbb22e0a17b5d3f17bc534ab0c8e1adacc8237f46c86ef",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:24.019020+00:00",
+  "spokenCharacters": 35,
+  "duration": 12.144,
+  "audioBytes": 72864,
+  "audioSha256": "3145aeb6da376aa79718de1610829cf97c20d04fb79257bb0f9bb916054d65ac",
+  "audioMeasurements": {
+    "duration": 12.144,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 291456,
+    "peak": 0.732330322265625,
+    "rms": 0.0542495275541281,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.205625,
+    "trailingQuietSeconds": 0.981375
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 11.237082
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2190830,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3206250,
+      "duration": 1804160,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 2190410,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7200830,
+      "duration": 3995000,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13128750,
+      "duration": 5541250,
+      "text": "蜀道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18670000,
+      "duration": 2706250,
+      "text": "难"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27190830,
+      "duration": 11340000,
+      "text": "蜀道之难"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41881250,
+      "duration": 21005000,
+      "text": "难于上青天"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68814580,
+      "duration": 5412080,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74226660,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76159580,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78221660,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84922500,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86726660,
+      "duration": 1675410,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88402080,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89561660,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93299160,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97809160,
+      "duration": 2706250,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 100515410,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 102706250,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 104510410,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 106572080,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 108118750,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 109020410,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

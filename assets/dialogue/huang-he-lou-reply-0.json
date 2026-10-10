@@ -1,0 +1,192 @@
+{
+  "id": "huang-he-lou-reply-0",
+  "sourceText": "正是目光不肯停的地方。诗里船已远，情却还在；江水替那份未说尽的惦念继续流下去。",
+  "sourceTextSha256": "0baee21e0a982c92c38a2846e8893b3237671dbb7d23ef342c0ad794ac83a4e9",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:15.277969+00:00",
+  "spokenCharacters": 35,
+  "duration": 8.736,
+  "audioBytes": 52416,
+  "audioSha256": "1375d0844829f57cac0a85e248c3ab5e096a0a6965b25f18fa187ff83b818e14",
+  "audioMeasurements": {
+    "duration": 8.736,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 209664,
+    "peak": 0.760650634765625,
+    "rms": 0.05765315642624255,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20933333333333334,
+    "trailingQuietSeconds": 0.93675
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 7.835041
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3865830,
+      "text": "正是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 3865830,
+      "text": "目光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9134160,
+      "duration": 2448330,
+      "text": "不肯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11582500,
+      "duration": 1804160,
+      "text": "停"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13386660,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14160000,
+      "duration": 3995000,
+      "text": "地方"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24097910,
+      "duration": 2835000,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26932910,
+      "duration": 1288750,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28221660,
+      "duration": 1546250,
+      "text": "船"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29897080,
+      "duration": 902080,
+      "text": "已"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30799160,
+      "duration": 2706250,
+      "text": "远"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36597910,
+      "duration": 2319580,
+      "text": "情"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39046250,
+      "duration": 1030830,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40077500,
+      "duration": 1417500,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41495000,
+      "duration": 2835000,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48324580,
+      "duration": 5799160,
+      "text": "江水"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54381250,
+      "duration": 1288750,
+      "text": "替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55799160,
+      "duration": 1159580,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56958750,
+      "duration": 1546250,
+      "text": "份"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58762910,
+      "duration": 1417500,
+      "text": "未"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60180410,
+      "duration": 2577500,
+      "text": "说尽"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62757910,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63659580,
+      "duration": 5025830,
+      "text": "惦念"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69716660,
+      "duration": 3608330,
+      "text": "继续"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73453750,
+      "duration": 1546250,
+      "text": "流"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75000000,
+      "duration": 3350410,
+      "text": "下去"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

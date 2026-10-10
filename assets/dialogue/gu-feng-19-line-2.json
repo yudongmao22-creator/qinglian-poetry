@@ -1,0 +1,204 @@
+{
+  "id": "gu-feng-19-line-2",
+  "sourceText": "登得再高，向下一望，也还是人的天地。云上未必能隔绝云下的兵乱；眼前所见，会把先前的飘然打断。",
+  "sourceTextSha256": "055f667e6d016acacb4e4ab02d0d6dea19078bf1913b786677c5367f5ec8dbf6",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:52.387668+00:00",
+  "spokenCharacters": 40,
+  "duration": 11.016,
+  "audioBytes": 66096,
+  "audioSha256": "fbc69a70230e99b12c972bb76735e168b387f83c51043d61d8c35420f2163bdf",
+  "audioMeasurements": {
+    "duration": 11.016,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 264384,
+    "peak": 0.538238525390625,
+    "rms": 0.051466783987321574,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20791666666666667,
+    "trailingQuietSeconds": 0.9455
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.090207
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2448330,
+      "text": "登"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3463750,
+      "duration": 902080,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4495000,
+      "duration": 2835000,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7330000,
+      "duration": 3221660,
+      "text": "高"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14417500,
+      "duration": 5927910,
+      "text": "向下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20474160,
+      "duration": 4897080,
+      "text": "一望"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28979580,
+      "duration": 1675410,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30783330,
+      "duration": 3479580,
+      "text": "还是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34520410,
+      "duration": 1288750,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35809160,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36711250,
+      "duration": 4381250,
+      "text": "天地"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47036250,
+      "duration": 2577080,
+      "text": "云"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49613330,
+      "duration": 1804160,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51675410,
+      "duration": 2963750,
+      "text": "未必"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54767910,
+      "duration": 1546250,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56443330,
+      "duration": 3092910,
+      "text": "隔绝"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59793750,
+      "duration": 2835000,
+      "text": "云下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62628750,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63530830,
+      "duration": 4897080,
+      "text": "兵乱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72293750,
+      "duration": 4381250,
+      "text": "眼前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76804160,
+      "duration": 2061660,
+      "text": "所"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78865830,
+      "duration": 3092910,
+      "text": "见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83762910,
+      "duration": 1804160,
+      "text": "会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85567080,
+      "duration": 1030830,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86855830,
+      "duration": 3865830,
+      "text": "先前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90721660,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91752500,
+      "duration": 4510410,
+      "text": "飘然"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 96391660,
+      "duration": 4510410,
+      "text": "打断"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

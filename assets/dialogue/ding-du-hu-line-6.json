@@ -1,0 +1,216 @@
+{
+  "id": "ding-du-hu-line-6",
+  "sourceText": "知道多少，便说多少；可已经写出的苦，不能因不知道全貌就不去看。读诗也要肯在那歌声前停一停。",
+  "sourceTextSha256": "93005b93236221731771b7a958827d2cfc40fab70f013c9772b4c641b0869a9e",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:47.538741+00:00",
+  "spokenCharacters": 40,
+  "duration": 10.08,
+  "audioBytes": 60480,
+  "audioSha256": "5bfdf42fb5af8bde577b0ae924193aa2777b81b85100a3408bdd24c1f6f94df7",
+  "audioMeasurements": {
+    "duration": 10.08,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 241920,
+    "peak": 0.497833251953125,
+    "rms": 0.05676104016663965,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20725,
+    "trailingQuietSeconds": 0.93325
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.175249
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3865830,
+      "text": "知道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 5154580,
+      "text": "多少"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12613330,
+      "duration": 1546250,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14160000,
+      "duration": 1288750,
+      "text": "说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15577500,
+      "duration": 4897080,
+      "text": "多少"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24082500,
+      "duration": 1546250,
+      "text": "可"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25628750,
+      "duration": 2190830,
+      "text": "已经"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27948330,
+      "duration": 3350410,
+      "text": "写出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31299160,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32330000,
+      "duration": 3608330,
+      "text": "苦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38902080,
+      "duration": 2577500,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41608330,
+      "duration": 1804160,
+      "text": "因"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43412500,
+      "duration": 1288330,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44700830,
+      "duration": 1932910,
+      "text": "知道"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46762910,
+      "duration": 5799160,
+      "text": "全貌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53721660,
+      "duration": 1417500,
+      "text": "就"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55267910,
+      "duration": 1417500,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56685410,
+      "duration": 1288750,
+      "text": "去"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57974160,
+      "duration": 2448330,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66237080,
+      "duration": 5927910,
+      "text": "读诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72422500,
+      "duration": 1288750,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73711250,
+      "duration": 1030830,
+      "text": "要"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74871250,
+      "duration": 1546250,
+      "text": "肯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76417500,
+      "duration": 902080,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77577500,
+      "duration": 902080,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78608330,
+      "duration": 3221660,
+      "text": "歌声"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81830000,
+      "duration": 2835000,
+      "text": "前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84922500,
+      "duration": 1932910,
+      "text": "停"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86984580,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88015410,
+      "duration": 3737080,
+      "text": "停"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

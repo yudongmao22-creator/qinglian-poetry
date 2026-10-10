@@ -1,0 +1,198 @@
+{
+  "id": "xuan-zhou-line-8",
+  "sourceText": "读诗时让起伏留在纸上，不必替诗人提前结清心事。把这一卷完整读过，再随我去听另一种歌声。",
+  "sourceTextSha256": "c9868b1392f6461d0d3be0a35f6262ecc6ee22b0906f287afa48edf103aa8d46",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:37.823501+00:00",
+  "spokenCharacters": 39,
+  "duration": 10.32,
+  "audioBytes": 61920,
+  "audioSha256": "0e87c3a3b7dfa9b39d02b90d9007b7b9fbadbde963f470127ef58ed57814f56e",
+  "audioMeasurements": {
+    "duration": 10.32,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 247680,
+    "peak": 0.626434326171875,
+    "rms": 0.0502829062915556,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.209375,
+    "trailingQuietSeconds": 0.9215416666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.40725
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3995000,
+      "text": "读诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 4510410,
+      "text": "时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10680410,
+      "duration": 2319580,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13128750,
+      "duration": 3221660,
+      "text": "起伏"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16608330,
+      "duration": 2706250,
+      "text": "留在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19314580,
+      "duration": 4381250,
+      "text": "纸上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27046250,
+      "duration": 3221660,
+      "text": "不必"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30397080,
+      "duration": 1803750,
+      "text": "替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32200830,
+      "duration": 5154580,
+      "text": "诗人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38515410,
+      "duration": 4123750,
+      "text": "提前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42767910,
+      "duration": 3350410,
+      "text": "结清"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46247500,
+      "duration": 3995000,
+      "text": "心事"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56185410,
+      "duration": 1546250,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57860830,
+      "duration": 1030830,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58891660,
+      "duration": 1417500,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60309160,
+      "duration": 1675410,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62242080,
+      "duration": 3479580,
+      "text": "完整"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65850410,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67912500,
+      "duration": 3350410,
+      "text": "过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75128750,
+      "duration": 2061660,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77190830,
+      "duration": 1675000,
+      "text": "随"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78865830,
+      "duration": 3479580,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83505000,
+      "duration": 1675410,
+      "text": "去"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85180410,
+      "duration": 1417500,
+      "text": "听"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86855830,
+      "duration": 902080,
+      "text": "另"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87757910,
+      "duration": 2190830,
+      "text": "一种"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90077500,
+      "duration": 3995000,
+      "text": "歌声"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

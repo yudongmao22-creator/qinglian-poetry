@@ -1,0 +1,246 @@
+{
+  "id": "emei-shan-yue-ge-reply-0",
+  "sourceText": "这便读进了月影。地名引着舟向前，思念却使一路景物有了回响。你我先不争那人的姓名，把这一缕情意带上路。",
+  "sourceTextSha256": "a692e7028af8910aae747131bd48d731e2bd3b19ce48ea37e3f129d70aac3119",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:10.474469+00:00",
+  "spokenCharacters": 45,
+  "duration": 10.56,
+  "audioBytes": 63360,
+  "audioSha256": "5f82fdae4ff65a98bc73106859ec29ecb95103a53cb876205a2f42f4d04f83f0",
+  "audioMeasurements": {
+    "duration": 10.56,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 253440,
+    "peak": 0.709747314453125,
+    "rms": 0.05736375845288573,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20708333333333334,
+    "trailingQuietSeconds": 0.9475833333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.652083
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2061660,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3077500,
+      "duration": 1417500,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4623750,
+      "duration": 2190830,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6814580,
+      "duration": 1417500,
+      "text": "进"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8232080,
+      "duration": 773330,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9134160,
+      "duration": 4510410,
+      "text": "月影"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19587500,
+      "duration": 3995000,
+      "text": "地名"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23840000,
+      "duration": 1546250,
+      "text": "引"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25386660,
+      "duration": 773330,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26288750,
+      "duration": 1288750,
+      "text": "舟"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27706250,
+      "duration": 6056660,
+      "text": "向前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37113330,
+      "duration": 6056660,
+      "text": "思念"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43427910,
+      "duration": 1288750,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44716660,
+      "duration": 1417500,
+      "text": "使"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46262910,
+      "duration": 2319580,
+      "text": "一路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48711250,
+      "duration": 3479580,
+      "text": "景物"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52448330,
+      "duration": 1160000,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53608330,
+      "duration": 902080,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54639160,
+      "duration": 4381250,
+      "text": "回响"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64948330,
+      "duration": 2706250,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67654580,
+      "duration": 902080,
+      "text": "我"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68685410,
+      "duration": 1675410,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70489580,
+      "duration": 1288750,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71778330,
+      "duration": 1288750,
+      "text": "争"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73324580,
+      "duration": 773330,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74097910,
+      "duration": 1030830,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75128750,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75902080,
+      "duration": 5025830,
+      "text": "姓名"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84536250,
+      "duration": 1288750,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85953750,
+      "duration": 902080,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86855830,
+      "duration": 1288330,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88144160,
+      "duration": 902080,
+      "text": "缕"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89175410,
+      "duration": 2577080,
+      "text": "情意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91752500,
+      "duration": 1030830,
+      "text": "带"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92912500,
+      "duration": 3608330,
+      "text": "上路"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

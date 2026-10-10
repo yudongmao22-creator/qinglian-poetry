@@ -14,7 +14,7 @@
   <link rel="icon" type="image/svg+xml" href="./assets/seal.svg">
   <link rel="preload" as="image" href="./assets/poetic-landscape.webp">
   <link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./game.css">
+  <link rel="stylesheet" href="./game.css?v=libai-voice-v8">
 </head>
 <body>
   <svg class="svg-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -116,6 +116,7 @@
           <div id="dialogue-box" class="dialogue-box" hidden>
             <div class="speaker-row"><strong id="speaker-name"></strong><span id="pose-label"></span></div>
             <p id="dialogue-text"></p><p id="dialogue-hint"></p>
+            <div class="dialogue-audio"><button id="game-voice" aria-pressed="true" title="开启或关闭李白的剧情配音">李白配音 · 开</button><button id="replay-dialogue" hidden>重听</button><span id="dialogue-voice-status" role="status" aria-live="polite"></span></div>
             <div class="dialogue-controls"><button id="auto-dialogue" aria-pressed="false">自动对话</button><button id="next-dialogue">继续</button></div>
           </div>
           <div id="choices" class="choice-list" aria-label="对话选择" hidden></div>
@@ -151,6 +152,6 @@
   <dialog id="collection-dialog" aria-labelledby="collection-title"><div class="collection-panel"><div class="dialog-heading"><div><p class="section-index">留一句，给自己</p><h2 id="collection-title">我的诗签</h2></div><button id="close-collection" class="icon-button" aria-label="关闭诗签"><svg aria-hidden="true"><use href="#icon-close"/></svg></button></div><p class="collection-help">诗签保存在这台设备的浏览器中。</p><div id="collection-list" class="collection-list"></div></div></dialog>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <noscript><p class="noscript-message">当前浏览器未启用互动功能。<a href="./read.html">打开纯文字版，阅读十一首完整诗作、译注与赏析。</a></p></noscript>
-  <script type="module" src="./app.js"></script>
+  <script type="module" src="./app.js?v=libai-voice-v8"></script>
 </body>
 </html>

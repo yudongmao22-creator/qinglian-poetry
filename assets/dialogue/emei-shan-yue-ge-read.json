@@ -1,0 +1,210 @@
+{
+  "id": "emei-shan-yue-ge-read",
+  "sourceText": "这一卷是《峨眉山月歌》。峨眉山月半轮秋，影入平羌江水流。 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "6183e394426512619e808f28b6b35ddacec980a213fc7f285dbb0ea4b2cde339",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:11.085705+00:00",
+  "spokenCharacters": 42,
+  "duration": 12.024,
+  "audioBytes": 72144,
+  "audioSha256": "1e77c0b6b239c3f02d58fbf6990d500ef29ccdb29886e9d753b803fb067bf799",
+  "audioMeasurements": {
+    "duration": 12.024,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 288576,
+    "peak": 0.584381103515625,
+    "rms": 0.057691852606331306,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21766666666666667,
+    "trailingQuietSeconds": 1.0057083333333334
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 11.108249
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2061660,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3077500,
+      "duration": 1288330,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4365830,
+      "duration": 1932910,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6299160,
+      "duration": 4123750,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12613330,
+      "duration": 5670000,
+      "text": "峨眉山"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18412500,
+      "duration": 4252500,
+      "text": "月歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28608330,
+      "duration": 3995000,
+      "text": "峨眉"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32732080,
+      "duration": 3350410,
+      "text": "山月"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36082500,
+      "duration": 6185410,
+      "text": "半轮秋"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45360830,
+      "duration": 3221660,
+      "text": "影入"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48582500,
+      "duration": 5283330,
+      "text": "平羌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53865830,
+      "duration": 2835000,
+      "text": "江"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56830000,
+      "duration": 4897080,
+      "text": "水流"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67525830,
+      "duration": 5412500,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72938330,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74871250,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76932910,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83634160,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85438330,
+      "duration": 1675000,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87113330,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88273330,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92010410,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 96520410,
+      "duration": 2706250,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 99226660,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 101417500,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 103221660,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 105283330,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 106830000,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 107732080,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,228 @@
+{
+  "id": "ding-du-hu-read",
+  "sourceText": "这一卷是《丁都护歌》。一唱都护歌，心摧泪如雨。 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "b49e198622eef22595976ada187540987f39888ff2343931f51bc9e9c15f87d9",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:51.914812+00:00",
+  "spokenCharacters": 37,
+  "duration": 10.944,
+  "audioBytes": 65664,
+  "audioSha256": "9b7098ebe2d412820f5835d9ba9a746db48b9f7b6e2057c5a8ed27e9e2d86363",
+  "audioMeasurements": {
+    "duration": 10.944,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 262656,
+    "peak": 0.650115966796875,
+    "rms": 0.06707077690642745,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20733333333333334,
+    "trailingQuietSeconds": 0.9799583333333334
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.038666
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1932910,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2948330,
+      "duration": 1417500,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4365830,
+      "duration": 2061660,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6427910,
+      "duration": 3865830,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12742080,
+      "duration": 2577500,
+      "text": "丁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15319580,
+      "duration": 1288750,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16737080,
+      "duration": 4252500,
+      "text": "护歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26932910,
+      "duration": 1932910,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28865830,
+      "duration": 1932910,
+      "text": "唱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30927910,
+      "duration": 1160000,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32216660,
+      "duration": 4639160,
+      "text": "护歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39948330,
+      "duration": 3092910,
+      "text": "心"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43170000,
+      "duration": 2577500,
+      "text": "摧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45747500,
+      "duration": 1160000,
+      "text": "泪"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47036250,
+      "duration": 1417500,
+      "text": "如"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48453750,
+      "duration": 2577500,
+      "text": "雨"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56830000,
+      "duration": 5412080,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62242080,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64175410,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66237080,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72938330,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74742080,
+      "duration": 1675410,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76417500,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77577500,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81314580,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85824580,
+      "duration": 2706250,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88530830,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90721660,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92525830,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94587500,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 96134160,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97036250,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

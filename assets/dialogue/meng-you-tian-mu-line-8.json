@@ -1,0 +1,180 @@
+{
+  "id": "meng-you-tian-mu-line-8",
+  "sourceText": "梦里有许多门，读诗时却要回到句子本身。先读完整的惊异与长叹，再听结尾怎样落定。",
+  "sourceTextSha256": "ab00db614e672d4e88faa5842dbc0d845d7b8f9ca7cfa6cfdb664945dc7fbf20",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:32.654319+00:00",
+  "spokenCharacters": 35,
+  "duration": 8.88,
+  "audioBytes": 53280,
+  "audioSha256": "708ae7d51a12f1ab2bd6a29f5572404a2b7950bb7d3de5f8eb142dc83e63301a",
+  "audioMeasurements": {
+    "duration": 8.88,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 213120,
+    "peak": 0.765533447265625,
+    "rms": 0.06212374848101755,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20366666666666666,
+    "trailingQuietSeconds": 0.8947916666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 7.976832
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2577500,
+      "text": "梦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3592910,
+      "duration": 902080,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4752500,
+      "duration": 902080,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5783330,
+      "duration": 3092910,
+      "text": "许多"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8876250,
+      "duration": 3350410,
+      "text": "门"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15963750,
+      "duration": 3995000,
+      "text": "读诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19958750,
+      "duration": 3221660,
+      "text": "时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23438330,
+      "duration": 1675000,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25113330,
+      "duration": 644160,
+      "text": "要"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25886660,
+      "duration": 2577500,
+      "text": "回到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28721660,
+      "duration": 2448330,
+      "text": "句子"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31299160,
+      "duration": 4639160,
+      "text": "本身"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41881250,
+      "duration": 3350410,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45232080,
+      "duration": 1160000,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46649580,
+      "duration": 3092500,
+      "text": "完整"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49742080,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50644160,
+      "duration": 4381250,
+      "text": "惊异"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55283330,
+      "duration": 773330,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56185410,
+      "duration": 5927910,
+      "text": "长叹"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65335000,
+      "duration": 1932910,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67267910,
+      "duration": 1417500,
+      "text": "听"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68814580,
+      "duration": 3737080,
+      "text": "结尾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72809160,
+      "duration": 3737080,
+      "text": "怎样"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76675410,
+      "duration": 3092910,
+      "text": "落定"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

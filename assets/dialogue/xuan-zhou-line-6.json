@@ -1,0 +1,210 @@
+{
+  "id": "xuan-zhou-line-6",
+  "sourceText": "所以末尾想散发弄扁舟，给被束住的心找一处开阔。先看见这份想望，也别急着认定烦忧已被解决。",
+  "sourceTextSha256": "8b21bd11353f5c746378f6a28472638feebbd8882ef23feb5680f6596dae8273",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:36.635181+00:00",
+  "spokenCharacters": 40,
+  "duration": 10.44,
+  "audioBytes": 62640,
+  "audioSha256": "48c007e09b4b5d2fbafb2f602abf4ab9dc519f8151851ad018363cb927c6b89a",
+  "audioMeasurements": {
+    "duration": 10.44,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 250560,
+    "peak": 0.6536865234375,
+    "rms": 0.057076884340207995,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20970833333333333,
+    "trailingQuietSeconds": 0.9425833333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.536083
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 6185410,
+      "text": "所以"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8360830,
+      "duration": 3995000,
+      "text": "末尾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12484580,
+      "duration": 1804160,
+      "text": "想"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14288750,
+      "duration": 2835000,
+      "text": "散发"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17381250,
+      "duration": 1288750,
+      "text": "弄"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18670000,
+      "duration": 5154580,
+      "text": "扁舟"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27046250,
+      "duration": 1546250,
+      "text": "给"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28592910,
+      "duration": 1030830,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29752500,
+      "duration": 1804160,
+      "text": "束"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31556660,
+      "duration": 902080,
+      "text": "住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32458750,
+      "duration": 1030830,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33489580,
+      "duration": 3221660,
+      "text": "心"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37871250,
+      "duration": 2577080,
+      "text": "找"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40448330,
+      "duration": 773330,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41221660,
+      "duration": 1160000,
+      "text": "处"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42510410,
+      "duration": 4381250,
+      "text": "开阔"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52835000,
+      "duration": 2577500,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55412500,
+      "duration": 2577500,
+      "text": "看见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58247500,
+      "duration": 1030830,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59278330,
+      "duration": 1160000,
+      "text": "份"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60567080,
+      "duration": 6443330,
+      "text": "想望"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69974160,
+      "duration": 1675410,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71649580,
+      "duration": 2448330,
+      "text": "别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74097910,
+      "duration": 2190830,
+      "text": "急着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76417500,
+      "duration": 5154580,
+      "text": "认定"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82602910,
+      "duration": 5154580,
+      "text": "烦忧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88015410,
+      "duration": 902080,
+      "text": "已"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88917500,
+      "duration": 1160000,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90206250,
+      "duration": 5154580,
+      "text": "解决"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

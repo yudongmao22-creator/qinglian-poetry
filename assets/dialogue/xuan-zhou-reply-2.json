@@ -1,0 +1,204 @@
+{
+  "id": "xuan-zhou-reply-2",
+  "sourceText": "“更”字使愁加重，并没有把愁消去。诗写出排遣的落空；若把它读成轻松解忧，前后的转折就丢失了。",
+  "sourceTextSha256": "703487e0bb4cfe0e4bb0f7cc1258ce1ba48ebc5bc816b9a91104118d1f3906b1",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:39.141335+00:00",
+  "spokenCharacters": 39,
+  "duration": 9.912,
+  "audioBytes": 59472,
+  "audioSha256": "4cabfa0442031cfd35750f172f74a47d1f3f0c137521e7497492a023af1e2d79",
+  "audioMeasurements": {
+    "duration": 9.912,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 237888,
+    "peak": 0.75421142578125,
+    "rms": 0.056833697471562555,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.2095,
+    "trailingQuietSeconds": 0.9167916666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.007749
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2577500,
+      "text": "更"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3592910,
+      "duration": 1160000,
+      "text": "字"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 2448330,
+      "text": "使"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7458750,
+      "duration": 1804160,
+      "text": "愁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9391660,
+      "duration": 5154580,
+      "text": "加重"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17381250,
+      "duration": 2061660,
+      "text": "并"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19443330,
+      "duration": 1804160,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21376250,
+      "duration": 1030830,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22536250,
+      "duration": 2061660,
+      "text": "愁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24597910,
+      "duration": 4639160,
+      "text": "消去"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35051660,
+      "duration": 2963750,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38015410,
+      "duration": 3350410,
+      "text": "写出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41623750,
+      "duration": 3221660,
+      "text": "排遣"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44845410,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45747500,
+      "duration": 4510410,
+      "text": "落空"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54381250,
+      "duration": 1546250,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55927910,
+      "duration": 902080,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56958750,
+      "duration": 1417500,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58376250,
+      "duration": 1804160,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60180410,
+      "duration": 2319580,
+      "text": "成"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62757910,
+      "duration": 3995000,
+      "text": "轻松"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66881250,
+      "duration": 4767910,
+      "text": "解忧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73711250,
+      "duration": 3737080,
+      "text": "前后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77448330,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78350410,
+      "duration": 4510410,
+      "text": "转折"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83118750,
+      "duration": 902080,
+      "text": "就"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84149580,
+      "duration": 4123750,
+      "text": "丢失"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88273330,
+      "duration": 1804160,
+      "text": "了"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

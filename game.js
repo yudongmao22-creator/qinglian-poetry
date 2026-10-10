@@ -1,7 +1,9 @@
 import { CHAPTERS } from './content/chapters.js';
 import { POEMS } from './content/poems.js';
-import { createPortrait } from './portrait.js';
+import { createPortrait } from './portrait.js?v=libai-voice-v8';
 import { createCGPlayer } from './cg-player.js';
+import { LibaiVoice } from './libai-voice.js';
+import { libaiReadLine } from './content/libai-lines.js';
 import { SAVE_KEY, RULES, ENDINGS, freshState, restoreState, currentStep, stepsFor, knowledge, completedCount, unlockedIndex, chooseBranch, answerQuiz, advance, finishChapter, visitChapter, endingFor, collectionFor } from './game-state.js';
 
 const $ = selector => document.querySelector(selector);
@@ -11,7 +13,7 @@ const pad = value => String(value).padStart(2,'0');
 const POSE_NAMES = {neutral:'青衫静立',sleeve:'迎风拂袖',toast:'举杯吟诗',gaze:'登高远眺',frown:'蹙眉感慨',laugh:'开怀大笑'};
 const QUESTION_NAMES = {fill:'诗句填空',clue:'线索猜诗',judgement:'文学常识判断'};
 
-export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggleMotion,onToggleSound,reducedMotion=false}={}) {
+export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggleMotion,onToggleSound,onDialogueSpeech,reducedMotion=false}={}) {
   let saved = null, storageOK = true, warnedStorage = false;
   try { saved = JSON.parse(localStorage.getItem(SAVE_KEY)||'null'); } catch { storageOK = false; }
   let state = restoreState(CHAPTERS,saved), reduced = reducedMotion, visible = false;
@@ -25,14 +27,29 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
   const stageCG=createCGPlayer({video:$('#game-cg-video'),poster:$('#game-cg'),frame:$('.game-stage'),button:$('#game-cg-toggle'),status:$('#game-cg-status'),reducedMotion:reduced,onRestoreMotion:restoreCGMotion,compact:true});
   const previewCG=createCGPlayer({video:$('#cg-preview-video'),poster:$('#cg-preview-image'),frame:$('#cg-preview-film'),button:$('#cg-preview-toggle'),replayButton:$('#cg-preview-replay'),status:$('#cg-preview-status'),reducedMotion:reduced,onRestoreMotion:restoreCGMotion});
   const portrait = createPortrait($('#portrait-stage'),{reducedMotion:reduced});
-  portrait.setReducedMotion(true);
+  portrait.setVisible(false);
+  let voiceEnabled = true;
+  try { voiceEnabled = localStorage.getItem('qinglian-libai-voice-v1') !== 'false'; } catch {}
+  const voice = new LibaiVoice({onState:syncVoice,onEnd:scheduleAuto},{enabled:voiceEnabled});
   $('#portrait-stage').addEventListener('portraiterror',event=>notify(`${event.detail.message}，诗旅与读诗仍可继续。`));
 
   function notify(text) { onNotify?.(text); }
+  function syncVoice({enabled,status,speaking,hasLine}) {
+    portrait.setSpeaking(speaking); onDialogueSpeech?.(speaking);
+    $('#game-voice').setAttribute('aria-pressed',String(enabled));
+    $('#game-voice').textContent=enabled?'李白配音 · 开':'李白配音 · 关';
+    $('#replay-dialogue').hidden=!hasLine||!enabled;
+    $('#replay-dialogue').textContent=['blocked','error'].includes(status)?'听李白':'重听';
+    $('#dialogue-box').dataset.voice=status;
+    $('#dialogue-voice-status').textContent=!enabled?'已静音':({loading:'正在载入声音…',playing:'李白正在说话',paused:'已暂停',blocked:'点“听李白”播放',error:'声音暂未载入，可重试'})[status]||'';
+    scheduleAuto();
+  }
   function syncCG() {
     const active=!document.hidden&&!pageSuspended;
     stageCG.setVisible(active&&visible&&!state.ended&&!modal);
     previewCG.setVisible(active&&modal===$('#cg-preview'));
+    portrait.setVisible(active&&visible&&!state.ended&&!modal);
+    voice.setVisible(active&&visible&&!state.ended&&!modal);
   }
   function save() {
     try { localStorage.setItem(SAVE_KEY,JSON.stringify(state)); storageOK = true; }
@@ -57,7 +74,7 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
   function scheduleAuto() {
     clearTimeout(autoTimer);
     const step = currentStep(state,CHAPTERS);
-    if (auto && visible && !modal && !document.hidden && ['dialogue','response'].includes(step.kind) && !typing) {
+    if (auto && visible && !modal && !document.hidden && ['dialogue','response'].includes(step.kind) && !typing && !voice.busy) {
       autoTimer=setTimeout(next, Math.max(2800,Math.min(7200,fullText.length*75)));
     }
   }
@@ -67,8 +84,9 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
     $('#pose-label').textContent=speaker==='李白'?POSE_NAMES[pose]||POSE_NAMES.neutral:speaker==='你'?'现代 · 汉语言学生':'诗境叙事';
     $('#dialogue-text').setAttribute('aria-label',text);
     portrait.setPose(pose||'neutral');
-    if(reduced){$('#dialogue-text').textContent=text;typing=false;$('#dialogue-text').dataset.typing='false';scheduleAuto();return;}
+    if(reduced){$('#dialogue-text').textContent=text;typing=false;$('#dialogue-text').dataset.typing='false';voice.setLine(speaker,text);scheduleAuto();return;}
     let index=0;typing=true;$('#dialogue-text').textContent='';$('#dialogue-text').dataset.typing='true';
+    voice.setLine(speaker,text);
     characterTimer=setInterval(()=>{
       index=Math.min(text.length,index+2);
       $('#dialogue-text').textContent=text.slice(0,index);
@@ -81,6 +99,7 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
   }
   function render() {
     cancelTimers();
+    voice.setLine('','');
     syncSummary();
     if(state.ended){renderEnding();return;}
     const chapter=CHAPTERS[state.chapter], record=state.records[state.chapter], step=currentStep(state,CHAPTERS);
@@ -111,10 +130,11 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
       $('#dialogue-box').hidden=false;
       const option=chapter.branch.options[record.choice];
       setLine('李白',option.reply,option.pose);
+      portrait.react();
       $('#dialogue-hint').textContent=`${option.delta>0?'+':''}${option.delta} 知己值 · ${option.insight}`;
     } else if(step.kind==='read') {
       $('#dialogue-box').hidden=false;$('#next-dialogue').textContent='开始诗歌挑战';
-      setLine('李白',`这一卷是《${poem.title}${poem.subtitle?'·'+poem.subtitle:''}》。${poem.excerpt} 先展卷读诗，再试着说说你从诗中读到的意思。`,'toast');
+      setLine('李白',libaiReadLine(chapter),'toast');
       $('#dialogue-hint').textContent='右上方“读诗”可看完整原文、译注与赏析；返回后仍停在此处。';
     } else if(step.kind==='quiz') {
       $('#challenge').hidden=false;
@@ -127,6 +147,7 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
       $('#quiz-options').innerHTML=step.question.options.map((option,index)=>`<button class="quiz-option ${answered&&record.answers[step.index]===index?'chosen':''} ${answered&&index===step.question.answer?'correct':''}" data-answer="${index}" ${answered?'disabled':''}>${escape(option)}</button>`).join('');
       $('#quiz-feedback').hidden=!answered;$('#quiz-next').hidden=!answered;
       if(answered) {
+        portrait.react();
         const correct=record.answers[step.index]===step.question.answer;
         $('#quiz-feedback').classList.toggle('correct',correct);
         $('#quiz-feedback').textContent=`${correct?'答对了 · 知己值 +3':'暂未答对 · 本题不扣分'}。正确答案：${step.question.options[step.question.answer]}。${step.question.explanation}`;
@@ -160,7 +181,7 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
   }
   function hide() {
     visible=false;cancelTimers();closeModal({renderCurrent:false});syncCG();
-    portrait.setReducedMotion(true);
+    voice.setLine('','');portrait.setVisible(false);
     $('#game-view').hidden=true;$('#ending-view').hidden=true;
     document.body.classList.remove('game-active');
   }
@@ -179,7 +200,7 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
     const dialog=modal;modal=null;
     if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');
     document.body.classList.remove('modal-open');priorFocus?.focus?.({preventScroll:true});
-    if(renderCurrent&&visible&&!state.ended)render();
+    if(renderCurrent&&visible&&!state.ended){syncCG();scheduleAuto();}
     else if(resumeMedia)syncCG();
   }
   function openCG(item,source='stage') {
@@ -222,7 +243,7 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
   function renderEnding() {
     cancelTimers();$('#game-view').hidden=true;$('#ending-view').hidden=false;
     syncCG();
-    portrait.setReducedMotion(true);
+    portrait.setVisible(false);voice.setLine('','');
     const key=endingFor(state,CHAPTERS),ending=ENDINGS[key];
     $('#ending-title').textContent=ending.title;$('#ending-subtitle').textContent=ending.subtitle;
     $('#ending-text').textContent=ending.text;$('#ending-score').textContent=`知己值 ${knowledge(state,CHAPTERS)} / 100 · 十一卷已收`;
@@ -238,6 +259,8 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
   listen($('#next-dialogue'),'click',next);
   listen($('#dialogue-text'),'click',()=>{if(typing)completeTyping();});
   listen($('#auto-dialogue'),'click',()=>{auto=!auto;$('#auto-dialogue').setAttribute('aria-pressed',String(auto));$('#auto-dialogue').textContent=auto?'暂停自动':'自动对话';scheduleAuto();});
+  listen($('#game-voice'),'click',()=>{voice.setEnabled(!voice.enabled);try{localStorage.setItem('qinglian-libai-voice-v1',String(voice.enabled));}catch{}scheduleAuto();});
+  listen($('#replay-dialogue'),'click',()=>voice.replay());
   listen($('#choices'),'click',event=>{
     const button=event.target.closest('[data-branch]');if(!button)return;
     if(chooseBranch(state,CHAPTERS,Number(button.dataset.branch))){save();render();}
@@ -251,7 +274,7 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
   listen($('#game-library'),'click',openChapters);listen($('#game-collection'),'click',()=>openCodex());
   listen($('#game-settings'),'click',()=>onToggleMotion?.());listen($('#game-sound'),'click',()=>onToggleSound?.());
   listen($('#close-codex'),'click',closeModal);listen($('#close-chapters'),'click',closeModal);
-  listen($('#chapter-list'),'click',event=>{const button=event.target.closest('[data-chapter]');if(button&&visitChapter(state,CHAPTERS,Number(button.dataset.chapter))){closeModal();save();render();}});
+  listen($('#chapter-list'),'click',event=>{const button=event.target.closest('[data-chapter]');if(button&&visitChapter(state,CHAPTERS,Number(button.dataset.chapter))){closeModal({renderCurrent:false,resumeMedia:false});save();render();}});
   listen($('.codex-tabs'),'click',event=>{const button=event.target.closest('[data-codex-tab]');if(button){codexTab=button.dataset.codexTab;renderCodex();}});
   listen($('.codex-tabs'),'keydown',event=>{
     const tabs=['poems','cgs','quotes'];if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
@@ -287,14 +310,14 @@ export function createPoetryGame({onRead,onHome,onNotify,onStopNarration,onToggl
     if(!visible||modal||event.code!=='Space'||event.repeat||event.target.closest('button,input,textarea,[role="tab"]'))return;
     event.preventDefault();next();
   });
-  listen(document,'visibilitychange',()=>{if(document.hidden)cancelTimers();else if(visible&&!modal)render();syncCG();});
-  listen(window,'pagehide',()=>{pageSuspended=true;cancelTimers();portrait.setReducedMotion(true);syncCG();});
-  listen(window,'pageshow',()=>{pageSuspended=false;syncCG();});
+  listen(document,'visibilitychange',()=>{if(document.hidden){if(typing)completeTyping();cancelTimers();}syncCG();if(!document.hidden)scheduleAuto();});
+  listen(window,'pagehide',()=>{pageSuspended=true;if(typing)completeTyping();cancelTimers();syncCG();});
+  listen(window,'pageshow',()=>{pageSuspended=false;syncCG();scheduleAuto();});
   syncSummary();
   return {
     show, hide, openCodex, isVisible:()=>visible,
-    setReducedMotion(value,{explicit=false}={}){reduced=Boolean(value);stageCG.setReducedMotion(reduced,{explicit});previewCG.setReducedMotion(reduced,{explicit});portrait.setReducedMotion(visible&&!state.ended?reduced:true);$('#game-settings').setAttribute('aria-pressed',String(reduced));$('#game-settings').textContent=reduced?'恢复动效':'减少动效';$('#game-settings').title=reduced?'恢复动态效果':'减少动态效果';if(typing&&reduced)completeTyping();},
+    setReducedMotion(value,{explicit=false}={}){reduced=Boolean(value);stageCG.setReducedMotion(reduced,{explicit});previewCG.setReducedMotion(reduced,{explicit});portrait.setReducedMotion(reduced);$('#game-settings').setAttribute('aria-pressed',String(reduced));$('#game-settings').textContent=reduced?'恢复动效':'减少动效';$('#game-settings').title=reduced?'恢复动态效果':'减少动态效果';if(typing&&reduced)completeTyping();},
     getState(){return structuredClone(state);},
-    destroy(){hide();listeners.forEach(remove=>remove());portrait.destroy();stageCG.destroy();previewCG.destroy();}
+    destroy(){hide();listeners.forEach(remove=>remove());voice.destroy();portrait.destroy();stageCG.destroy();previewCG.destroy();}
   };
 }

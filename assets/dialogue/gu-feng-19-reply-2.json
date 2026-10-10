@@ -1,0 +1,210 @@
+{
+  "id": "gu-feng-19-reply-2",
+  "sourceText": "“胡兵”与“流血”都不是仙人宴席上的趣事。最后几句把地上的伤痛带进诗里，不能因开头飘然，就读不到末尾的沉重。",
+  "sourceTextSha256": "1929e8cb73123d279382d2652bd926adb6fce03f507d7b25544c21fbc14acbd3",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:55.314535+00:00",
+  "spokenCharacters": 46,
+  "duration": 10.752,
+  "audioBytes": 64512,
+  "audioSha256": "3dfa335de8607e485956e6986f547b5c28c2bb01d52e14c7e5d269265311dce4",
+  "audioMeasurements": {
+    "duration": 10.752,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 258048,
+    "peak": 0.682037353515625,
+    "rms": 0.05257289638463526,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.24416666666666667,
+    "trailingQuietSeconds": 0.9308333333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.832458
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3995000,
+      "text": "胡兵"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5267910,
+      "duration": 1030830,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6427910,
+      "duration": 6185410,
+      "text": "流血"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13644160,
+      "duration": 1932910,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15577500,
+      "duration": 2061660,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17897080,
+      "duration": 3608330,
+      "text": "仙人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21634160,
+      "duration": 3221660,
+      "text": "宴席"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24855830,
+      "duration": 1417500,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26273330,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27046250,
+      "duration": 4252500,
+      "text": "趣事"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37242080,
+      "duration": 3221660,
+      "text": "最后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40592910,
+      "duration": 4639160,
+      "text": "几句"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46391660,
+      "duration": 1932910,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48453750,
+      "duration": 2835000,
+      "text": "地上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51288750,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52061660,
+      "duration": 3608330,
+      "text": "伤痛"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55927910,
+      "duration": 2448330,
+      "text": "带进"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58376250,
+      "duration": 2706250,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61082500,
+      "duration": 2190830,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66881250,
+      "duration": 2577500,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69587500,
+      "duration": 1546250,
+      "text": "因"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71134160,
+      "duration": 3737080,
+      "text": "开头"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75000000,
+      "duration": 5283330,
+      "text": "飘然"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83634160,
+      "duration": 4252500,
+      "text": "就读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88015410,
+      "duration": 902080,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88917500,
+      "duration": 1030830,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90206250,
+      "duration": 2963750,
+      "text": "末尾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93170000,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94072080,
+      "duration": 4252500,
+      "text": "沉重"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

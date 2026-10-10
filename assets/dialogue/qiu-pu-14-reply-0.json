@@ -1,0 +1,204 @@
+{
+  "id": "qiu-pu-14-reply-0",
+  "sourceText": "光与声都有了归处。不是只写一团好看的火，而是让火边的人、人与劳动的力量一同被看见。",
+  "sourceTextSha256": "465241abc9cecaaa9750b67c41f9fa81f216ea08750c1f832fa0acb64ceb8747",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:43.685610+00:00",
+  "spokenCharacters": 37,
+  "duration": 9.144,
+  "audioBytes": 54864,
+  "audioSha256": "a3cc86cbade240f6f550ca52fd2d45f235c901918cfd290ddfad65d486ed42d4",
+  "audioMeasurements": {
+    "duration": 9.144,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 219456,
+    "peak": 0.750244140625,
+    "rms": 0.060491874939082015,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20708333333333334,
+    "trailingQuietSeconds": 0.9866666666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.234541
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2319580,
+      "text": "光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3463750,
+      "duration": 1030830,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4495000,
+      "duration": 2835000,
+      "text": "声"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7587500,
+      "duration": 1417500,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9005000,
+      "duration": 1030830,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10036250,
+      "duration": 773330,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10938330,
+      "duration": 4639160,
+      "text": "归处"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21520410,
+      "duration": 2835000,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24484580,
+      "duration": 1417500,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25902080,
+      "duration": 1288750,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27319580,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28350410,
+      "duration": 1417500,
+      "text": "团"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30025830,
+      "duration": 3092910,
+      "text": "好看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33118750,
+      "duration": 901660,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34020410,
+      "duration": 3865830,
+      "text": "火"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41495000,
+      "duration": 5541250,
+      "text": "而是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47165000,
+      "duration": 1030830,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48195830,
+      "duration": 3737080,
+      "text": "火边"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51932910,
+      "duration": 1030830,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52963750,
+      "duration": 2963750,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59536250,
+      "duration": 1804160,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61469160,
+      "duration": 1160000,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62757910,
+      "duration": 3221660,
+      "text": "劳动"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65979580,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66881250,
+      "duration": 4767910,
+      "text": "力量"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72680410,
+      "duration": 4252500,
+      "text": "一同"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76932910,
+      "duration": 1030830,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78092910,
+      "duration": 4252500,
+      "text": "看见"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

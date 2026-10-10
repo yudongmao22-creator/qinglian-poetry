@@ -1,0 +1,192 @@
+{
+  "id": "shu-dao-nan-line-4",
+  "sourceText": "听，水撞石壁。看，枯松倒挂。远行的人并非只遇见奇观，还会被声音、山势与幽暗一步步逼紧。",
+  "sourceTextSha256": "35b3c6048924e3cc71ed05ec80ef17474cced6d251186bd6f8525f39b8b573d8",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:19.904574+00:00",
+  "spokenCharacters": 36,
+  "duration": 11.808,
+  "audioBytes": 70848,
+  "audioSha256": "0f139a6db02d70315bc67ba51788fce9dd3697119ed66483dbfdf7aa60058653",
+  "audioMeasurements": {
+    "duration": 11.808,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 283392,
+    "peak": 0.65203857421875,
+    "rms": 0.057155804350605285,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.201125,
+    "trailingQuietSeconds": 0.9371666666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.914957
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 4897080,
+      "text": "听"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9262910,
+      "duration": 3865830,
+      "text": "水"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13128750,
+      "duration": 1932910,
+      "text": "撞"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15190830,
+      "duration": 4897080,
+      "text": "石壁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26030830,
+      "duration": 3865830,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34536250,
+      "duration": 3865830,
+      "text": "枯松"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38530830,
+      "duration": 4639160,
+      "text": "倒挂"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49097910,
+      "duration": 3995000,
+      "text": "远行"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53092910,
+      "duration": 1159580,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54252500,
+      "duration": 3350410,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58762910,
+      "duration": 3995000,
+      "text": "并非"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62886660,
+      "duration": 1417500,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64304160,
+      "duration": 2577500,
+      "text": "遇见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67010410,
+      "duration": 5025830,
+      "text": "奇观"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76030830,
+      "duration": 1804160,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77835000,
+      "duration": 1030830,
+      "text": "会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78995000,
+      "duration": 1030830,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80283330,
+      "duration": 4767910,
+      "text": "声音"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87886660,
+      "duration": 5154580,
+      "text": "山势"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93299160,
+      "duration": 1288750,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94716660,
+      "duration": 4123750,
+      "text": "幽暗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 99871250,
+      "duration": 2319580,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 102190830,
+      "duration": 1675000,
+      "text": "步"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 103865830,
+      "duration": 1288750,
+      "text": "步"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 105283330,
+      "duration": 1932910,
+      "text": "逼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 107216660,
+      "duration": 1932910,
+      "text": "紧"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

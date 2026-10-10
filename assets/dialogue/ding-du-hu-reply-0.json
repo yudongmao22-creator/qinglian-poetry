@@ -1,0 +1,228 @@
+{
+  "id": "ding-du-hu-reply-0",
+  "sourceText": "你没有只听号子，而看见了唱的人。苦处一件件写出来，泪才不是空泛的感叹；这份停步的心意，正可带到下一卷。",
+  "sourceTextSha256": "8c2530b046ee625f8f0380bb07f6f1e58d013081a41e29f5bb6ea336c799ede1",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:49.570013+00:00",
+  "spokenCharacters": 45,
+  "duration": 10.8,
+  "audioBytes": 64800,
+  "audioSha256": "2b1538b1c50a30cf3f6fc60b4c808659612f0c35e3f8174cd6e1765f5e061b80",
+  "audioMeasurements": {
+    "duration": 10.8,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 259200,
+    "peak": 0.5443115234375,
+    "rms": 0.05304247761526225,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21058333333333334,
+    "trailingQuietSeconds": 0.9094166666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.896916
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1417500,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2561660,
+      "duration": 2190830,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 1030830,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6041250,
+      "duration": 6572080,
+      "text": "听号子"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15448330,
+      "duration": 2963750,
+      "text": "而"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18541250,
+      "duration": 3092910,
+      "text": "看见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21634160,
+      "duration": 772910,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22407080,
+      "duration": 2448330,
+      "text": "唱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24855830,
+      "duration": 1030830,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25886660,
+      "duration": 2319580,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34020410,
+      "duration": 4381250,
+      "text": "苦处"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38659580,
+      "duration": 1675410,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40335000,
+      "duration": 1804160,
+      "text": "件"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42139160,
+      "duration": 1417500,
+      "text": "件"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43685410,
+      "duration": 2061660,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45747500,
+      "duration": 4123750,
+      "text": "出来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52577500,
+      "duration": 4639160,
+      "text": "泪才"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57345410,
+      "duration": 2190830,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59793750,
+      "duration": 3350410,
+      "text": "空泛"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63144160,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63917500,
+      "duration": 4767910,
+      "text": "感叹"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72422500,
+      "duration": 2061660,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74484580,
+      "duration": 1288750,
+      "text": "份"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76030830,
+      "duration": 2963750,
+      "text": "停步"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78995000,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79897080,
+      "duration": 5025830,
+      "text": "心意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87500000,
+      "duration": 2577500,
+      "text": "正"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90077500,
+      "duration": 1288750,
+      "text": "可"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91495000,
+      "duration": 2190410,
+      "text": "带到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93685410,
+      "duration": 1675410,
+      "text": "下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 95489580,
+      "duration": 1160000,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 96649580,
+      "duration": 2319580,
+      "text": "卷"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

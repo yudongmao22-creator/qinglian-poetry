@@ -1,0 +1,234 @@
+{
+  "id": "qiu-pu-14-reply-2",
+  "sourceText": "别让一个“赧”字把他带离炉旁。这里的脸被炉火映红，诗也写着火星与紫烟；读人，须连着他所处的场景。",
+  "sourceTextSha256": "ef440ed24a0d3d00cf1050739a1dc352f21b385945171572b7e5480eb2553060",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:44.700558+00:00",
+  "spokenCharacters": 41,
+  "duration": 11.136,
+  "audioBytes": 66816,
+  "audioSha256": "e68d8e2ce11fe0a153558c0a0b6e1ecb4d757316a0670d917783e1cb4db563df",
+  "audioMeasurements": {
+    "duration": 11.136,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 267264,
+    "peak": 0.648406982421875,
+    "rms": 0.05629230328321393,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21279166666666666,
+    "trailingQuietSeconds": 0.932375
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.219083
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1804160,
+      "text": "别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2819580,
+      "duration": 1030830,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3979580,
+      "duration": 1546250,
+      "text": "一个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5783330,
+      "duration": 2319580,
+      "text": "赧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8102910,
+      "duration": 3221660,
+      "text": "字"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12355830,
+      "duration": 1288330,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13644160,
+      "duration": 902080,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14675410,
+      "duration": 1932910,
+      "text": "带"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16608330,
+      "duration": 2319580,
+      "text": "离炉"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18927910,
+      "duration": 3479580,
+      "text": "旁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28092910,
+      "duration": 2706250,
+      "text": "这里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30799160,
+      "duration": 901660,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31700830,
+      "duration": 2963750,
+      "text": "脸"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34922500,
+      "duration": 1546250,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36469160,
+      "duration": 3092910,
+      "text": "炉火"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39690830,
+      "duration": 1932910,
+      "text": "映"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41623750,
+      "duration": 3479580,
+      "text": "红"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47551660,
+      "duration": 2835000,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50515410,
+      "duration": 1288750,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51932910,
+      "duration": 2190830,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54123750,
+      "duration": 3350410,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58634160,
+      "duration": 5025830,
+      "text": "火星"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63917500,
+      "duration": 902080,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64948330,
+      "duration": 4381250,
+      "text": "紫烟"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73840000,
+      "duration": 1932910,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75773330,
+      "duration": 3737080,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81700830,
+      "duration": 2706250,
+      "text": "须"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84407080,
+      "duration": 5412500,
+      "text": "连着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90979160,
+      "duration": 2190830,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93299160,
+      "duration": 2577080,
+      "text": "所"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 95876250,
+      "duration": 1288750,
+      "text": "处"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97165000,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97938330,
+      "duration": 4252500,
+      "text": "场景"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

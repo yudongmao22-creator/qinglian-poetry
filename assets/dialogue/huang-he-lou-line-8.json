@@ -1,0 +1,198 @@
+{
+  "id": "huang-he-lou-line-8",
+  "sourceText": "把眼前的景与留下的人一起读，便能读到送别的分量。展卷吧，再看看友人从哪里辞别、向哪里去。",
+  "sourceTextSha256": "3fb9b91c6aa87f184d695a73211e041167e64139413953ea672f4ffbbfd31541",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:13.704334+00:00",
+  "spokenCharacters": 39,
+  "duration": 9.912,
+  "audioBytes": 59472,
+  "audioSha256": "fe8992616d1608d8d9b0c71a19c5bb340586e854e3af099e1dd4e6585caf6bab",
+  "audioMeasurements": {
+    "duration": 9.912,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 237888,
+    "peak": 0.715606689453125,
+    "rms": 0.052667851250022595,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20733333333333334,
+    "trailingQuietSeconds": 0.9207916666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.020624
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1417500,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2432910,
+      "duration": 3350410,
+      "text": "眼前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5783330,
+      "duration": 1030830,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6943330,
+      "duration": 5670000,
+      "text": "景与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13644160,
+      "duration": 3737080,
+      "text": "留下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17381250,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18283330,
+      "duration": 1160000,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19700830,
+      "duration": 3479580,
+      "text": "一起"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23180410,
+      "duration": 3350410,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29495000,
+      "duration": 1417500,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30912500,
+      "duration": 1288750,
+      "text": "能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32330000,
+      "duration": 1675000,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34005000,
+      "duration": 1160000,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35422500,
+      "duration": 4123750,
+      "text": "送别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39546250,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40448330,
+      "duration": 4639160,
+      "text": "分量"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51030830,
+      "duration": 4510410,
+      "text": "展卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55541250,
+      "duration": 3865830,
+      "text": "吧"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63273330,
+      "duration": 1546250,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64948330,
+      "duration": 2963750,
+      "text": "看看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68041250,
+      "duration": 2190830,
+      "text": "友人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70489580,
+      "duration": 1288750,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71907080,
+      "duration": 2577500,
+      "text": "哪里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74613330,
+      "duration": 5154580,
+      "text": "辞别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82602910,
+      "duration": 2319580,
+      "text": "向"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85051660,
+      "duration": 2835000,
+      "text": "哪里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87886660,
+      "duration": 2319580,
+      "text": "去"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

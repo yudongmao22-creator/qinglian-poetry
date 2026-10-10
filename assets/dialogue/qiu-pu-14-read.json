@@ -1,0 +1,204 @@
+{
+  "id": "qiu-pu-14-read",
+  "sourceText": "这一卷是《秋浦歌·其十四》。炉火照天地，红星乱紫烟。 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "f3b61208d3ab4a611bf7104e1a8c1e5725e80a4e7b2d12201d365dfef23f1128",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:46.524646+00:00",
+  "spokenCharacters": 39,
+  "duration": 12.144,
+  "audioBytes": 72864,
+  "audioSha256": "7ff00aeda4028c677bff4d961fce6dedc693b0a188a58fa4450134e6ad5bd0f3",
+  "audioMeasurements": {
+    "duration": 12.144,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 291456,
+    "peak": 0.71728515625,
+    "rms": 0.06283034590167251,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20708333333333334,
+    "trailingQuietSeconds": 0.9809166666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 11.237082
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1932910,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2948330,
+      "duration": 1288750,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4237080,
+      "duration": 1932910,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6170000,
+      "duration": 3865830,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11969160,
+      "duration": 7732080,
+      "text": "秋浦歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22665000,
+      "duration": 2706250,
+      "text": "其"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25371250,
+      "duration": 4510410,
+      "text": "十四"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35695830,
+      "duration": 5025830,
+      "text": "炉火"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40721660,
+      "duration": 1932910,
+      "text": "照"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42654580,
+      "duration": 4252500,
+      "text": "天地"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51159580,
+      "duration": 7474160,
+      "text": "红星乱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58634160,
+      "duration": 4381250,
+      "text": "紫烟"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68814580,
+      "duration": 5412080,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74226660,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76159580,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78221660,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84922500,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86726660,
+      "duration": 1675410,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88402080,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89561660,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93299160,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 97809160,
+      "duration": 2706250,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 100515410,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 102706250,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 104510410,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 106572080,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 108118750,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 109020410,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

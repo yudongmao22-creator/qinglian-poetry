@@ -1,0 +1,210 @@
+{
+  "id": "emei-shan-yue-ge-line-6",
+  "sourceText": "你已听见水声里另一层声音。至于那个“君”，读诗时不必急着替它认定姓名；先读出思念，才不辜负这段江流。",
+  "sourceTextSha256": "793302f2ea3738692f4a14a421e5756dd4e11aced116e5ea6bbcf98c590764c3",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:07.921158+00:00",
+  "spokenCharacters": 43,
+  "duration": 10.416,
+  "audioBytes": 62496,
+  "audioSha256": "565cb0ca436cc92f89418fcca2295254daebd8da4e44a0c60a6d006e07c79b06",
+  "audioMeasurements": {
+    "duration": 10.416,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 249984,
+    "peak": 0.535003662109375,
+    "rms": 0.05198811074118969,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.362,
+    "trailingQuietSeconds": 0.950375
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.497416
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3221660,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4237080,
+      "duration": 1160000,
+      "text": "已"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5525830,
+      "duration": 2835000,
+      "text": "听见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8618750,
+      "duration": 3479160,
+      "text": "水声"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12097910,
+      "duration": 1288750,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13644160,
+      "duration": 1288750,
+      "text": "另"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14932910,
+      "duration": 902080,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15835000,
+      "duration": 1288750,
+      "text": "层"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17252500,
+      "duration": 4510410,
+      "text": "声音"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27706250,
+      "duration": 2706250,
+      "text": "至于"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30541250,
+      "duration": 2061660,
+      "text": "那个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32732080,
+      "duration": 4123750,
+      "text": "君"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39948330,
+      "duration": 3737080,
+      "text": "读诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43685410,
+      "duration": 2190830,
+      "text": "时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46134160,
+      "duration": 3479580,
+      "text": "不必"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49742080,
+      "duration": 1288750,
+      "text": "急"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51030830,
+      "duration": 2577500,
+      "text": "着替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53608330,
+      "duration": 1288750,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55154580,
+      "duration": 2835000,
+      "text": "认定"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58118750,
+      "duration": 5025830,
+      "text": "姓名"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66752500,
+      "duration": 3221660,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69974160,
+      "duration": 3221660,
+      "text": "读出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73324580,
+      "duration": 5670000,
+      "text": "思念"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81830000,
+      "duration": 2061660,
+      "text": "才"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83891660,
+      "duration": 1288750,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85309160,
+      "duration": 2577500,
+      "text": "辜负"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88144160,
+      "duration": 902080,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89046250,
+      "duration": 1288750,
+      "text": "段"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90463750,
+      "duration": 4510410,
+      "text": "江流"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

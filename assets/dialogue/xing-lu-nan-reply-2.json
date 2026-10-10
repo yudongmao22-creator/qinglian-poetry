@@ -1,0 +1,204 @@
+{
+  "id": "xing-lu-nan-reply-2",
+  "sourceText": "“不能食”“心茫然”“今安在”，都还写在纸上。昂扬不会使那些句子消失；读到希望，也请记得它经过怎样的难处。",
+  "sourceTextSha256": "327d5a5d19b13d051d39d9b3d21be7aa80ad4fa8feec55415c80fd59e1cf3eb9",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:29.109593+00:00",
+  "spokenCharacters": 42,
+  "duration": 10.632,
+  "audioBytes": 63792,
+  "audioSha256": "86d05db6cd5783a0ebbde20e4b26decac6f3c8d212f87965fd1e5ff8475bf985",
+  "audioMeasurements": {
+    "duration": 10.632,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 255168,
+    "peak": 0.6558837890625,
+    "rms": 0.04920643760979099,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20683333333333334,
+    "trailingQuietSeconds": 0.9280416666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.716458
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2963750,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3979580,
+      "duration": 2577500,
+      "text": "食"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7716660,
+      "duration": 6830000,
+      "text": "心茫然"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15577500,
+      "duration": 3994580,
+      "text": "今安"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19572080,
+      "duration": 3350410,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25886660,
+      "duration": 1546250,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27432910,
+      "duration": 1288750,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28850410,
+      "duration": 1675410,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30525830,
+      "duration": 1160000,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31814580,
+      "duration": 2061660,
+      "text": "纸"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33876250,
+      "duration": 2448330,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42139160,
+      "duration": 4252500,
+      "text": "昂扬"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46649580,
+      "duration": 2448330,
+      "text": "不会"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49226660,
+      "duration": 1160000,
+      "text": "使"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50515410,
+      "duration": 2448330,
+      "text": "那些"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53221660,
+      "duration": 2577500,
+      "text": "句子"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55927910,
+      "duration": 5799160,
+      "text": "消失"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65592910,
+      "duration": 1546250,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67139160,
+      "duration": 1417500,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68685410,
+      "duration": 5154580,
+      "text": "希望"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77061660,
+      "duration": 1804160,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78865830,
+      "duration": 1804160,
+      "text": "请"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80799160,
+      "duration": 2577080,
+      "text": "记得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83376250,
+      "duration": 1546250,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85051660,
+      "duration": 3221660,
+      "text": "经过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88530830,
+      "duration": 3479580,
+      "text": "怎样"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92010410,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92783330,
+      "duration": 4381250,
+      "text": "难处"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

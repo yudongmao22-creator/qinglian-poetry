@@ -1,0 +1,204 @@
+{
+  "id": "gu-feng-19-line-6",
+  "sourceText": "山川的开阔不该只够放一个人的逍遥。若看见草上的血，仍只顾向云里走，那一眼便白看了。",
+  "sourceTextSha256": "122b9621122d917a0d8a992b42341c8e7d6bd1dfd6fd4218a6e61d11ddda0b41",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:52.837963+00:00",
+  "spokenCharacters": 37,
+  "duration": 9.168,
+  "audioBytes": 55008,
+  "audioSha256": "dbe951750017b63ac3c425884da83ed2d623eb75880af1e9b69e3f4ff28cff00",
+  "audioMeasurements": {
+    "duration": 9.168,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 220032,
+    "peak": 0.667266845703125,
+    "rms": 0.05718985923342018,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20275,
+    "trailingQuietSeconds": 1.0225
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.260332
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 4252500,
+      "text": "山川"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5267910,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6041250,
+      "duration": 5799160,
+      "text": "开阔"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13128750,
+      "duration": 3865830,
+      "text": "不该"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17123750,
+      "duration": 1546250,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18670000,
+      "duration": 1288750,
+      "text": "够"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20087500,
+      "duration": 1675410,
+      "text": "放"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22020410,
+      "duration": 1932910,
+      "text": "一个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23953750,
+      "duration": 902080,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24855830,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25628750,
+      "duration": 5154580,
+      "text": "逍遥"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36726660,
+      "duration": 1804160,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38659580,
+      "duration": 2835000,
+      "text": "看见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41752500,
+      "duration": 3737080,
+      "text": "草上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45489580,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46391660,
+      "duration": 4123750,
+      "text": "血"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52963750,
+      "duration": 2835000,
+      "text": "仍"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55799160,
+      "duration": 1288750,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57216660,
+      "duration": 3479160,
+      "text": "顾向"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60695830,
+      "duration": 1675410,
+      "text": "云"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62371250,
+      "duration": 1546250,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63917500,
+      "duration": 3092910,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70232080,
+      "duration": 1288330,
+      "text": "那"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71520410,
+      "duration": 1804160,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73324580,
+      "duration": 1288750,
+      "text": "眼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74871250,
+      "duration": 1546250,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76417500,
+      "duration": 4510410,
+      "text": "白看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80927910,
+      "duration": 1675410,
+      "text": "了"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,180 @@
+{
+  "id": "gu-feng-24-reply-1",
+  "sourceText": "声势你看到了。再看被声势逼退的行人，才能读明白诗为何这样描写，而不是把豪华当成赞词。",
+  "sourceTextSha256": "de3a56f7892700611963ead81fed65e7f0985d0d954b7e4c203a238394efb799",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:00.213782+00:00",
+  "spokenCharacters": 38,
+  "duration": 9.888,
+  "audioBytes": 59328,
+  "audioSha256": "75a6987ce1f0c8e67d8730f7b479d627d55122d5d52ce9f1fc794221f617bca9",
+  "audioMeasurements": {
+    "duration": 9.888,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 237312,
+    "peak": 0.67236328125,
+    "rms": 0.04818291166409638,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20745833333333333,
+    "trailingQuietSeconds": 0.9039166666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.981958
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 4639160,
+      "text": "声势"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5654580,
+      "duration": 902080,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6685410,
+      "duration": 3221660,
+      "text": "看到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9907080,
+      "duration": 2190830,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17912500,
+      "duration": 1804160,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19716660,
+      "duration": 1288750,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21262910,
+      "duration": 902080,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22293750,
+      "duration": 3608330,
+      "text": "声势"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25902080,
+      "duration": 2706250,
+      "text": "逼退"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28608330,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29381250,
+      "duration": 5670000,
+      "text": "行人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37628750,
+      "duration": 2963750,
+      "text": "才能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40721660,
+      "duration": 1675410,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42397080,
+      "duration": 4897080,
+      "text": "明白"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48453750,
+      "duration": 2577500,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51159580,
+      "duration": 3608330,
+      "text": "为何"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54897080,
+      "duration": 1804160,
+      "text": "这样"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56830000,
+      "duration": 5025830,
+      "text": "描写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65850410,
+      "duration": 2577500,
+      "text": "而"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68427910,
+      "duration": 5154580,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74742080,
+      "duration": 1546250,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76417500,
+      "duration": 4252500,
+      "text": "豪华"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80927910,
+      "duration": 3479580,
+      "text": "当成"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84536250,
+      "duration": 5283330,
+      "text": "赞词"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

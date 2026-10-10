@@ -1,0 +1,222 @@
+{
+  "id": "ding-du-hu-line-4",
+  "sourceText": "还有凿石的人，人数虽多，石却仍难通。歌在这里不把辛苦遮住，反而让听的人再也不能装作未曾听见。",
+  "sourceTextSha256": "4cc5748e7545b0a84344db2c0e2f1a6e523132eb9aba69cfb7d5f3c6c2154512",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:47.289593+00:00",
+  "spokenCharacters": 41,
+  "duration": 10.32,
+  "audioBytes": 61920,
+  "audioSha256": "72da5fd878ad1f670f5c11c874562fce2de7aa34eb067d93d20f73daf554fb07",
+  "audioMeasurements": {
+    "duration": 10.32,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 247680,
+    "peak": 0.68670654296875,
+    "rms": 0.06436446166862139,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21420833333333333,
+    "trailingQuietSeconds": 0.9125416666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.407208
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2706250,
+      "text": "还有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3979580,
+      "duration": 2190410,
+      "text": "凿"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6170000,
+      "duration": 1546250,
+      "text": "石"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7716660,
+      "duration": 1288330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9005000,
+      "duration": 3221660,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15706250,
+      "duration": 3995000,
+      "text": "人数"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19830000,
+      "duration": 2190410,
+      "text": "虽"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22020410,
+      "duration": 2963750,
+      "text": "多"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26530830,
+      "duration": 3865830,
+      "text": "石"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30525830,
+      "duration": 1932910,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 32458750,
+      "duration": 1546250,
+      "text": "仍"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34134160,
+      "duration": 1675000,
+      "text": "难"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35809160,
+      "duration": 2963750,
+      "text": "通"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44587500,
+      "duration": 1932910,
+      "text": "歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46520410,
+      "duration": 1160000,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47809160,
+      "duration": 4767910,
+      "text": "这里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53737080,
+      "duration": 1417500,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55154580,
+      "duration": 902080,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56185410,
+      "duration": 2835000,
+      "text": "辛苦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59149580,
+      "duration": 3608330,
+      "text": "遮住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67397080,
+      "duration": 2835000,
+      "text": "反而"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70360830,
+      "duration": 1160000,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71649580,
+      "duration": 1675000,
+      "text": "听"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73324580,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74226660,
+      "duration": 3221660,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78608330,
+      "duration": 2835000,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81443330,
+      "duration": 773330,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82345410,
+      "duration": 2190830,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84665000,
+      "duration": 2448330,
+      "text": "装作"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87371250,
+      "duration": 2963750,
+      "text": "未曾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90463750,
+      "duration": 3608330,
+      "text": "听见"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

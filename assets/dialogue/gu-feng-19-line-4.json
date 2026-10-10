@@ -1,0 +1,174 @@
+{
+  "id": "gu-feng-19-line-4",
+  "sourceText": "“冠缨”是人的衣冠，豺狼却戴着它。把这两样并置，是让残暴无从被体面的外表遮住。",
+  "sourceTextSha256": "3396f115b9ae4d6ec3ecda8c1c8fbea4070cc408f37c355a3b537ebedc13488f",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:52.389581+00:00",
+  "spokenCharacters": 33,
+  "duration": 8.616,
+  "audioBytes": 51696,
+  "audioSha256": "c02d48edc6b709840b06dbcd5fa93f88fd53dee52444286a9a12111dda6c11f1",
+  "audioMeasurements": {
+    "duration": 8.616,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 206784,
+    "peak": 0.602447509765625,
+    "rms": 0.05703453845964416,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20945833333333333,
+    "trailingQuietSeconds": 0.9283333333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 7.693291
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 4381250,
+      "text": "冠缨"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5654580,
+      "duration": 1675410,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7330000,
+      "duration": 1288750,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8618750,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9520410,
+      "duration": 4639160,
+      "text": "衣冠"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17639160,
+      "duration": 4897080,
+      "text": "豺狼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22793750,
+      "duration": 1030830,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23953750,
+      "duration": 1288330,
+      "text": "戴"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25242080,
+      "duration": 902080,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26144160,
+      "duration": 2835000,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34793750,
+      "duration": 1675410,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36469160,
+      "duration": 1030830,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37628750,
+      "duration": 3479580,
+      "text": "两样"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41108330,
+      "duration": 5670000,
+      "text": "并置"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48840000,
+      "duration": 2190830,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51030830,
+      "duration": 1417500,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52706250,
+      "duration": 4381250,
+      "text": "残暴"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57216660,
+      "duration": 5670000,
+      "text": "无从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63917500,
+      "duration": 1546250,
+      "text": "被"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65592910,
+      "duration": 2963750,
+      "text": "体面"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68556660,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69587500,
+      "duration": 3350410,
+      "text": "外表"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73067080,
+      "duration": 3865830,
+      "text": "遮住"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

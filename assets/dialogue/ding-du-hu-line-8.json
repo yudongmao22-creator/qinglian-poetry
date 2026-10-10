@@ -1,0 +1,192 @@
+{
+  "id": "ding-du-hu-line-8",
+  "sourceText": "展卷看那些具体的字。“苦”“浊”“土”“泪”，并不是可以轻轻带过的点缀。读清它们，再去看云上的世界。",
+  "sourceTextSha256": "a9a7527b76f0045e7c13656e18a931db90794d0cbb6f6675057d7c8bc409e953",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:49.465670+00:00",
+  "spokenCharacters": 37,
+  "duration": 10.2,
+  "audioBytes": 61200,
+  "audioSha256": "a736965bea4e2be6709a41bbbca8a258ed5ec133e7ac303a5ef2758e627dd2e4",
+  "audioMeasurements": {
+    "duration": 10.2,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 244800,
+    "peak": 0.736541748046875,
+    "rms": 0.05757720474685355,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.19679166666666667,
+    "trailingQuietSeconds": 0.9260416666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.291249
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 5154580,
+      "text": "展卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6427910,
+      "duration": 1675410,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8232080,
+      "duration": 2963750,
+      "text": "那些"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11453750,
+      "duration": 3865830,
+      "text": "具体"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15319580,
+      "duration": 1160000,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16479580,
+      "duration": 3221660,
+      "text": "字"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25515410,
+      "duration": 3092910,
+      "text": "苦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28608330,
+      "duration": 4123750,
+      "text": "浊"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33891660,
+      "duration": 3995000,
+      "text": "土"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37886660,
+      "duration": 2577500,
+      "text": "泪"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43814580,
+      "duration": 4252500,
+      "text": "并不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48195830,
+      "duration": 2061660,
+      "text": "可以"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50515410,
+      "duration": 3350410,
+      "text": "轻轻"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53995000,
+      "duration": 1546250,
+      "text": "带"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55541250,
+      "duration": 902080,
+      "text": "过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56443330,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57216660,
+      "duration": 4381250,
+      "text": "点缀"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67525830,
+      "duration": 4123750,
+      "text": "读清"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71778330,
+      "duration": 4639160,
+      "text": "它们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79510410,
+      "duration": 2061660,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81572080,
+      "duration": 1160000,
+      "text": "去"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82860830,
+      "duration": 1804160,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84665000,
+      "duration": 1417500,
+      "text": "云"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86082500,
+      "duration": 1546250,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87628750,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88402080,
+      "duration": 4510410,
+      "text": "世界"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

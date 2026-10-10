@@ -1,0 +1,216 @@
+{
+  "id": "shu-dao-nan-line-2",
+  "sourceText": "只说山高，声音还不够远。连黄鹤都飞不过、猿猱也愁攀援，再让人抬头摸星，便把难走的路写到眼前来。",
+  "sourceTextSha256": "9070e01b6c5ce8aa1bf63dcd513b3432bdbbd13f85ff1f75415952fd80df9947",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:18.179592+00:00",
+  "spokenCharacters": 41,
+  "duration": 10.608,
+  "audioBytes": 63648,
+  "audioSha256": "9db2ef85816a60c7428bdf59d6c473203e02e1f0cc3494668cae2fa25a65f64e",
+  "audioMeasurements": {
+    "duration": 10.608,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 254592,
+    "peak": 0.596038818359375,
+    "rms": 0.05738793560093961,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20504166666666668,
+    "trailingQuietSeconds": 0.9099583333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.716458
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1932910,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2948330,
+      "duration": 1288750,
+      "text": "说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4365830,
+      "duration": 2706250,
+      "text": "山"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7072080,
+      "duration": 3350410,
+      "text": "高"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12613330,
+      "duration": 3737080,
+      "text": "声音"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16608330,
+      "duration": 6314580,
+      "text": "还不够远"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28737080,
+      "duration": 1932910,
+      "text": "连"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30799160,
+      "duration": 3995000,
+      "text": "黄鹤"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35051660,
+      "duration": 902080,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 36082500,
+      "duration": 1546250,
+      "text": "飞"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37628750,
+      "duration": 3995000,
+      "text": "不过"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45747500,
+      "duration": 4123750,
+      "text": "猿猱"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50128750,
+      "duration": 1160000,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51288750,
+      "duration": 1675410,
+      "text": "愁"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53092910,
+      "duration": 5025830,
+      "text": "攀援"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61855830,
+      "duration": 1675000,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63530830,
+      "duration": 1030830,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64561660,
+      "duration": 1160000,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65979580,
+      "duration": 3221660,
+      "text": "抬头"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69330000,
+      "duration": 5283330,
+      "text": "摸星"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76932910,
+      "duration": 1546250,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78479160,
+      "duration": 902080,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79639160,
+      "duration": 2061660,
+      "text": "难"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81700830,
+      "duration": 1160000,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82860830,
+      "duration": 1159580,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84020410,
+      "duration": 2319580,
+      "text": "路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87500000,
+      "duration": 2319580,
+      "text": "写"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89819580,
+      "duration": 1030830,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90979160,
+      "duration": 1804160,
+      "text": "眼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92783330,
+      "duration": 4381250,
+      "text": "前来"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

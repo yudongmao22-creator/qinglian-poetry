@@ -1,0 +1,204 @@
+{
+  "id": "gu-feng-19-reply-0",
+  "sourceText": "你没有让楼台的光遮住野草上的血。飘然上升之后转身俯看，正把人间之忧放到读者不能避开的地方。",
+  "sourceTextSha256": "346166dcfaab98a9efedfea2e0f6c5aad66ab758fac7703d265f5066d93f7857",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:54.837034+00:00",
+  "spokenCharacters": 42,
+  "duration": 10.056,
+  "audioBytes": 60336,
+  "audioSha256": "504fb8e30f4f41711d03df9e41ca88ecdb09e002f9b16ad40b9f3d4ee2e3b0f8",
+  "audioMeasurements": {
+    "duration": 10.056,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 241344,
+    "peak": 0.721221923828125,
+    "rms": 0.06391165290366622,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21008333333333334,
+    "trailingQuietSeconds": 0.9184583333333334
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.149499
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1546250,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2561660,
+      "duration": 1932910,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4623750,
+      "duration": 1417500,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6299160,
+      "duration": 2835000,
+      "text": "楼台"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9134160,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10165000,
+      "duration": 3737080,
+      "text": "光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15061660,
+      "duration": 4252500,
+      "text": "遮住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19572080,
+      "duration": 3608330,
+      "text": "野草"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23180410,
+      "duration": 1417500,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24597910,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25500000,
+      "duration": 3608330,
+      "text": "血"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34922500,
+      "duration": 3479580,
+      "text": "飘然"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38530830,
+      "duration": 3479580,
+      "text": "上升"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42139160,
+      "duration": 4767910,
+      "text": "之后"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48067080,
+      "duration": 4639160,
+      "text": "转身"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52835000,
+      "duration": 1675410,
+      "text": "俯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54510410,
+      "duration": 3221660,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61726660,
+      "duration": 2061660,
+      "text": "正"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63788750,
+      "duration": 1160000,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65206250,
+      "duration": 3221660,
+      "text": "人间"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68556660,
+      "duration": 1288750,
+      "text": "之"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69845410,
+      "duration": 5798750,
+      "text": "忧放"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75644160,
+      "duration": 1160000,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76932910,
+      "duration": 4252500,
+      "text": "读者"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81443330,
+      "duration": 2319580,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83891660,
+      "duration": 3350410,
+      "text": "避开"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87242080,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88015410,
+      "duration": 3479580,
+      "text": "地方"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

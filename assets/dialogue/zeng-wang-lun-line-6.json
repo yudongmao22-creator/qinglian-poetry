@@ -1,0 +1,228 @@
+{
+  "id": "zeng-wang-lun-line-6",
+  "sourceText": "带回你的眼睛与判断便好。后来再读这些诗，若还肯为一声歌、一条难路、一个未见的人停步，这一路就没有白走。",
+  "sourceTextSha256": "1f557ff7c4ae1ae38d0fe0aa697ddcbb5059f004e6986a987c3b179297adf5d7",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:03.606989+00:00",
+  "spokenCharacters": 45,
+  "duration": 10.296,
+  "audioBytes": 61776,
+  "audioSha256": "d1dc3e394a670718531d340c26609518340dab72cb247c9edfcee0f69458e340",
+  "audioMeasurements": {
+    "duration": 10.296,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 247104,
+    "peak": 0.688629150390625,
+    "rms": 0.057611048232927835,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.229,
+    "trailingQuietSeconds": 0.9664166666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.420125
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2061660,
+      "text": "带"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3077500,
+      "duration": 1288750,
+      "text": "回"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4495000,
+      "duration": 5927910,
+      "text": "你的眼睛"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10680410,
+      "duration": 773330,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11582500,
+      "duration": 3092910,
+      "text": "判断"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14804160,
+      "duration": 4767910,
+      "text": "便好"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25515410,
+      "duration": 2963750,
+      "text": "后来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28737080,
+      "duration": 1160000,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29897080,
+      "duration": 1288750,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31314580,
+      "duration": 2319580,
+      "text": "这些"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33634160,
+      "duration": 5154580,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40979580,
+      "duration": 1675000,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42654580,
+      "duration": 1417500,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44200830,
+      "duration": 1288750,
+      "text": "肯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45489580,
+      "duration": 902080,
+      "text": "为"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46649580,
+      "duration": 772910,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47422500,
+      "duration": 2061660,
+      "text": "声"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49484580,
+      "duration": 2577500,
+      "text": "歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55283330,
+      "duration": 2835000,
+      "text": "一条"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58247500,
+      "duration": 2319580,
+      "text": "难"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60567080,
+      "duration": 2190830,
+      "text": "路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66237080,
+      "duration": 2190830,
+      "text": "一个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68685410,
+      "duration": 2963750,
+      "text": "未见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71649580,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 72551660,
+      "duration": 1160000,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73840000,
+      "duration": 5412500,
+      "text": "停步"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81314580,
+      "duration": 1546250,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82860830,
+      "duration": 2835000,
+      "text": "一路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85953750,
+      "duration": 902080,
+      "text": "就"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86984580,
+      "duration": 2448330,
+      "text": "没有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89561660,
+      "duration": 2061660,
+      "text": "白"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91623750,
+      "duration": 2577500,
+      "text": "走"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

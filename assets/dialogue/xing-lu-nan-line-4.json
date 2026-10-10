@@ -1,0 +1,222 @@
+{
+  "id": "xing-lu-nan-line-4",
+  "sourceText": "吕尚未遇时也曾垂钓，伊尹的故事里也有乘舟梦日的兆头。借他们的故事，是让心不至于只停在眼前的冰雪里。",
+  "sourceTextSha256": "5db301a2f4946da4c9fec501a9cf68b66d453faef3bfe6b49f7a1fdce85fc323",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:25.587113+00:00",
+  "spokenCharacters": 45,
+  "duration": 10.296,
+  "audioBytes": 61776,
+  "audioSha256": "f22d605a5d1628d60c1aa4d1160b46baabb1490ea1a1b13e57433ffdc3c50038",
+  "audioMeasurements": {
+    "duration": 10.296,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 247104,
+    "peak": 0.658233642578125,
+    "rms": 0.0605085710262764,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21416666666666667,
+    "trailingQuietSeconds": 0.9765416666666666
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.394332
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3865830,
+      "text": "吕尚"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4881250,
+      "duration": 1417500,
+      "text": "未"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6299160,
+      "duration": 1288330,
+      "text": "遇"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7587500,
+      "duration": 4123750,
+      "text": "时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12742080,
+      "duration": 1417500,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14160000,
+      "duration": 1288750,
+      "text": "曾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15577500,
+      "duration": 4381250,
+      "text": "垂钓"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24082500,
+      "duration": 2319580,
+      "text": "伊尹"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26402080,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27304160,
+      "duration": 3221660,
+      "text": "故事"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30525830,
+      "duration": 3350410,
+      "text": "里"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35036250,
+      "duration": 2577500,
+      "text": "也有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37871250,
+      "duration": 2448330,
+      "text": "乘"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40319580,
+      "duration": 1675410,
+      "text": "舟"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41995000,
+      "duration": 1804160,
+      "text": "梦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43799160,
+      "duration": 1159580,
+      "text": "日"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44958750,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 45732080,
+      "duration": 3737080,
+      "text": "兆头"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55412500,
+      "duration": 2190830,
+      "text": "借"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57732080,
+      "duration": 9665000,
+      "text": "他们的故事"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69587500,
+      "duration": 2061660,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71649580,
+      "duration": 1417500,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73067080,
+      "duration": 2319580,
+      "text": "心"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75644160,
+      "duration": 4381250,
+      "text": "不至于"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80283330,
+      "duration": 1288750,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81572080,
+      "duration": 1546250,
+      "text": "停"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83118750,
+      "duration": 1030830,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84407080,
+      "duration": 3221660,
+      "text": "眼前"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87628750,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88530830,
+      "duration": 3608330,
+      "text": "冰雪"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92139160,
+      "duration": 1804160,
+      "text": "里"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

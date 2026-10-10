@@ -1,0 +1,174 @@
+{
+  "id": "huang-he-lou-line-6",
+  "sourceText": "有些话交给江流，比当面说得更远。送别不是把人留住，是让情意陪他走一程。",
+  "sourceTextSha256": "848e1b1fb390bbd972afb50210de4d098b05495f126c32b1fe8aa8656a2c1111",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:13.506390+00:00",
+  "spokenCharacters": 31,
+  "duration": 7.656,
+  "audioBytes": 45936,
+  "audioSha256": "cc6087338078cac1bc9eacc8631302a555052d484c5648ca116e244e21e9e7d2",
+  "audioMeasurements": {
+    "duration": 7.656,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 183744,
+    "peak": 0.680938720703125,
+    "rms": 0.06280047331743407,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21541666666666667,
+    "trailingQuietSeconds": 0.9884583333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 6.752583
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2963750,
+      "text": "有些"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3979580,
+      "duration": 2319580,
+      "text": "话"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6556660,
+      "duration": 2448330,
+      "text": "交给"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9134160,
+      "duration": 5154580,
+      "text": "江流"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17123750,
+      "duration": 1288750,
+      "text": "比"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18541250,
+      "duration": 2835000,
+      "text": "当面"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21634160,
+      "duration": 1288330,
+      "text": "说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22922500,
+      "duration": 773330,
+      "text": "得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23824580,
+      "duration": 1932910,
+      "text": "更"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25757910,
+      "duration": 2448330,
+      "text": "远"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34020410,
+      "duration": 5025830,
+      "text": "送别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39304160,
+      "duration": 1932910,
+      "text": "不是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41365830,
+      "duration": 1288750,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 42654580,
+      "duration": 1030830,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43814580,
+      "duration": 4381250,
+      "text": "留住"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51546250,
+      "duration": 2319580,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53865830,
+      "duration": 1417500,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55412500,
+      "duration": 3092910,
+      "text": "情意"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58762910,
+      "duration": 1417500,
+      "text": "陪"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60180410,
+      "duration": 1160000,
+      "text": "他"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 61469160,
+      "duration": 2190410,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63659580,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64690830,
+      "duration": 2835000,
+      "text": "程"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

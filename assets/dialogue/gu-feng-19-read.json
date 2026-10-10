@@ -1,0 +1,222 @@
+{
+  "id": "gu-feng-19-read",
+  "sourceText": "这一卷是《古风·其十九·西上莲花山》。俯视洛阳川，茫茫走胡兵。 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "d25b5a8c539b9a1952e9c51e834de76a7981284057156f1a87d8ea219028ee26",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:57.745468+00:00",
+  "spokenCharacters": 43,
+  "duration": 13.128,
+  "audioBytes": 78768,
+  "audioSha256": "c74b16cdd5245c861405d266406b9768c491b44d116f33a1c53f3b8764fb7cda",
+  "audioMeasurements": {
+    "duration": 13.128,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 315072,
+    "peak": 0.58843994140625,
+    "rms": 0.06048064644890031,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20741666666666667,
+    "trailingQuietSeconds": 0.99025
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 12.216499
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 1804160,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 2819580,
+      "duration": 1288750,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4108330,
+      "duration": 1932910,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6041250,
+      "duration": 3608330,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11711250,
+      "duration": 5283330,
+      "text": "古风"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 19958750,
+      "duration": 2190830,
+      "text": "其"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22278330,
+      "duration": 7216660,
+      "text": "十九"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29623750,
+      "duration": 3479580,
+      "text": "西"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33232080,
+      "duration": 2061660,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35293750,
+      "duration": 6056660,
+      "text": "莲花山"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47293750,
+      "duration": 5541250,
+      "text": "俯视"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53092910,
+      "duration": 6700830,
+      "text": "洛阳川"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 62886660,
+      "duration": 3608330,
+      "text": "茫茫"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66752500,
+      "duration": 1417500,
+      "text": "走"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68170000,
+      "duration": 4767910,
+      "text": "胡兵"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78608330,
+      "duration": 5412080,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84020410,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85953750,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88015410,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94716660,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 96520410,
+      "duration": 1675410,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 98195830,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 99355830,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 103092910,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 107602910,
+      "duration": 2706250,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 110309160,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 112500000,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 114304160,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 116365830,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 117912500,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 118814580,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

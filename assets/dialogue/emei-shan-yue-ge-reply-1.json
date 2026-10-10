@@ -1,0 +1,204 @@
+{
+  "id": "emei-shan-yue-ge-reply-1",
+  "sourceText": "地名确实如一串泊岸的灯，让短短四句有了长长的行程。只是赶路之外，还有一个“不见”，别让它随着地图消失。",
+  "sourceTextSha256": "83be1a74e8f27e8618f9aaeab85b67da1c0ce5e18d012c19107cef08d7352849",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:11.196480+00:00",
+  "spokenCharacters": 44,
+  "duration": 10.752,
+  "audioBytes": 64512,
+  "audioSha256": "d69527d1315570929263119c1c514ae240c051705f20a39fb084be0819dfa9e5",
+  "audioMeasurements": {
+    "duration": 10.752,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 258048,
+    "peak": 0.519195556640625,
+    "rms": 0.05401393168524736,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.205125,
+    "trailingQuietSeconds": 0.8975
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 9.832499
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3737080,
+      "text": "地名"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5010410,
+      "duration": 4639160,
+      "text": "确实"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9778330,
+      "duration": 1030830,
+      "text": "如"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10938330,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11969160,
+      "duration": 1932910,
+      "text": "串"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 14160000,
+      "duration": 2319580,
+      "text": "泊岸"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16479580,
+      "duration": 901660,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17381250,
+      "duration": 3092910,
+      "text": "灯"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23051660,
+      "duration": 1932910,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25113330,
+      "duration": 3865830,
+      "text": "短短"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29108330,
+      "duration": 5670000,
+      "text": "四句"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35938330,
+      "duration": 1803750,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37742080,
+      "duration": 773330,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38644160,
+      "duration": 4639160,
+      "text": "长长"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43283330,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44056660,
+      "duration": 4897080,
+      "text": "行程"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54897080,
+      "duration": 2706250,
+      "text": "只是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57860830,
+      "duration": 2835000,
+      "text": "赶路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60824580,
+      "duration": 5154580,
+      "text": "之外"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 70618750,
+      "duration": 2577500,
+      "text": "还有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73324580,
+      "duration": 1675410,
+      "text": "一个"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75128750,
+      "duration": 4897080,
+      "text": "不见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83762910,
+      "duration": 1417500,
+      "text": "别"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85180410,
+      "duration": 1159580,
+      "text": "让"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86340000,
+      "duration": 1030830,
+      "text": "它"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 87628750,
+      "duration": 2706250,
+      "text": "随着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 90463750,
+      "duration": 2706250,
+      "text": "地图"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93299160,
+      "duration": 5025830,
+      "text": "消失"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

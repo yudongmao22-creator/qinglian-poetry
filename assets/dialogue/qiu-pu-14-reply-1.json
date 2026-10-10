@@ -1,0 +1,180 @@
+{
+  "id": "qiu-pu-14-reply-1",
+  "sourceText": "颜色确实鲜明。再听一听“歌曲动寒川”，画中便不只有光，也有人在劳作，有声音传到河面上。",
+  "sourceTextSha256": "899f15aa4de1ffe1a40ff49f308372805cef556ce1963fd3f3a3750f81e4d989",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:44.569770+00:00",
+  "spokenCharacters": 36,
+  "duration": 9.744,
+  "audioBytes": 58464,
+  "audioSha256": "2411370d2c420ca3a2c3637162506ba939037316c3cf522596e67c4b2df94c5a",
+  "audioMeasurements": {
+    "duration": 9.744,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 233856,
+    "peak": 0.738128662109375,
+    "rms": 0.06270818623296305,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20741666666666667,
+    "trailingQuietSeconds": 0.9194583333333334
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.827291
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 4767910,
+      "text": "颜色"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6041250,
+      "duration": 4510410,
+      "text": "确实"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10680410,
+      "duration": 5541250,
+      "text": "鲜明"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22165000,
+      "duration": 2190830,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 24355830,
+      "duration": 1288750,
+      "text": "听"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25773330,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 26804160,
+      "duration": 3608330,
+      "text": "听"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30670000,
+      "duration": 3608330,
+      "text": "歌曲"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34536250,
+      "duration": 3479160,
+      "text": "动寒"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38015410,
+      "duration": 2963750,
+      "text": "川"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43556660,
+      "duration": 2577500,
+      "text": "画"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46134160,
+      "duration": 2061660,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48453750,
+      "duration": 1417500,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50000000,
+      "duration": 2577500,
+      "text": "不只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52706250,
+      "duration": 1675000,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54381250,
+      "duration": 2835000,
+      "text": "光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 60695830,
+      "duration": 2577500,
+      "text": "也有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 63273330,
+      "duration": 1160000,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64561660,
+      "duration": 1030830,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65721660,
+      "duration": 4897080,
+      "text": "劳作"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73067080,
+      "duration": 1675000,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74742080,
+      "duration": 4252500,
+      "text": "声音"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79252500,
+      "duration": 2835000,
+      "text": "传到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82087500,
+      "duration": 6185410,
+      "text": "河面上"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

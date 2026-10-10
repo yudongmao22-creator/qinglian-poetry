@@ -1,0 +1,186 @@
+{
+  "id": "xing-lu-nan-read",
+  "sourceText": "这一卷是《行路难·其一》。长风破浪会有时，直挂云帆济沧海。 先展卷读诗，再试着说说你从诗中读到的意思。",
+  "sourceTextSha256": "44b7f0ce18ae2cd8647a23fff7bc861a17b26049602e036772160d9cebdc6567",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:30.087935+00:00",
+  "spokenCharacters": 42,
+  "duration": 12.624,
+  "audioBytes": 75744,
+  "audioSha256": "a33b8003b6c93afd8c94221760c52c7440ad59143ea4df7f20053f50131a5ecf",
+  "audioMeasurements": {
+    "duration": 12.624,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 302976,
+    "peak": 0.723663330078125,
+    "rms": 0.059266772332096235,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21958333333333332,
+    "trailingQuietSeconds": 0.9845416666666666
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 11.713916
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2061660,
+      "text": "这"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3077500,
+      "duration": 1675000,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4752500,
+      "duration": 1932910,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6685410,
+      "duration": 3479580,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12613330,
+      "duration": 4381250,
+      "text": "行路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16995000,
+      "duration": 2963750,
+      "text": "难"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22149580,
+      "duration": 5927910,
+      "text": "其一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 33891660,
+      "duration": 15335000,
+      "text": "长风破浪会有时"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 51675410,
+      "duration": 15979580,
+      "text": "直挂云帆济沧海"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 73582500,
+      "duration": 5412500,
+      "text": "先展"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78995000,
+      "duration": 1804160,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80927910,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82989580,
+      "duration": 3865830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 89690830,
+      "duration": 1675410,
+      "text": "再"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 91495000,
+      "duration": 1675000,
+      "text": "试"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93170000,
+      "duration": 1030830,
+      "text": "着"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94330000,
+      "duration": 3737080,
+      "text": "说说"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 98067080,
+      "duration": 3479580,
+      "text": "你"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 102577500,
+      "duration": 2705830,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 105283330,
+      "duration": 2190830,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 107474160,
+      "duration": 1546250,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 109278330,
+      "duration": 2061660,
+      "text": "读"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 111340000,
+      "duration": 1546250,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 112886660,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 113788750,
+      "duration": 3350410,
+      "text": "意思"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

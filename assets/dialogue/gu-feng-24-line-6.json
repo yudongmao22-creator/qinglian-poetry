@@ -1,0 +1,198 @@
+{
+  "id": "gu-feng-24-line-6",
+  "sourceText": "体面的名字与衣冠都不能代人辨是非。诗到末尾，不替他们添一笔金色，反倒把问题留给看热闹的人。",
+  "sourceTextSha256": "697c2994a5887a794bc9f60ec33e5f15be6a16d183a463ab0f142f8d90e352fd",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:57.839426+00:00",
+  "spokenCharacters": 41,
+  "duration": 9.336,
+  "audioBytes": 56016,
+  "audioSha256": "b4efddad5f377baf82aa59149a26001ffcd9ac33f9ddda6436565327cb840e82",
+  "audioMeasurements": {
+    "duration": 9.336,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 224064,
+    "peak": 0.731964111328125,
+    "rms": 0.05787520128465656,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20691666666666667,
+    "trailingQuietSeconds": 1.0641666666666667
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.440707
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 3479580,
+      "text": "体面"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 4495000,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 5267910,
+      "duration": 2963750,
+      "text": "名字"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8489580,
+      "duration": 1546250,
+      "text": "与"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10165000,
+      "duration": 5025830,
+      "text": "衣冠"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16350410,
+      "duration": 1675410,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 18025830,
+      "duration": 2061660,
+      "text": "不能"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 20216660,
+      "duration": 1417500,
+      "text": "代"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 21634160,
+      "duration": 7474160,
+      "text": "人辨是非"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35051660,
+      "duration": 2963750,
+      "text": "诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 38015410,
+      "duration": 1288750,
+      "text": "到"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39432910,
+      "duration": 5025830,
+      "text": "末尾"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47036250,
+      "duration": 1546250,
+      "text": "不"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48582500,
+      "duration": 1030830,
+      "text": "替"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49742080,
+      "duration": 2190830,
+      "text": "他们"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52190830,
+      "duration": 2061660,
+      "text": "添"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54252500,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55283330,
+      "duration": 1160000,
+      "text": "笔"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56572080,
+      "duration": 4767910,
+      "text": "金色"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65592910,
+      "duration": 3092910,
+      "text": "反倒"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68814580,
+      "duration": 1030830,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69974160,
+      "duration": 4767910,
+      "text": "问题"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74871250,
+      "duration": 1932910,
+      "text": "留给"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 77061660,
+      "duration": 1675410,
+      "text": "看"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78737080,
+      "duration": 2706250,
+      "text": "热闹"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81443330,
+      "duration": 1030830,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82474160,
+      "duration": 1932910,
+      "text": "人"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

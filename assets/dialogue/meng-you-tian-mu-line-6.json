@@ -1,0 +1,186 @@
+{
+  "id": "meng-you-tian-mu-line-6",
+  "sourceText": "梦可以散，人的选择还在。山川可访，心也可以放开；若为了权势把眉眼压低，开心颜便无处安放了。",
+  "sourceTextSha256": "a72460cb6f59e561f6372fb0eec1091aafd02f1605cfbe54d25f041f10075dd2",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:31.643684+00:00",
+  "spokenCharacters": 39,
+  "duration": 11.184,
+  "audioBytes": 67104,
+  "audioSha256": "ba96d848d5504885562f320f2f6c39c381d373cc13e48f719680dc318e1a6074",
+  "audioMeasurements": {
+    "duration": 11.184,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 268416,
+    "peak": 0.678009033203125,
+    "rms": 0.0605934313305036,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20929166666666665,
+    "trailingQuietSeconds": 0.916875
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.2835
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2577500,
+      "text": "梦"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3721660,
+      "duration": 2448330,
+      "text": "可以"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 6170000,
+      "duration": 3350410,
+      "text": "散"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 13902080,
+      "duration": 1546250,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15448330,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16221660,
+      "duration": 6056660,
+      "text": "选择"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23438330,
+      "duration": 3607910,
+      "text": "还"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 27046250,
+      "duration": 2319580,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35180410,
+      "duration": 4897080,
+      "text": "山川"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 40206250,
+      "duration": 1546250,
+      "text": "可"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41752500,
+      "duration": 2963750,
+      "text": "访"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47680410,
+      "duration": 4767910,
+      "text": "心"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53608330,
+      "duration": 1288750,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55025830,
+      "duration": 1932910,
+      "text": "可以"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57087500,
+      "duration": 4767910,
+      "text": "放开"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 65979580,
+      "duration": 1546250,
+      "text": "若"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67654580,
+      "duration": 1932910,
+      "text": "为了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69716660,
+      "duration": 4510410,
+      "text": "权势"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74484580,
+      "duration": 1160000,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75773330,
+      "duration": 2448330,
+      "text": "眉眼"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78350410,
+      "duration": 4767910,
+      "text": "压低"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85824580,
+      "duration": 6958750,
+      "text": "开心颜"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 93041250,
+      "duration": 1417500,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 94587500,
+      "duration": 6830000,
+      "text": "无处安放"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 101417500,
+      "duration": 1417500,
+      "text": "了"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,222 @@
+{
+  "id": "qiu-pu-14-line-4",
+  "sourceText": "是炉火照红的面庞。人不必站在楼台上才值得入诗；劳作的动作、脸上的火光、从胸中发出的歌，也有自己的气象。",
+  "sourceTextSha256": "46113cec6d8744ab9cfa4d98c710542400a51e8fc9193879ab7b9a3f370f8bf3",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:41.385829+00:00",
+  "spokenCharacters": 45,
+  "duration": 11.304,
+  "audioBytes": 67824,
+  "audioSha256": "a79d32001eea3e8239a95c66a952f56a127ca889162c4628b322caf188a0b853",
+  "audioMeasurements": {
+    "duration": 11.304,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 271296,
+    "peak": 0.6898193359375,
+    "rms": 0.05802681301669604,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.21683333333333332,
+    "trailingQuietSeconds": 0.9269583333333333
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.399457
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2448330,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3592910,
+      "duration": 3608330,
+      "text": "炉火"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7330000,
+      "duration": 1804160,
+      "text": "照"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9134160,
+      "duration": 1417500,
+      "text": "红"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 10551660,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11324580,
+      "duration": 5025830,
+      "text": "面庞"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 22293750,
+      "duration": 2835000,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25257910,
+      "duration": 2835000,
+      "text": "不必"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28221660,
+      "duration": 1675410,
+      "text": "站"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 29897080,
+      "duration": 902080,
+      "text": "在"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30927910,
+      "duration": 7087500,
+      "text": "楼台上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 39046250,
+      "duration": 2061660,
+      "text": "才"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41237080,
+      "duration": 2319580,
+      "text": "值得"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 43685410,
+      "duration": 4897080,
+      "text": "入诗"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52190830,
+      "duration": 3865830,
+      "text": "劳作"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 56056660,
+      "duration": 1030830,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 57216660,
+      "duration": 4767910,
+      "text": "动作"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64175410,
+      "duration": 2577080,
+      "text": "脸"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66752500,
+      "duration": 1288750,
+      "text": "上"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68041250,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68943330,
+      "duration": 5799160,
+      "text": "火光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 76675410,
+      "duration": 2061660,
+      "text": "从"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 78865830,
+      "duration": 2448330,
+      "text": "胸"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81314580,
+      "duration": 1417500,
+      "text": "中"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 82989580,
+      "duration": 2835000,
+      "text": "发出"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85824580,
+      "duration": 1030830,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86855830,
+      "duration": 2963750,
+      "text": "歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 92397080,
+      "duration": 2577500,
+      "text": "也有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 95232080,
+      "duration": 2963750,
+      "text": "自己"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 98195830,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 99226660,
+      "duration": 4767910,
+      "text": "气象"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

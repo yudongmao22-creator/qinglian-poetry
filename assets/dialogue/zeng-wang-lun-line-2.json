@@ -1,0 +1,210 @@
+{
+  "id": "zeng-wang-lun-line-2",
+  "sourceText": "每一路都该看见不同的人。如今“将欲行”，忽然听见朋友来送，意外的声音便把将要离开的脚步留了一瞬。",
+  "sourceTextSha256": "cdea53707ced455a9cd523407b1a44226fc4ba5f8ac9774da59c72ae8fb9662c",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:22:02.958419+00:00",
+  "spokenCharacters": 42,
+  "duration": 9.408,
+  "audioBytes": 56448,
+  "audioSha256": "bd449263b9c910b59b8d4c4dd8173684b3250947ca0f70ca3284f63e113d74e5",
+  "audioMeasurements": {
+    "duration": 9.408,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 225792,
+    "peak": 0.468994140625,
+    "rms": 0.05461814131671431,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.22341666666666668,
+    "trailingQuietSeconds": 0.926375
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 8.505166
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2706250,
+      "text": "每"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3721660,
+      "duration": 3092910,
+      "text": "一路"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 7072080,
+      "duration": 1030830,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 8102910,
+      "duration": 1160000,
+      "text": "该"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 9391660,
+      "duration": 2835000,
+      "text": "看见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 12484580,
+      "duration": 3221660,
+      "text": "不同"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 15706250,
+      "duration": 1288750,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 16995000,
+      "duration": 2190830,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 25000000,
+      "duration": 3608330,
+      "text": "如今"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 28865830,
+      "duration": 1417500,
+      "text": "将"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30412500,
+      "duration": 1546250,
+      "text": "欲"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 31958750,
+      "duration": 3995000,
+      "text": "行"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 37757910,
+      "duration": 3350410,
+      "text": "忽然"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 41237080,
+      "duration": 2577500,
+      "text": "听见"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 44072080,
+      "duration": 2963750,
+      "text": "朋友"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 47165000,
+      "duration": 1288750,
+      "text": "来"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 48453750,
+      "duration": 2577500,
+      "text": "送"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 55670000,
+      "duration": 3221660,
+      "text": "意外"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58891660,
+      "duration": 644160,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59665000,
+      "duration": 5541250,
+      "text": "声音"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66365830,
+      "duration": 1675410,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 68041250,
+      "duration": 902080,
+      "text": "把"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69072080,
+      "duration": 2577500,
+      "text": "将要"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71778330,
+      "duration": 2706250,
+      "text": "离开"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 74484580,
+      "duration": 773330,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 75386660,
+      "duration": 3479580,
+      "text": "脚步"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 79123750,
+      "duration": 1675410,
+      "text": "留"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80799160,
+      "duration": 902080,
+      "text": "了"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 81830000,
+      "duration": 3221660,
+      "text": "一瞬"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}

@@ -1,0 +1,228 @@
+{
+  "id": "qiu-pu-14-line-8",
+  "sourceText": "先把光、色、人、声四层读清。下一卷也是劳动者的歌，却有另一种分量；不可只因都有歌声，便认作同一种心境。",
+  "sourceTextSha256": "547968b9a44af0bdcc60e3166a8d19e56cef9034cca776ea957859023a8bace5",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "-3%",
+  "pitch": "+0Hz",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "libraryVersion": "7.2.8",
+  "generatedAt": "2026-10-10T07:21:43.983568+00:00",
+  "spokenCharacters": 43,
+  "duration": 11.736,
+  "audioBytes": 70416,
+  "audioSha256": "8d06e98bb68ee34262d5239e4a8f07b0ff3c39a11a5eb36b4212cbac67e11209",
+  "audioMeasurements": {
+    "duration": 11.736,
+    "sampleRate": 24000,
+    "channels": 1,
+    "decodedSamples": 281664,
+    "peak": 0.753631591796875,
+    "rms": 0.05835647272781168,
+    "clippedSamples": 0,
+    "leadingQuietSeconds": 0.20375,
+    "trailingQuietSeconds": 0.926625
+  },
+  "cues": [
+    {
+      "line": 0,
+      "start": 0.101541,
+      "end": 10.811875
+    }
+  ],
+  "words": [
+    {
+      "type": "WordBoundary",
+      "offset": 1015410,
+      "duration": 2963750,
+      "text": "先"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 3979580,
+      "duration": 5025830,
+      "text": "把光"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 11453750,
+      "duration": 2061660,
+      "text": "色"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 17381250,
+      "duration": 4123750,
+      "text": "人"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 23953750,
+      "duration": 5283330,
+      "text": "声"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 30397080,
+      "duration": 3607910,
+      "text": "四"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 34005000,
+      "duration": 1804160,
+      "text": "层"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 35938330,
+      "duration": 4767910,
+      "text": "读清"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 46649580,
+      "duration": 3092500,
+      "text": "下"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 49742080,
+      "duration": 1030830,
+      "text": "一"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 50773330,
+      "duration": 1932910,
+      "text": "卷"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 52963750,
+      "duration": 773330,
+      "text": "也"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 53737080,
+      "duration": 1030830,
+      "text": "是"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 54897080,
+      "duration": 3865830,
+      "text": "劳动者"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 58762910,
+      "duration": 902080,
+      "text": "的"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 59665000,
+      "duration": 2835000,
+      "text": "歌"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 64561660,
+      "duration": 2061660,
+      "text": "却"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 66623750,
+      "duration": 1030830,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 67912500,
+      "duration": 1417500,
+      "text": "另"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 69330000,
+      "duration": 2319580,
+      "text": "一种"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 71778330,
+      "duration": 4252500,
+      "text": "分量"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 80025830,
+      "duration": 2963750,
+      "text": "不可"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 83118750,
+      "duration": 1288330,
+      "text": "只"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 84407080,
+      "duration": 1288750,
+      "text": "因"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 85953750,
+      "duration": 902080,
+      "text": "都"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 86855830,
+      "duration": 1288750,
+      "text": "有"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 88273330,
+      "duration": 5154580,
+      "text": "歌声"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 95360830,
+      "duration": 1288750,
+      "text": "便"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 96778330,
+      "duration": 2319580,
+      "text": "认作"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 99355830,
+      "duration": 2577080,
+      "text": "同"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 101932910,
+      "duration": 2061660,
+      "text": "一种"
+    },
+    {
+      "type": "WordBoundary",
+      "offset": 104123750,
+      "duration": 3995000,
+      "text": "心境"
+    }
+  ],
+  "content": "Original fictional literary dialogue, not historical Li Bai quotations"
+}
