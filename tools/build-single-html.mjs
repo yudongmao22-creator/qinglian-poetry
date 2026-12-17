@@ -9,7 +9,7 @@
 //
 // 用法：在装有 esbuild 的目录里运行（先在该目录执行 npm install esbuild）：
 //   node <仓库>/tools/build-single-html.mjs [输出文件]
-// 默认输出 <仓库>/dist/青莲诗旅.html（dist/ 已在 .gitignore 里）。
+// 默认输出 <仓库>/dist/青莲诗旅.html。这个文件也提交在仓库里，方便直接下载；网站内容改动后请重新生成并提交它。
 
 import fs from 'node:fs';
 import path from 'node:path';
